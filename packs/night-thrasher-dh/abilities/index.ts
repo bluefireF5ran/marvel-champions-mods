@@ -301,10 +301,11 @@ export default definePackAbilities({
   // 11 Prewind Stance (upgrade)
   // =========================================================================
 
-  // "Night Thrasher gets +1 DEF and gains retaliate 1." (Captain America's Shield 03009 for the retaliate.)
+  // "Night Thrasher gets +1 DEF and gains retaliate 1." (Captain America's Shield 03009 for the retaliate.) The card
+  // names the hero, so both parts hold only in hero form.
   "x.night-thrasher-dh.11.prewind-stance-constant": constant(
     gets("def", 1, YOUR_IDENTITY, { while: isHero() }),
-    gainsKeyword({ name: "retaliate", value: 1 }, YOUR_IDENTITY),
+    gainsKeyword({ name: "retaliate", value: 1 }, YOUR_IDENTITY, { while: isHero() }),
   ),
   // Hero Interrupt: when your turn or the villain phase begins, exhaust this card -> flip the Battle Board upgrade.
   // `on.either` of the two timing points (Captain America's Quinjet 03019 for the turn start, 16085b for the villain
