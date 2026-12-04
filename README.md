@@ -61,7 +61,8 @@ alone for now, or ask in the custom content discussion.
 Some packs are curated here rather than in a creator's own repo: community packs the maintainer brought in with
 their authors' permission. Their source is a folder in this repo, `packs/<pack-id>/` (the same layout as the pack
 template: `pack.json`, `cards/`, `abilities/index.ts`, `decks/`, the pictures, `CREDITS.md`, `PERMISSION.md`), and
-their entry gives `path` instead of `repo`, `tag` and `commit`:
+their entry gives `path` instead of `repo`, `tag` and `commit`: To add or change one with an AI assistant, see
+[AGENTS.md](AGENTS.md), "Authoring packs kept in this repo" (skills, subagents and docs from the pack template).
 
 ```yaml
 id: carnage-nep

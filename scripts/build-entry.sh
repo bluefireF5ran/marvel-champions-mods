@@ -46,6 +46,9 @@ field '.permission.date' > /dev/null
 [[ "$id" =~ ^[a-z0-9]+(-[a-z0-9]+)*$ ]] || { echo "::error file=$entry_file::id must be lowercase letters, digits and single dashes"; exit 1; }
 
 path=$(jq -r '.path // empty' "$work/entry.json")
+# PREFLIGHT_ONLY (below) is for packs kept here: it checks the local folder, so a repo entry is refused for it.
+[[ -z "${PREFLIGHT_ONLY:-}" || "$path" == "packs/$id" ]] \
+  || { echo "::error file=$entry_file::the preflight only checks a pack kept here: the entry must be path: packs/$id"; exit 1; }
 # `adopt: game` takes an id over from the game repo's own publish (README, "Packs kept in this repo"). Only a `path`
 # entry may adopt, and the gate keeps those to the maintainer, so a submission can never take over another's id.
 adopt=$(jq -r '.adopt // empty' "$work/entry.json")
@@ -96,6 +99,14 @@ if [[ -n "$required" ]]; then
     "can't be submitted to the registry yet (the build can't resolve another approved pack's content). Make the pack" \
     "stand alone, or ask in the custom content discussion."
   exit 1
+fi
+
+# PREFLIGHT_ONLY=1 stops here, before any pack code runs: everything above is the registry's whole preflight (the
+# entry, its source, pack.json's id, DRAFT, requires.packs). The validate-and-fix skill's `check.mjs --publish` runs
+# this script that way, so its answer is the registry's own.
+if [[ -n "${PREFLIGHT_ONLY:-}" ]]; then
+  echo "preflight ok: $id"
+  exit 0
 fi
 
 # The pack (or this repo, for packs kept here) pins its SDK version in its lockfile; install with scripts off so a

@@ -9,6 +9,7 @@ The list of community content packs approved for the Mod Store in the
 [Marvel Champions digital game](https://github.com/quincarter/marvel-champions-digital-game): one `packs/<id>.yaml`
 per pack, plus the workflows that check a submission (`.github/workflows/check.yml`) and publish merged packs to the
 store (`.github/workflows/publish.yml`). **Merging a pull request to `main` publishes the pack to every player.**
+Some packs are kept here as folders, `packs/<id>/`; "Authoring packs kept in this repo" below is how to work on them.
 
 - [README.md](README.md): how it works, packs kept in this repo, maintainer setup and repository settings.
 - [CONTRIBUTING.md](CONTRIBUTING.md): for submitters; the entry file's fields, the check, updates, withdrawals.
@@ -65,6 +66,76 @@ intellectual property of Fantasy Flight Games and Marvel.
 - **Never move a creator's tag or replace a release zip**, and never point `commit` at anything but the tag's commit.
 - **Ask before anything that leaves the machine**: forking, pushing a branch, opening or commenting on a pull request
   or issue. Show the human the exact file and text first, and write as them, with no assistant attribution lines.
+
+## Authoring packs kept in this repo
+
+When the maintainer asks you to add or change a pack kept here (`packs/<id>/`, a `path:` entry), use the same
+authoring kit as the [pack template](https://github.com/quincarter/marvel-champions-mod-template): skills, subagents
+and docs, adapted so each one works on one pack folder. A pack is still data, never code, and these rules from the
+template apply unchanged:
+
+1. **Never invent a mechanic.** If no DSL builder expresses part of a card's text, leave that ability unscripted and
+   report it as a DSL gap (the card, the text, what you searched, the closest builder). The game adds the primitive
+   in a release, through a game repo issue.
+2. **Never guess unclear card text.** Ask the author (both readings, a recommended default) or the `rules-reader`
+   agent. Record the answer as a comment in the script.
+3. **Cite the precedent.** Every script starts from a base-game card that does the same thing and says so in a comment
+   (`// Modeled on Swinging Web Kick (01005): ...`); the find-precedent skill finds it.
+4. **The pack's printed text is the authority** for what a custom card does; the Rules Reference and FFG rulings for
+   everything it does not override. Never edit printed text to fit a script. Keywords are card data, not scripts.
+5. Never hand-edit `files`, `totalBytes` or `requires.dslFeatures` in `pack.json`; the build writes them. A change to
+   a published pack raises its `version`.
+
+Set up once with `npm ci` at the repo root: every kept pack builds with the SDK the root `package.json` pins. Never
+bump it in a pack change; the game's release workflow opens that bump (`feature/mod-sdk-bump`).
+
+| Command (repo root)                                        | What it does                                                   |
+| ---------------------------------------------------------- | -------------------------------------------------------------- |
+| `npm run pack:validate -- packs/<id> [--publish]`          | Schema, codes, abilities, files, credits; type-checks scripts. |
+| `npm run pack:test -- packs/<id>`                          | Plays headless games with the pack's decks and scenarios.      |
+| `npm run pack:build -- packs/<id> --out build/<id>`        | Builds the zip and prints the app version it needs.            |
+| `npm run describe -- --pack <id>`                          | Drafts `pack.json`, `CREDITS.md`, `PERMISSION.md`, the entry.  |
+| `npm run agents:link`                                      | Recreates the agent links and the generated Codex agent files. |
+
+**Run the skill's script first, then use AI for the rest.** Each `SKILL.md` says when to run its script and what to
+do after; the scripts take `--pack <id>` (find-precedent needs no pack; import-pack takes `--id <id>` and writes
+`packs/<id>/`).
+
+| Skill (`.agents/skills/<name>/`) | Script runs                                                                    | You do after                                         |
+| -------------------------------- | ------------------------------------------------------------------------------ | ---------------------------------------------------- |
+| `import-pack`                    | `mc-pack import-marvelcdb` into `packs/<id>/`, then validate; lists unscripted ids | Script only the listed abilities; ask the open items |
+| `transcribe-cards`               | Lists pictures with no record; writes draft stubs to `packs/<id>/.drafts/`     | Read each picture, fill its draft, ask about unclear fields |
+| `find-precedent`                 | Searches the game's card text and scripts (a sparse clone in `.cache/`)        | Read one script, copy its shape, cite it             |
+| `script-card`                    | Lists unscripted abilities with card text and a suggested builder              | Write each script from a precedent; report gaps      |
+| `validate-and-fix`               | Runs validate (with typecheck) and test; one compact issue list with hints     | Fix mechanical issues; report DSL gaps and questions |
+| `describe-pack`                  | Drafts the metadata and the `path:` entry; prints facts and TODOs              | Ask for the TODO facts, rerun with flags, proofread  |
+
+| Subagent (`.agents/agents/`) | Use when                                                                                   |
+| ---------------------------- | ------------------------------------------------------------------------------------------ |
+| `card-transcriber`           | There are card pictures or a card list but no card JSON, or a record is incomplete.        |
+| `ability-scripter`           | Abilities are unscripted or a script does not match its text. Finds a precedent first.     |
+| `pack-validator`             | After any change to a pack, before committing, and when the check fails.                   |
+| `pack-describer`             | The cards are done and metadata, credits, permission or a `mod.json` mapping is needed.     |
+| `rules-reader`               | A card's text reads two ways or a rules reading is about to be guessed. Read-only.         |
+
+Reference docs (`docs/`): `card-json.md` (every card field by type), `dsl-reference.md` and the complete
+`dsl-reference-generated.md` (copied from the template; regenerate it from the game repo for each SDK, with
+`node packages/mod-sdk/scripts/dsl-reference.mjs`), `recipes.md`, `finding-a-precedent.md`, `validation-errors.md`,
+`pack-metadata.md`. The game repo is the source of truth for the engine: card schema in
+`packages/content/src/schema/cards/`, the DSL in `packages/cards/src/dsl/`, base-card scripts in `packages/cards/src/`.
+
+A new kept pack goes in one pull request: its folder and its entry, `packs/<id>.yaml` in the `path:` form (README,
+"Packs kept in this repo"). Before opening it, `npm run pack:validate -- packs/<id> --publish` and
+`npm run pack:test -- packs/<id>` pass. Packs that need other packs (`requires.packs`) are refused for now.
+
+### Agent links on every system
+
+The canonical files are `AGENTS.md`, `.agents/agents/*.md` and `.agents/skills/`. `CLAUDE.md`, `GEMINI.md`,
+`.github/copilot-instructions.md`, `.claude/agents` and `.claude/skills` are symlinks to them (committed as
+symlinks), and `.codex/agents/*.toml` is generated from the agents. On Windows without Developer Mode git checks a
+symlink out as a small text file: run `npm run agents:link` (it links, or copies where it cannot). After editing an
+agent, rerun it to regenerate the Codex files; `npm run agents:link -- --check` exits 1 if anything is stale. Edit only
+the canonical files.
 
 ## Facts to keep straight
 

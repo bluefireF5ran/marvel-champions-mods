@@ -2,6 +2,14 @@
   "name": "marvel-champions-mods",
   "private": true,
   "description": "The SDK every pack kept in this repo (packs/<id>/, path entries) builds with. Bumping it rebuilds and re-checks them all.",
+  "scripts": {
+    "pack:validate": "mc-pack validate",
+    "pack:test": "mc-pack test",
+    "pack:build": "mc-pack build",
+    "describe": "node scripts/describe.mjs",
+    "agents:link": "node scripts/link-agents.mjs",
+    "test:scripts": "node --test \"scripts/*.test.mjs\""
+  },
   "devDependencies": {
     "@champions-digital-game/mod-sdk": "1.3.0"
   }

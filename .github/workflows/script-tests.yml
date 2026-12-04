@@ -28,6 +28,9 @@ jobs:
           node-version: 24
       - run: node --test "scripts/*.test.mjs"
       - run: node scripts/check-workflow-secrets.mjs
+      # The agent links (CLAUDE.md, GEMINI.md, .claude/, Copilot) and the Codex agent files generated from
+      # .agents/agents/ are current (AGENTS.md, "Agent links on every system").
+      - run: node scripts/link-agents.mjs --check
 
   # scripts/build-entry.sh run for real on tests/fixtures/registry/packs/sample-hero (scripts/build-entry-sdk.test.mjs):
   # npm ci of the SDK, `mc-pack validate . --publish`, `mc-pack test .` and `mc-pack build`, so a change to the script
