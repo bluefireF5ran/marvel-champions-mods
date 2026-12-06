@@ -1,0 +1,31 @@
+{
+  "id": "x.human-torch-dh.05",
+  "name": "Internal Combustion",
+  "setCode": "human-torch-dh",
+  "cycleId": "human-torch-dh",
+  "collectorNumber": "4",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "upgrade",
+  "aspect": "hero:x.human-torch-dh.01a",
+  "deckLimit": 1,
+  "cost": 0,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "traits": [
+    "FIRE",
+    "SUPERPOWER"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Action: Remove 3 flame counters from an enemy and discard Internal Combustion → draw 3 cards.",
+    "current": "Hero Action: Remove 3 flame counters from an enemy and discard Internal Combustion → draw 3 cards."
+  },
+  "flavor": "\"FLAME ON!\" —Human Torch",
+  "abilities": [
+    {
+      "id": "x.human-torch-dh.05.internal-combustion-action"
+    }
+  ]
+}

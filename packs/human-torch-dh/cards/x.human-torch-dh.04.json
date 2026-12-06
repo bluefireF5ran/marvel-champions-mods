@@ -1,0 +1,34 @@
+{
+  "id": "x.human-torch-dh.04",
+  "name": "Unstable Uniform",
+  "setCode": "human-torch-dh",
+  "cycleId": "human-torch-dh",
+  "collectorNumber": "3",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "upgrade",
+  "aspect": "hero:x.human-torch-dh.01a",
+  "deckLimit": 1,
+  "cost": 2,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "traits": [
+    "ARMOR",
+    "TECH"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Human Torch gets +1 DEF.\nHero Response: After you take damage from an attack, place a flame counter on the attacker.",
+    "current": "Human Torch gets +1 DEF.\nHero Response: After you take damage from an attack, place a flame counter on the attacker."
+  },
+  "flavor": "\"THIS is what you want me to wear?\" —Johnny Storm",
+  "abilities": [
+    {
+      "id": "x.human-torch-dh.04.unstable-uniform-constant"
+    },
+    {
+      "id": "x.human-torch-dh.04.unstable-uniform-response"
+    }
+  ]
+}

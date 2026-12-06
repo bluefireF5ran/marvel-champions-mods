@@ -1,0 +1,43 @@
+{
+  "id": "x.human-torch-dh.02",
+  "name": "The Thing",
+  "subtitle": "Ben Grimm",
+  "setCode": "human-torch-dh",
+  "cycleId": "human-torch-dh",
+  "collectorNumber": "1",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "ally",
+  "aspect": "hero:x.human-torch-dh.01a",
+  "deckLimit": 1,
+  "cost": 4,
+  "resourceIcons": {
+    "wild": 1
+  },
+  "atk": 3,
+  "thw": 1,
+  "hp": 5,
+  "consequentialDamage": {
+    "attack": 2,
+    "thwart": 1
+  },
+  "traits": [
+    "FANTASTIC FOUR",
+    "STONE"
+  ],
+  "keywords": [
+    {
+      "name": "toughness"
+    }
+  ],
+  "text": {
+    "printed": "Toughness.\nResponse: After The Thing defends, ready him. (Limit once per phase.)",
+    "current": "Toughness.\nResponse: After The Thing defends, ready him. (Limit once per phase.)"
+  },
+  "flavor": "\"Hey, y'know something? I hate to say it, but we make a pretty good team!\" —Human Torch",
+  "abilities": [
+    {
+      "id": "x.human-torch-dh.02.the-thing-response"
+    }
+  ]
+}

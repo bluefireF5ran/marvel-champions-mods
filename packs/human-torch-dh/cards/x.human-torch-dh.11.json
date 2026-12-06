@@ -1,0 +1,38 @@
+{
+  "id": "x.human-torch-dh.11",
+  "name": "Hydro-Man",
+  "setCode": "human-torch-dh",
+  "cycleId": "human-torch-dh",
+  "collectorNumber": "1",
+  "quantityInSet": 1,
+  "unique": true,
+  "encounterSetIds": [
+    "human-torch-dh-nemesis"
+  ],
+  "boostIcons": 0,
+  "starIcon": true,
+  "type": "minion",
+  "atk": 1,
+  "sch": 0,
+  "hp": 9,
+  "nemesisMinion": true,
+  "traits": [
+    "CRIMINAL",
+    "MUTATE",
+    "WATER"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hydro-Man cannot have flame counters placed on him.\n\n[star] Boost: Put Hydro-Man into play engaged with you.",
+    "current": "Hydro-Man cannot have flame counters placed on him.\n\n[star] Boost: Put Hydro-Man into play engaged with you."
+  },
+  "flavor": "\"Hey, Hot Head! Tell me, how tough are your lungs?\"",
+  "abilities": [
+    {
+      "id": "x.human-torch-dh.11.hydro-man-constant"
+    },
+    {
+      "id": "x.human-torch-dh.11.boost"
+    }
+  ]
+}

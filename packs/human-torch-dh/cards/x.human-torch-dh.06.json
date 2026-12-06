@@ -1,0 +1,33 @@
+{
+  "id": "x.human-torch-dh.06",
+  "name": "Spark",
+  "setCode": "human-torch-dh",
+  "cycleId": "human-torch-dh",
+  "collectorNumber": "5",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "upgrade",
+  "aspect": "hero:x.human-torch-dh.01a",
+  "deckLimit": 2,
+  "cost": 2,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "traits": [
+    "FIRE",
+    "SUPERPOWER"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Resource: Exhaust Spark → generate a [energy] resource for a Fire card.\nHero Action: Exhaust Spark → place a flame counter on an enemy.",
+    "current": "Hero Resource: Exhaust Spark → generate a [energy] resource for a Fire card.\nHero Action: Exhaust Spark → place a flame counter on an enemy."
+  },
+  "abilities": [
+    {
+      "id": "x.human-torch-dh.06.spark-resource"
+    },
+    {
+      "id": "x.human-torch-dh.06.spark-action"
+    }
+  ]
+}

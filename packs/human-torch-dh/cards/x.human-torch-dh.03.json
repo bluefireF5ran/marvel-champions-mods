@@ -1,0 +1,33 @@
+{
+  "id": "x.human-torch-dh.03",
+  "name": "Johnny's Workshop",
+  "setCode": "human-torch-dh",
+  "cycleId": "human-torch-dh",
+  "collectorNumber": "2",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "support",
+  "aspect": "hero:x.human-torch-dh.01a",
+  "deckLimit": 1,
+  "cost": 2,
+  "resourceIcons": {
+    "physical": 1
+  },
+  "traits": [
+    "LOCATION"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Response: After you change to Johnny Storm, draw 1 card.\nResponse: After you change to Human Torch, ready a Fire card.",
+    "current": "Response: After you change to Johnny Storm, draw 1 card.\nResponse: After you change to Human Torch, ready a Fire card."
+  },
+  "flavor": "\"...and the beauty of this eight-barrel design is the unstable molecule turbine!\" —Johnny Storm",
+  "abilities": [
+    {
+      "id": "x.human-torch-dh.03.johnnys-workshop-response"
+    },
+    {
+      "id": "x.human-torch-dh.03.johnnys-workshop-response-2"
+    }
+  ]
+}

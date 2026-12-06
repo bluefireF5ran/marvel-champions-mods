@@ -1,0 +1,30 @@
+{
+  "id": "x.human-torch-dh.13",
+  "name": "Tidal Surge",
+  "setCode": "human-torch-dh",
+  "cycleId": "human-torch-dh",
+  "collectorNumber": "3",
+  "quantityInSet": 3,
+  "unique": false,
+  "encounterSetIds": [
+    "human-torch-dh-nemesis"
+  ],
+  "boostIcons": 3,
+  "type": "treachery",
+  "traits": [],
+  "keywords": [
+    {
+      "name": "surge"
+    }
+  ],
+  "text": {
+    "printed": "Surge.\nWhen Revealed: If Hydro-Man is in play, each player must choose to either exhaust their identity or take 3 indirect damage.",
+    "current": "Surge.\nWhen Revealed: If Hydro-Man is in play, each player must choose to either exhaust their identity or take 3 indirect damage."
+  },
+  "flavor": "\"Can you dodge a tidal wave, tough guy?\" —Hydro-Man",
+  "abilities": [
+    {
+      "id": "x.human-torch-dh.13.when-revealed"
+    }
+  ]
+}

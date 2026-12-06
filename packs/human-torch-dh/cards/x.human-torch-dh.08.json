@@ -1,0 +1,32 @@
+{
+  "id": "x.human-torch-dh.08",
+  "name": "Blaze and Daze",
+  "setCode": "human-torch-dh",
+  "cycleId": "human-torch-dh",
+  "collectorNumber": "9",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.human-torch-dh.01a",
+  "deckLimit": 2,
+  "cost": 3,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "traits": [
+    "ATTACK",
+    "FIRE",
+    "SUPERPOWER"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Action (attack): Deal 4 damage to an enemy. Then, if they have 3 flame counters on them, remove all those counters and stun that enemy.",
+    "current": "Hero Action (attack): Deal 4 damage to an enemy. Then, if they have 3 flame counters on them, remove all those counters and stun that enemy."
+  },
+  "flavor": "\"You want crispy, Reed, you got it!\" —Human Torch",
+  "abilities": [
+    {
+      "id": "x.human-torch-dh.08.blaze-and-daze-action"
+    }
+  ]
+}

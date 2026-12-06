@@ -1,0 +1,32 @@
+{
+  "id": "x.human-torch-dh.12",
+  "name": "Dam It",
+  "setCode": "human-torch-dh",
+  "cycleId": "human-torch-dh",
+  "collectorNumber": "2",
+  "quantityInSet": 1,
+  "unique": false,
+  "encounterSetIds": [
+    "human-torch-dh-nemesis"
+  ],
+  "boostIcons": 1,
+  "type": "side_scheme",
+  "startingThreat": {
+    "base": 1,
+    "perPlayer": 0
+  },
+  "icons": [
+    "acceleration"
+  ],
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: Remove all flame counters from enemies in play. Then, place 1 additional threat here for each flame counter removed this way.",
+    "current": "When Revealed: Remove all flame counters from enemies in play. Then, place 1 additional threat here for each flame counter removed this way."
+  },
+  "abilities": [
+    {
+      "id": "x.human-torch-dh.12.when-revealed"
+    }
+  ]
+}

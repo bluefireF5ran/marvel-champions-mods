@@ -1,0 +1,32 @@
+{
+  "id": "x.human-torch-dh.10",
+  "name": "Nova Flame",
+  "setCode": "human-torch-dh",
+  "cycleId": "human-torch-dh",
+  "collectorNumber": "14",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.human-torch-dh.01a",
+  "deckLimit": 2,
+  "cost": 4,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "traits": [
+    "ATTACK",
+    "FIRE",
+    "SUPERPOWER"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Action (attack): Exhaust Human Torch → place up to 3 flame counters on an enemy, then deal 7 damage to that enemy. This attack gains overkill.",
+    "current": "Hero Action (attack): Exhaust Human Torch → place up to 3 flame counters on an enemy, then deal 7 damage to that enemy. This attack gains overkill."
+  },
+  "flavor": "\"I'm done with this. You want to be entertained? Fine... BE ENTERTAINED.\" —Human Torch",
+  "abilities": [
+    {
+      "id": "x.human-torch-dh.10.nova-flame-action"
+    }
+  ]
+}

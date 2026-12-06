@@ -1,0 +1,35 @@
+{
+  "id": "x.human-torch-dh.09",
+  "name": "Radiate",
+  "setCode": "human-torch-dh",
+  "cycleId": "human-torch-dh",
+  "collectorNumber": "11",
+  "quantityInSet": 3,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.human-torch-dh.01a",
+  "deckLimit": 3,
+  "cost": 0,
+  "specialCost": "X",
+  "resourceIcons": {
+    "energy": 1
+  },
+  "traits": [
+    "ATTACK",
+    "FIRE",
+    "SUPERPOWER"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Choose one:\nHero Action (attack): Place 2 flame counters on X enemies.\nAction: Remove all flame counters from X enemies → change your form, then heal 1 damage for each flame counter removed this way (to a maximum of 5).",
+    "current": "Choose one:\nHero Action (attack): Place 2 flame counters on X enemies.\nAction: Remove all flame counters from X enemies → change your form, then heal 1 damage for each flame counter removed this way (to a maximum of 5)."
+  },
+  "abilities": [
+    {
+      "id": "x.human-torch-dh.09.radiate-action"
+    },
+    {
+      "id": "x.human-torch-dh.09.radiate-action-2"
+    }
+  ]
+}

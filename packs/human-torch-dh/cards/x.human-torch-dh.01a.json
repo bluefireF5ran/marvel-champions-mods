@@ -1,0 +1,59 @@
+{
+  "id": "x.human-torch-dh.01a",
+  "name": "Human Torch",
+  "setCode": "human-torch-dh",
+  "cycleId": "human-torch-dh",
+  "collectorNumber": "1A/1B",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "hero_identity",
+  "hp": 10,
+  "hero": {
+    "faceName": "Human Torch",
+    "traits": [
+      "AERIAL",
+      "FANTASTIC FOUR",
+      "FIRE"
+    ],
+    "atk": 2,
+    "thw": 2,
+    "def": 2,
+    "handSize": 5,
+    "keywords": [],
+    "text": {
+      "printed": "Flame On! — Interrupt: When you place a flame counter on an enemy, deal 1 damage to that enemy. An enemy cannot have more than 3 flame counters on them.",
+      "current": "Flame On! — Interrupt: When you place a flame counter on an enemy, deal 1 damage to that enemy. An enemy cannot have more than 3 flame counters on them."
+    },
+    "flavor": "\"I am flame! And the nature of flame is to rise!\"",
+    "abilities": [
+      {
+        "id": "x.human-torch-dh.01a.flame-on",
+        "label": "Flame On!"
+      },
+      {
+        "id": "x.human-torch-dh.01a.flame-limit"
+      }
+    ]
+  },
+  "alterEgo": {
+    "faceName": "Johnny Storm",
+    "traits": [
+      "CIVILIAN"
+    ],
+    "rec": 2,
+    "handSize": 6,
+    "keywords": [],
+    "text": {
+      "printed": "Ignition — Action: Exhaust Johnny Storm → search the top 4 cards of your deck for a Fire card and add it to your hand. If no cards were added to your hand this way, ready Johnny Storm. (Limit once per round.)",
+      "current": "Ignition — Action: Exhaust Johnny Storm → search the top 4 cards of your deck for a Fire card and add it to your hand. If no cards were added to your hand this way, ready Johnny Storm. (Limit once per round.)"
+    },
+    "abilities": [
+      {
+        "id": "x.human-torch-dh.01b.ignition",
+        "label": "Ignition"
+      }
+    ]
+  },
+  "obligationCardId": "x.human-torch-dh.14b",
+  "nemesisEncounterSetId": "human-torch-dh-nemesis"
+}

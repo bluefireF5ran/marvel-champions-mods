@@ -1,0 +1,23 @@
+{
+  "id": "x.human-torch-dh.14b",
+  "name": "Flame Off",
+  "setCode": "human-torch-dh",
+  "cycleId": "human-torch-dh",
+  "collectorNumber": "14b",
+  "quantityInSet": 1,
+  "unique": false,
+  "encounterSetIds": [],
+  "boostIcons": 1,
+  "type": "obligation",
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Give to the Johnny Storm player.\nFlip to alter-ego form and remove all flame counters from enemies in play. Then:\n• If up to 3 counters were removed this way, discard this obligation.\n• If 4 or more flame counters were removed this way, remove Flame Off from the game.",
+    "current": "Give to the Johnny Storm player.\nFlip to alter-ego form and remove all flame counters from enemies in play. Then:\n• If up to 3 counters were removed this way, discard this obligation.\n• If 4 or more flame counters were removed this way, remove Flame Off from the game."
+  },
+  "abilities": [
+    {
+      "id": "x.human-torch-dh.14b.obligation"
+    }
+  ]
+}
