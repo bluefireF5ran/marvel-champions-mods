@@ -12,6 +12,8 @@ The Punisher (`punisher-pk`) is a fan-made scenario pack by **PermaKarma**.
 - Pictures: en, es (base language en).
 - Source version: the author's V3.0 (2026-11-14), at commit `29217b40ea4cbe8803dce0d4e335fa39089a24e1` (0.1.0 was V2.5 plus
   the curators' fixes of 2026-11-12, `a0c9f6000293115a9ecd58da347468ec875d52bb`).
+- Scenario select picture (`art/villain.webp`, pack 0.3.0): the textless cover of The Punisher (2018) #1 (Marvel),
+  cropped to a portrait around Frank Castle; chosen by the maintainer, not part of the author's files.
 - Ability scripts and the conversion to the pack format: this project.
 
 The card data was converted from MarvelCDB-shaped records with the mod SDK's `importMarvelCdbPack`.

@@ -12,6 +12,10 @@ and a change to **Rachel Cole-Alves**: she no longer engages a player; "When Rac
 attach her to War on Crime instead". Pictures changed for 04b, 07, 08, 09 and 17 (English) and 04b, 07, 08 and 17
 (Spanish). The permission record is unchanged.
 
+`art/villain.webp` is the villain's picture on Scenario select (`pack.json` `pictures.villain`, keyed by the villain's
+code `x.punisher-pk.01`; without it the tile shows the stage I card). It is the textless cover of The Punisher (2018)
+#1, chosen by the maintainer (pack 0.3.0), cropped to a portrait around Frank's face (708 x 900, WebP).
+
 ## Source layout
 
 `pack.json`, `cards/*.json`, `encounter-sets/`, `scenarios/` and `abilities/index.ts` are in git. The pictures

@@ -1,6 +1,6 @@
 {
   "id": "punisher-pk",
-  "version": "0.2.2",
+  "version": "0.3.0",
   "kind": "scenario",
   "name": "The Punisher",
   "authors": ["PermaKarma"],
@@ -9,6 +9,7 @@
   "wave": "cycle11",
   "unlock": "open",
   "cover": "cover.webp",
+  "pictures": { "villain": { "x.punisher-pk.01": "art/villain.webp" } },
   "license": "Fan-made, non-commercial; see CREDITS.md",
   "requires": {
     "app": ">=0.1.0",
