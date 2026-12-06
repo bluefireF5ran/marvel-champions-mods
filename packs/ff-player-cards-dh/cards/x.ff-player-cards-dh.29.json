@@ -1,0 +1,39 @@
+{
+  "id": "x.ff-player-cards-dh.29",
+  "name": "Hulk",
+  "subtitle": "Bruce Banner",
+  "setCode": "ff-player-cards-dh",
+  "cycleId": "ff-player-cards-dh",
+  "collectorNumber": "18",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "ally",
+  "aspect": "protection",
+  "deckLimit": 1,
+  "cost": 4,
+  "resourceIcons": {
+    "physical": 1
+  },
+  "atk": 3,
+  "thw": 0,
+  "hp": 5,
+  "consequentialDamage": {
+    "attack": 2,
+    "thwart": 1
+  },
+  "traits": [
+    "FANTASTIC FOUR",
+    "GAMMA"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Response: After Hulk takes damage, discard the top card of your deck. If a Superpower or Defense card was discarded this way, add it to your hand.",
+    "current": "Response: After Hulk takes damage, discard the top card of your deck. If a Superpower or Defense card was discarded this way, add it to your hand."
+  },
+  "flavor": "\"Lady, the one of me can stop anybody! But these guys can come along for the ride.\" —Hulk",
+  "abilities": [
+    {
+      "id": "x.ff-player-cards-dh.29.hulk-response"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "x.ff-player-cards-dh.13",
+  "name": "Weenie Roast",
+  "setCode": "ff-player-cards-dh",
+  "cycleId": "ff-player-cards-dh",
+  "collectorNumber": "2",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "upgrade",
+  "aspect": "aggression",
+  "deckLimit": 3,
+  "cost": 1,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "attachesTo": {
+    "kind": "minion"
+  },
+  "traits": [
+    "FIRE",
+    "TACTIC"
+  ],
+  "keywords": [],
+  "playRestrictions": {
+    "maxPerHost": 1
+  },
+  "text": {
+    "printed": "Attach to a minion. Max 1 per minion.\nHero Response: After the player phase ends, place 1 flame counter on attached enemy (to a maximum of 3). Then, deal X damage to attached minion and heal X damage from your hero, where X is equal to the number of flame counters on attached enemy.",
+    "current": "Attach to a minion. Max 1 per minion.\nHero Response: After the player phase ends, place 1 flame counter on attached enemy (to a maximum of 3). Then, deal X damage to attached minion and heal X damage from your hero, where X is equal to the number of flame counters on attached enemy."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-player-cards-dh.13.weenie-roast-response"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "x.ff-player-cards-dh.18",
+  "name": "Brace Yourself",
+  "setCode": "ff-player-cards-dh",
+  "cycleId": "ff-player-cards-dh",
+  "collectorNumber": "7",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "event",
+  "aspect": "protection",
+  "deckLimit": 3,
+  "cost": 0,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [
+    "TACTIC"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Action: Give your hero a tough status card. Choose one:\n• The villain activates against you. Draw a card.\n• A minion engaged with you activates against you.",
+    "current": "Hero Action: Give your hero a tough status card. Choose one:\n• The villain activates against you. Draw a card.\n• A minion engaged with you activates against you."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-player-cards-dh.18.brace-yourself-action"
+    }
+  ]
+}

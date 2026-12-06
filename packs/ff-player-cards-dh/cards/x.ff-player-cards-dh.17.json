@@ -1,0 +1,30 @@
+{
+  "id": "x.ff-player-cards-dh.17",
+  "name": "Top Up",
+  "setCode": "ff-player-cards-dh",
+  "cycleId": "ff-player-cards-dh",
+  "collectorNumber": "6",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "event",
+  "aspect": "protection",
+  "deckLimit": 3,
+  "cost": 2,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "traits": [
+    "TACTIC"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Action: Heal 4 damage from your identity. If you heal in excess of your maximum hit points this way, give your identity a tough status card.",
+    "current": "Action: Heal 4 damage from your identity. If you heal in excess of your maximum hit points this way, give your identity a tough status card."
+  },
+  "flavor": "\"Just gimme a sip. I still got this.\" —The Thing",
+  "abilities": [
+    {
+      "id": "x.ff-player-cards-dh.17.top-up-action"
+    }
+  ]
+}

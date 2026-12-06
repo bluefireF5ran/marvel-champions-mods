@@ -1,0 +1,41 @@
+{
+  "id": "x.ff-player-cards-dh.05",
+  "name": "Powerhouse",
+  "subtitle": "Franklin Richards",
+  "setCode": "ff-player-cards-dh",
+  "cycleId": "ff-player-cards-dh",
+  "collectorNumber": "05",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "ally",
+  "aspect": "basic",
+  "deckLimit": 1,
+  "cost": 1,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "atk": 3,
+  "thw": 1,
+  "hp": 1,
+  "consequentialDamage": {
+    "attack": 1,
+    "thwart": 1
+  },
+  "traits": [
+    "FANTASTIC FOUR"
+  ],
+  "keywords": [],
+  "playRestrictions": {
+    "requiresIdentityTrait": "FANTASTIC FOUR"
+  },
+  "text": {
+    "printed": "Play only if your identity has the Fantastic Four trait.\nPowerhouse does not count against your ally limit.",
+    "current": "Play only if your identity has the Fantastic Four trait.\nPowerhouse does not count against your ally limit."
+  },
+  "flavor": "\"I told 'ya they'd be back! My mom and Dad always find a way!\"",
+  "abilities": [
+    {
+      "id": "x.ff-player-cards-dh.05.powerhouse-constant"
+    }
+  ]
+}

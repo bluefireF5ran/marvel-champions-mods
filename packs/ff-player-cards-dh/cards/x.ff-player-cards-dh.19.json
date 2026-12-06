@@ -1,0 +1,32 @@
+{
+  "id": "x.ff-player-cards-dh.19",
+  "name": "Knuckle Crackin'",
+  "setCode": "ff-player-cards-dh",
+  "cycleId": "ff-player-cards-dh",
+  "collectorNumber": "8",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "upgrade",
+  "aspect": "protection",
+  "deckLimit": 3,
+  "cost": 1,
+  "resourceIcons": {
+    "physical": 1
+  },
+  "traits": [
+    "TACTIC"
+  ],
+  "keywords": [],
+  "playRestrictions": {
+    "maxPerPlayer": 1
+  },
+  "text": {
+    "printed": "Max 1 per player.\nHero Interrupt: When you make an attack, exhaust Knuckle Crackin' and discard a tough status card from your hero → this attack deals 3 additional damage.",
+    "current": "Max 1 per player.\nHero Interrupt: When you make an attack, exhaust Knuckle Crackin' and discard a tough status card from your hero → this attack deals 3 additional damage."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-player-cards-dh.19.knuckle-crackin-interrupt"
+    }
+  ]
+}

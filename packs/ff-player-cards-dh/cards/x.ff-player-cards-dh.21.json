@@ -1,0 +1,30 @@
+{
+  "id": "x.ff-player-cards-dh.21",
+  "name": "Double Duty",
+  "setCode": "ff-player-cards-dh",
+  "cycleId": "ff-player-cards-dh",
+  "collectorNumber": "10",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "event",
+  "aspect": "justice",
+  "deckLimit": 3,
+  "cost": 0,
+  "resourceIcons": {
+    "physical": 1
+  },
+  "traits": [
+    "THWART"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Response (thwart): After you change form, remove 1 threat from each scheme in play.",
+    "current": "Hero Response (thwart): After you change form, remove 1 threat from each scheme in play."
+  },
+  "flavor": "\"I can handle everything going on here, Johnny. Just keep them from getting away!\" —Invisible Woman",
+  "abilities": [
+    {
+      "id": "x.ff-player-cards-dh.21.double-duty-response"
+    }
+  ]
+}

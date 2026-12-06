@@ -1,0 +1,37 @@
+{
+  "id": "x.ff-player-cards-dh.11",
+  "name": "Better Together",
+  "setCode": "ff-player-cards-dh",
+  "cycleId": "ff-player-cards-dh",
+  "collectorNumber": "11",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "event",
+  "aspect": "basic",
+  "deckLimit": 1,
+  "cost": 1,
+  "resourceIcons": {
+    "physical": 1
+  },
+  "traits": [
+    "TACTIC"
+  ],
+  "keywords": [
+    {
+      "name": "teamUp",
+      "names": [
+        "Invisible Woman",
+        "Mister Fantastic"
+      ]
+    }
+  ],
+  "text": {
+    "printed": "Team-Up (Invisible Woman and Mister Fantastic). Max 1 per deck.\nHero Action: Choose 2 of the following (you may choose the same option twice):\n• Change your form.\n• Ready a friendly character.",
+    "current": "Team-Up (Invisible Woman and Mister Fantastic). Max 1 per deck.\nHero Action: Choose 2 of the following (you may choose the same option twice):\n• Change your form.\n• Ready a friendly character."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-player-cards-dh.11.better-together-action"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "x.ff-player-cards-dh.23",
+  "name": "Weird Flex",
+  "setCode": "ff-player-cards-dh",
+  "cycleId": "ff-player-cards-dh",
+  "collectorNumber": "12",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "event",
+  "aspect": "leadership",
+  "deckLimit": 3,
+  "cost": 1,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [
+    "ATTACK",
+    "SUPERPOWER",
+    "THWART"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Action (attack/thwart): Remove 1 threat from a scheme. If this removes the last threat on that scheme, deal 1 damage to an enemy. If this defeats that enemy, heal 1 damage from a friendly character. If that character has no damage remaining, draw 2 cards.",
+    "current": "Hero Action (attack/thwart): Remove 1 threat from a scheme. If this removes the last threat on that scheme, deal 1 damage to an enemy. If this defeats that enemy, heal 1 damage from a friendly character. If that character has no damage remaining, draw 2 cards."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-player-cards-dh.23.weird-flex-action"
+    }
+  ]
+}

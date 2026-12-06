@@ -1,0 +1,53 @@
+{
+  "id": "ff-player-cards-dh",
+  "version": "0.1.0",
+  "kind": "player-cards",
+  "name": "Fantastic Four: player cards",
+  "authors": [
+    "DesignHacker"
+  ],
+  "description": "The Fantastic Four's basic and aspect player cards, for any deck.\nSix FF basic allies, six Team-Up events and seventeen FF aspect cards (cards 1-29 of DesignHacker's FF campaign set), with alternate art for Pitchback. Usable in any game, campaign or not; the campaign-only cards ship later with the campaign. 29 cards. English and Spanish.",
+  "tags": [
+    "Fantastic Four",
+    "Player cards"
+  ],
+  "unlock": "open",
+  "cover": "cover.webp",
+  "license": "Fan-made, non-commercial; see CREDITS.md",
+  "requires": {
+    "app": ">=0.54.0",
+    "packs": []
+  },
+  "languages": {
+    "base": "en",
+    "available": [
+      "en",
+      "es"
+    ],
+    "text": "en"
+  },
+  "permission": {
+    "status": "granted",
+    "by": "DesignHacker",
+    "date": "2026-11-03",
+    "evidence": "Green light for all of DesignHacker's content, sealed sets included, recorded by the project owner on 2026-11-03; DesignHacker's Discord DM of 2026-11-04 (Night Thrasher, the first of his packs): \"No problem! Thank you for YOURS!\". His sealed sets change only through his own errata: our text changes are listed in _handoff/RULINGS_REVIEW.md.",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "scope": "inclusion and translation: the Spanish edition is ours (owner's green light, 2026-11-03)",
+    "note": "No message specific to the Fantastic Four cycle was exchanged; the grant covers all his content."
+  },
+  "templateCredit": "Hitch",
+  "translators": {
+    "es": "Francisco Merchán"
+  },
+  "altArt": {
+    "en": {
+      "28012": "alt-art/en/28012.webp"
+    },
+    "es": {
+      "28012": "alt-art/es/28012.webp"
+    }
+  }
+}

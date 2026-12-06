@@ -1,0 +1,39 @@
+{
+  "id": "x.ff-player-cards-dh.03",
+  "name": "Invisible Woman",
+  "subtitle": "Sue Storm",
+  "setCode": "ff-player-cards-dh",
+  "cycleId": "ff-player-cards-dh",
+  "collectorNumber": "03",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "ally",
+  "aspect": "basic",
+  "deckLimit": 1,
+  "cost": 4,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "atk": 2,
+  "thw": 2,
+  "hp": 2,
+  "consequentialDamage": {
+    "attack": 1,
+    "thwart": 1
+  },
+  "traits": [
+    "FANTASTIC FOUR",
+    "GENIUS"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Response: After Invisible Woman enters play, give a friendly character a tough status card.",
+    "current": "Response: After Invisible Woman enters play, give a friendly character a tough status card."
+  },
+  "flavor": "\"Doctor Doom!? Who—? What is he?\"",
+  "abilities": [
+    {
+      "id": "x.ff-player-cards-dh.03.invisible-woman-response"
+    }
+  ]
+}

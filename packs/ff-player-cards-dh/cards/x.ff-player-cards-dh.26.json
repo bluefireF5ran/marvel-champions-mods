@@ -1,0 +1,38 @@
+{
+  "id": "x.ff-player-cards-dh.26",
+  "name": "Ghost Rider",
+  "subtitle": "Danny Ketch",
+  "setCode": "ff-player-cards-dh",
+  "cycleId": "ff-player-cards-dh",
+  "collectorNumber": "15",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "ally",
+  "aspect": "aggression",
+  "deckLimit": 1,
+  "cost": 4,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "atk": 2,
+  "thw": 2,
+  "hp": 3,
+  "consequentialDamage": {
+    "attack": 1,
+    "thwart": 1
+  },
+  "traits": [
+    "DEMON",
+    "FANTASTIC FOUR"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Response: After Ghost Rider attacks an enemy, place 1 flame counter on them. Then, if there are 3 or more flame counters on that enemy, remove each flame counter from them and add either a Fire card or a Superpower card from your discard pile to your hand.",
+    "current": "Response: After Ghost Rider attacks an enemy, place 1 flame counter on them. Then, if there are 3 or more flame counters on that enemy, remove each flame counter from them and add either a Fire card or a Superpower card from your discard pile to your hand."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-player-cards-dh.26.ghost-rider-response"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "x.ff-player-cards-dh.07",
+  "name": "Flaming Force",
+  "setCode": "ff-player-cards-dh",
+  "cycleId": "ff-player-cards-dh",
+  "collectorNumber": "07",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "event",
+  "aspect": "basic",
+  "deckLimit": 1,
+  "cost": 1,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "traits": [
+    "TACTIC"
+  ],
+  "keywords": [
+    {
+      "name": "teamUp",
+      "names": [
+        "Invisible Woman",
+        "Human Torch"
+      ]
+    }
+  ],
+  "text": {
+    "printed": "Team-Up (Invisible Woman and Human Torch). Max 1 per deck.\nHero Action: Until the end of the round, each time an enemy makes an undefended attack against you, deal 2 damage to them first.",
+    "current": "Team-Up (Invisible Woman and Human Torch). Max 1 per deck.\nHero Action: Until the end of the round, each time an enemy makes an undefended attack against you, deal 2 damage to them first."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-player-cards-dh.07.flaming-force-action"
+    }
+  ]
+}

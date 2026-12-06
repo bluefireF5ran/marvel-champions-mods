@@ -1,0 +1,33 @@
+{
+  "id": "x.ff-player-cards-dh.14",
+  "name": "Afterburn",
+  "setCode": "ff-player-cards-dh",
+  "cycleId": "ff-player-cards-dh",
+  "collectorNumber": "3",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "upgrade",
+  "aspect": "aggression",
+  "deckLimit": 3,
+  "cost": 2,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "traits": [
+    "FIRE",
+    "TACTIC"
+  ],
+  "keywords": [],
+  "playRestrictions": {
+    "maxPerPlayer": 1
+  },
+  "text": {
+    "printed": "Max 1 per player.\nHero Response (attack): After you play an Aerial or Fire event that damages an enemy, place 1 flame counter on that enemy. If they have 3 or more flame counters on them, remove each flame counter and deal 3 damage to them.",
+    "current": "Max 1 per player.\nHero Response (attack): After you play an Aerial or Fire event that damages an enemy, place 1 flame counter on that enemy. If they have 3 or more flame counters on them, remove each flame counter and deal 3 damage to them."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-player-cards-dh.14.afterburn-response"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "x.ff-player-cards-dh.15",
+  "name": "Incinerate",
+  "setCode": "ff-player-cards-dh",
+  "cycleId": "ff-player-cards-dh",
+  "collectorNumber": "4",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "event",
+  "aspect": "aggression",
+  "deckLimit": 3,
+  "cost": 0,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "traits": [
+    "ATTACK",
+    "SUPERPOWER"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Action (attack): Remove a card in your hand from the game → deal 2 damage to the villain and each minion engaged with you.",
+    "current": "Hero Action (attack): Remove a card in your hand from the game → deal 2 damage to the villain and each minion engaged with you."
+  },
+  "flavor": "\"You're all gonna feel the heat on this one!\" —Human Torch",
+  "abilities": [
+    {
+      "id": "x.ff-player-cards-dh.15.incinerate-action"
+    }
+  ]
+}

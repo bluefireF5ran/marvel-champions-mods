@@ -1,0 +1,38 @@
+{
+  "id": "x.ff-player-cards-dh.08",
+  "name": "Light it Up",
+  "setCode": "ff-player-cards-dh",
+  "cycleId": "ff-player-cards-dh",
+  "collectorNumber": "08",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "event",
+  "aspect": "basic",
+  "deckLimit": 1,
+  "cost": 0,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "traits": [
+    "TACTIC"
+  ],
+  "keywords": [
+    {
+      "name": "teamUp",
+      "names": [
+        "Human Torch",
+        "The Thing"
+      ]
+    }
+  ],
+  "text": {
+    "printed": "Team-Up (Human Torch and The Thing). Max 1 per deck.\nHero Action: Your hero's attacks gain piercing, ranged, and overkill until the end of the phase.",
+    "current": "Team-Up (Human Torch and The Thing). Max 1 per deck.\nHero Action: Your hero's attacks gain piercing, ranged, and overkill until the end of the phase."
+  },
+  "flavor": "\"It's flamin' time!\" —The Thing",
+  "abilities": [
+    {
+      "id": "x.ff-player-cards-dh.08.light-it-up-action"
+    }
+  ]
+}

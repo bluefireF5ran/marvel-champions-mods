@@ -1,0 +1,38 @@
+{
+  "id": "x.ff-player-cards-dh.09",
+  "name": "Shields Up!",
+  "setCode": "ff-player-cards-dh",
+  "cycleId": "ff-player-cards-dh",
+  "collectorNumber": "09",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "event",
+  "aspect": "basic",
+  "deckLimit": 1,
+  "cost": 1,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [
+    "TACTIC"
+  ],
+  "keywords": [
+    {
+      "name": "teamUp",
+      "names": [
+        "Invisible Woman",
+        "The Thing"
+      ]
+    }
+  ],
+  "text": {
+    "printed": "Team-Up (Invisible Woman and The Thing). Max 1 per deck.\nHero Action: Give Invisible Woman and The Thing a tough status card.",
+    "current": "Team-Up (Invisible Woman and The Thing). Max 1 per deck.\nHero Action: Give Invisible Woman and The Thing a tough status card."
+  },
+  "flavor": "\"Thanks, Suzie, but I ain't exactly made'a tissue paper!\" —The Thing",
+  "abilities": [
+    {
+      "id": "x.ff-player-cards-dh.09.shields-up-action"
+    }
+  ]
+}

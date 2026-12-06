@@ -1,0 +1,32 @@
+{
+  "id": "x.ff-player-cards-dh.25",
+  "name": "Lend a Hand",
+  "setCode": "ff-player-cards-dh",
+  "cycleId": "ff-player-cards-dh",
+  "collectorNumber": "14",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "upgrade",
+  "aspect": "leadership",
+  "deckLimit": 3,
+  "cost": 2,
+  "resourceIcons": {
+    "physical": 1
+  },
+  "traits": [
+    "TACTIC"
+  ],
+  "keywords": [],
+  "playRestrictions": {
+    "maxPerPlayer": 1
+  },
+  "text": {
+    "printed": "Max 1 per player.\nHero Response: After you add a card to your hand, exhaust Lend a Hand → reduce the cost of the next Leadership (blue) card you play this phase by 1.",
+    "current": "Max 1 per player.\nHero Response: After you add a card to your hand, exhaust Lend a Hand → reduce the cost of the next Leadership (blue) card you play this phase by 1."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-player-cards-dh.25.lend-a-hand-response"
+    }
+  ]
+}

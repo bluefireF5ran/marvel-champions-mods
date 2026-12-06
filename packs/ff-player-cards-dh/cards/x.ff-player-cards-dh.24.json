@@ -1,0 +1,28 @@
+{
+  "id": "x.ff-player-cards-dh.24",
+  "name": "Eureka!",
+  "setCode": "ff-player-cards-dh",
+  "cycleId": "ff-player-cards-dh",
+  "collectorNumber": "13",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "event",
+  "aspect": "leadership",
+  "deckLimit": 3,
+  "cost": 0,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Response: After you play a Tech card, ready a Genius character.",
+    "current": "Response: After you play a Tech card, ready a Genius character."
+  },
+  "flavor": "\"I've found it!\" —Reed Richards",
+  "abilities": [
+    {
+      "id": "x.ff-player-cards-dh.24.eureka-response"
+    }
+  ]
+}

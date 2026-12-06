@@ -1,0 +1,34 @@
+{
+  "id": "x.ff-player-cards-dh.20",
+  "name": "Force Majeure",
+  "setCode": "ff-player-cards-dh",
+  "cycleId": "ff-player-cards-dh",
+  "collectorNumber": "9",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "upgrade",
+  "aspect": "justice",
+  "deckLimit": 3,
+  "cost": 2,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "traits": [
+    "CONDITION",
+    "PSIONIC"
+  ],
+  "keywords": [],
+  "playRestrictions": {
+    "maxPerPlayer": 1,
+    "requiresIdentityTrait": "PSIONIC"
+  },
+  "text": {
+    "printed": "Play only if your identity has the Psionic trait. Max 1 per player.\nHero Response: After you remove any amount of threat from 2 or more schemes with a single event, exhaust Force Majeure → give a Justice (yellow) ally you control a tough status card.",
+    "current": "Play only if your identity has the Psionic trait. Max 1 per player.\nHero Response: After you remove any amount of threat from 2 or more schemes with a single event, exhaust Force Majeure → give a Justice (yellow) ally you control a tough status card."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-player-cards-dh.20.force-majeure-response"
+    }
+  ]
+}

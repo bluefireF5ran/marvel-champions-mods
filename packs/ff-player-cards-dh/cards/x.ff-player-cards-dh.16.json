@@ -1,0 +1,35 @@
+{
+  "id": "x.ff-player-cards-dh.16",
+  "name": "Pyrokinesis",
+  "setCode": "ff-player-cards-dh",
+  "cycleId": "ff-player-cards-dh",
+  "collectorNumber": "5",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "event",
+  "aspect": "aggression",
+  "deckLimit": 3,
+  "cost": 1,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "traits": [
+    "FIRE",
+    "PSIONIC",
+    "ATTACK"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Play only if your identity has the Fire or Psionic trait.\nHero Action: Place up to 3 flame counters on minions divided as you choose. Draw 1 card.",
+    "current": "Play only if your identity has the Fire or Psionic trait.\nHero Action: Place up to 3 flame counters on minions divided as you choose. Draw 1 card."
+  },
+  "flavor": "\"HA! HA! Burn, you tiny hate goblins!\" —Pyro",
+  "abilities": [
+    {
+      "id": "x.ff-player-cards-dh.16.pyrokinesis-constant"
+    },
+    {
+      "id": "x.ff-player-cards-dh.16.pyrokinesis-action"
+    }
+  ]
+}

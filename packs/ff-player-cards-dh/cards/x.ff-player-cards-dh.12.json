@@ -1,0 +1,39 @@
+{
+  "id": "x.ff-player-cards-dh.12",
+  "name": "Smart Move",
+  "setCode": "ff-player-cards-dh",
+  "cycleId": "ff-player-cards-dh",
+  "collectorNumber": "12",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "event",
+  "aspect": "basic",
+  "deckLimit": 1,
+  "cost": 1,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [
+    "ATTACK",
+    "THWART"
+  ],
+  "keywords": [
+    {
+      "name": "teamUp",
+      "names": [
+        "Mister Fantastic",
+        "The Thing"
+      ]
+    }
+  ],
+  "text": {
+    "printed": "Team-Up (Mister Fantastic and The Thing). Max 1 per deck.\nHero Action (attack/thwart): Remove 3 threat from a scheme, then deal 2 damage to a minion.",
+    "current": "Team-Up (Mister Fantastic and The Thing). Max 1 per deck.\nHero Action (attack/thwart): Remove 3 threat from a scheme, then deal 2 damage to a minion."
+  },
+  "flavor": "\"Stretcho, you go left. I got right.\" —The Thing",
+  "abilities": [
+    {
+      "id": "x.ff-player-cards-dh.12.smart-move-action"
+    }
+  ]
+}

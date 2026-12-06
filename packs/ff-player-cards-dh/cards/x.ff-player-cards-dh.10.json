@@ -1,0 +1,38 @@
+{
+  "id": "x.ff-player-cards-dh.10",
+  "name": "Fiery Projections",
+  "setCode": "ff-player-cards-dh",
+  "cycleId": "ff-player-cards-dh",
+  "collectorNumber": "10",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "event",
+  "aspect": "basic",
+  "deckLimit": 1,
+  "cost": 1,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [
+    "TACTIC"
+  ],
+  "keywords": [
+    {
+      "name": "teamUp",
+      "names": [
+        "Human Torch",
+        "Mister Fantastic"
+      ]
+    }
+  ],
+  "text": {
+    "printed": "Team-Up (Human Torch and Mister Fantastic). Max 1 per deck.\nHero Action: Draw 2 cards, then deal X damage to an enemy, where X is the total printed resources on those 2 cards.",
+    "current": "Team-Up (Human Torch and Mister Fantastic). Max 1 per deck.\nHero Action: Draw 2 cards, then deal X damage to an enemy, where X is the total printed resources on those 2 cards."
+  },
+  "flavor": "\"Johnny, there's only one thing to do!\" —Mr. Fantastic",
+  "abilities": [
+    {
+      "id": "x.ff-player-cards-dh.10.fiery-projections-action"
+    }
+  ]
+}

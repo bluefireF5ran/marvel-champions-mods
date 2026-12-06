@@ -1,0 +1,39 @@
+{
+  "id": "x.ff-player-cards-dh.27",
+  "name": "Spider-Man",
+  "subtitle": "Peter Parker",
+  "setCode": "ff-player-cards-dh",
+  "cycleId": "ff-player-cards-dh",
+  "collectorNumber": "16",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "ally",
+  "aspect": "leadership",
+  "deckLimit": 1,
+  "cost": 4,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "atk": 2,
+  "thw": 2,
+  "hp": 3,
+  "consequentialDamage": {
+    "attack": 1,
+    "thwart": 1
+  },
+  "traits": [
+    "GENIUS",
+    "FANTASTIC FOUR"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Response: After Spider-Man enters play, ready a Tech support or upgrade you control.",
+    "current": "Response: After Spider-Man enters play, ready a Tech support or upgrade you control."
+  },
+  "flavor": "\"Looks like I may be a little late for dinner tonight.\" —Spider-Man",
+  "abilities": [
+    {
+      "id": "x.ff-player-cards-dh.27.spider-man-response"
+    }
+  ]
+}

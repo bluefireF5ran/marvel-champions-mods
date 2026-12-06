@@ -1,0 +1,30 @@
+{
+  "id": "x.ff-player-cards-dh.22",
+  "name": "Slip Away",
+  "setCode": "ff-player-cards-dh",
+  "cycleId": "ff-player-cards-dh",
+  "collectorNumber": "11",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "event",
+  "aspect": "justice",
+  "deckLimit": 3,
+  "cost": 1,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [
+    "TACTIC"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Response: After you change form, confuse a minion (confuse an enemy instead if you paid for this card using a [mental] resource).",
+    "current": "Response: After you change form, confuse a minion (confuse an enemy instead if you paid for this card using a [mental] resource)."
+  },
+  "flavor": "\"Funny--I coulda sworn I saw that rock move.\"",
+  "abilities": [
+    {
+      "id": "x.ff-player-cards-dh.22.slip-away-response"
+    }
+  ]
+}
