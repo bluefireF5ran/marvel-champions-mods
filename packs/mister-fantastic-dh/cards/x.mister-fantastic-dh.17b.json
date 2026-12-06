@@ -1,0 +1,23 @@
+{
+  "id": "x.mister-fantastic-dh.17b",
+  "name": "Ben's Cure",
+  "setCode": "mister-fantastic-dh",
+  "cycleId": "mister-fantastic-dh",
+  "collectorNumber": "17b",
+  "quantityInSet": 1,
+  "unique": false,
+  "encounterSetIds": [],
+  "boostIcons": 1,
+  "type": "obligation",
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Give to the Reed Richards player.\nYou may flip to alter-ego form. Choose:\n• Exhaust Reed Richards and discard a card with a printed [mental] resource → remove Ben's Cure from the game.\n• Take 1 damage and place 1 threat on the main scheme → discard this obligation.",
+    "current": "Give to the Reed Richards player.\nYou may flip to alter-ego form. Choose:\n• Exhaust Reed Richards and discard a card with a printed [mental] resource → remove Ben's Cure from the game.\n• Take 1 damage and place 1 threat on the main scheme → discard this obligation."
+  },
+  "abilities": [
+    {
+      "id": "x.mister-fantastic-dh.17b.obligation"
+    }
+  ]
+}

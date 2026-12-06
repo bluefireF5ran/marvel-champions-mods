@@ -1,0 +1,36 @@
+{
+  "id": "x.mister-fantastic-dh.07",
+  "name": "Fantasti-Flare",
+  "setCode": "mister-fantastic-dh",
+  "cycleId": "mister-fantastic-dh",
+  "collectorNumber": "6",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "upgrade",
+  "aspect": "hero:x.mister-fantastic-dh.01a",
+  "deckLimit": 1,
+  "cost": 2,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "traits": [
+    "ITEM",
+    "TECH"
+  ],
+  "keywords": [
+    {
+      "name": "uses",
+      "count": 4,
+      "counterType": "flare"
+    }
+  ],
+  "text": {
+    "printed": "Uses (4 flare counters).\nAction: Exhaust Fantasti-Flare and remove one flare counter from it → choose a player. Reduce the cost of the next ally that player plays this phase by 1.",
+    "current": "Uses (4 flare counters).\nAction: Exhaust Fantasti-Flare and remove one flare counter from it → choose a player. Reduce the cost of the next ally that player plays this phase by 1."
+  },
+  "abilities": [
+    {
+      "id": "x.mister-fantastic-dh.07.fantasti-flare-action"
+    }
+  ]
+}

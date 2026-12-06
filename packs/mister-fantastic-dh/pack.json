@@ -1,0 +1,47 @@
+{
+  "id": "mister-fantastic-dh",
+  "version": "0.1.0",
+  "kind": "hero",
+  "name": "Mister Fantastic",
+  "authors": [
+    "DesignHacker"
+  ],
+  "description": "Stretch the plan to fit any problem.\nReed Richards turns Superpower cards into a renewable toolbox: once per phase a Superpower spent or discarded comes back to hand, and Great Minds pairs him with Sue Storm. Includes a Leadership starter deck. 23 cards. English and Spanish.",
+  "tags": [
+    "Fantastic Four",
+    "Leadership",
+    "Genius"
+  ],
+  "unlock": "open",
+  "cover": "cover.webp",
+  "pictures": { "hero": { "x.mister-fantastic-dh.01a": "art/hero.webp" } },
+  "license": "Fan-made, non-commercial; see CREDITS.md",
+  "requires": {
+    "app": ">=0.54.0",
+    "packs": []
+  },
+  "languages": {
+    "base": "en",
+    "available": [
+      "en",
+      "es"
+    ],
+    "text": "en"
+  },
+  "permission": {
+    "status": "granted",
+    "by": "DesignHacker",
+    "date": "2026-11-03",
+    "evidence": "Green light for all of DesignHacker's content, sealed sets included, recorded by the project owner on 2026-11-03; DesignHacker's Discord DM of 2026-11-04 (Night Thrasher, the first of his packs): \"No problem! Thank you for YOURS!\". His sealed sets change only through his own errata: our text changes are listed in _handoff/RULINGS_REVIEW.md.",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "scope": "inclusion and translation: the Spanish edition is ours (owner's green light, 2026-11-03)",
+    "note": "No message specific to the Fantastic Four cycle was exchanged; the grant covers all his content."
+  },
+  "templateCredit": "Hitch",
+  "translators": {
+    "es": "Francisco Merchán"
+  }
+}

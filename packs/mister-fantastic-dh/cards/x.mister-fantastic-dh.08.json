@@ -1,0 +1,42 @@
+{
+  "id": "x.mister-fantastic-dh.08",
+  "name": "Neutralizer",
+  "setCode": "mister-fantastic-dh",
+  "cycleId": "mister-fantastic-dh",
+  "collectorNumber": "7",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "upgrade",
+  "aspect": "hero:x.mister-fantastic-dh.01a",
+  "deckLimit": 1,
+  "cost": 2,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "traits": [
+    "TECH",
+    "WEAPON"
+  ],
+  "keywords": [
+    {
+      "name": "restricted"
+    },
+    {
+      "name": "uses",
+      "count": 2,
+      "counterType": "charge"
+    }
+  ],
+  "playRestrictions": {
+    "anyPlayerControl": true
+  },
+  "text": {
+    "printed": "Play under any player's control. Restricted. Uses (2 charge counters).\nHero Interrupt: When you make a basic attack, exhaust Neutralizer and remove one charge counter from it → you get +3 ATK for that attack. That attack gains overkill.",
+    "current": "Play under any player's control. Restricted. Uses (2 charge counters).\nHero Interrupt: When you make a basic attack, exhaust Neutralizer and remove one charge counter from it → you get +3 ATK for that attack. That attack gains overkill."
+  },
+  "abilities": [
+    {
+      "id": "x.mister-fantastic-dh.08.neutralizer-interrupt"
+    }
+  ]
+}

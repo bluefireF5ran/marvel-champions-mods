@@ -1,0 +1,56 @@
+{
+  "id": "x.mister-fantastic-dh.01a",
+  "name": "Mister Fantastic",
+  "setCode": "mister-fantastic-dh",
+  "cycleId": "mister-fantastic-dh",
+  "collectorNumber": "1A/1B",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "hero_identity",
+  "hp": 12,
+  "hero": {
+    "faceName": "Mister Fantastic",
+    "traits": [
+      "FANTASTIC FOUR",
+      "GENIUS"
+    ],
+    "atk": 1,
+    "thw": 3,
+    "def": 2,
+    "handSize": 4,
+    "keywords": [],
+    "text": {
+      "printed": "Flexibility — Response: After you spend a Superpower card as a resource or discard it from your hand without being played, return it to your hand. (Limit once per phase.)",
+      "current": "Flexibility — Response: After you spend a Superpower card as a resource or discard it from your hand without being played, return it to your hand. (Limit once per phase.)"
+    },
+    "flavor": "\"I've got powers you haven't even dreamed of!\"",
+    "abilities": [
+      {
+        "id": "x.mister-fantastic-dh.01a.flexibility",
+        "label": "Flexibility"
+      }
+    ]
+  },
+  "alterEgo": {
+    "faceName": "Reed Richards",
+    "traits": [
+      "GENIUS",
+      "SCIENTIST"
+    ],
+    "rec": 4,
+    "handSize": 5,
+    "keywords": [],
+    "text": {
+      "printed": "Great Minds — Resource: Exhaust Reed Richards → generate a [mental] resource ([mental] [mental] resources instead if Sue Storm is in play). If you paid for a Tech card using resources from this ability, ready Reed Richards. (Limit once per round.)",
+      "current": "Great Minds — Resource: Exhaust Reed Richards → generate a [mental] resource ([mental] [mental] resources instead if Sue Storm is in play). If you paid for a Tech card using resources from this ability, ready Reed Richards. (Limit once per round.)"
+    },
+    "abilities": [
+      {
+        "id": "x.mister-fantastic-dh.01b.great-minds",
+        "label": "Great Minds"
+      }
+    ]
+  },
+  "obligationCardId": "x.mister-fantastic-dh.17b",
+  "nemesisEncounterSetId": "mister-fantastic-dh-nemesis"
+}

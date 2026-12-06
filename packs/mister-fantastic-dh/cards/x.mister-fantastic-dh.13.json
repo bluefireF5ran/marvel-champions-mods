@@ -1,0 +1,33 @@
+{
+  "id": "x.mister-fantastic-dh.13",
+  "name": "Wizard",
+  "setCode": "mister-fantastic-dh",
+  "cycleId": "mister-fantastic-dh",
+  "collectorNumber": "1",
+  "quantityInSet": 1,
+  "unique": true,
+  "encounterSetIds": [
+    "mister-fantastic-dh-nemesis"
+  ],
+  "boostIcons": 2,
+  "type": "minion",
+  "atk": 3,
+  "sch": 3,
+  "hp": 3,
+  "nemesisMinion": true,
+  "traits": [
+    "CRIMINAL",
+    "GENIUS"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Each hero gets -1 THW.",
+    "current": "Each hero gets -1 THW."
+  },
+  "flavor": "\"I possess the greatest weapon of all -- the world's greatest brain!!\"",
+  "abilities": [
+    {
+      "id": "x.mister-fantastic-dh.13.wizard-constant"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "x.mister-fantastic-dh.16",
+  "name": "Execution",
+  "setCode": "mister-fantastic-dh",
+  "cycleId": "mister-fantastic-dh",
+  "collectorNumber": "5",
+  "quantityInSet": 1,
+  "unique": false,
+  "encounterSetIds": [
+    "mister-fantastic-dh-nemesis"
+  ],
+  "boostIcons": 3,
+  "type": "treachery",
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: Discard each Projection attachment in play. For each attachment discarded this way, each player must choose to either discard 2 cards from their hand or take 2 indirect damage. If no Projection attachments were discarded this way, shuffle Execution back into the encounter deck and this card gains surge.",
+    "current": "When Revealed: Discard each Projection attachment in play. For each attachment discarded this way, each player must choose to either discard 2 cards from their hand or take 2 indirect damage. If no Projection attachments were discarded this way, shuffle Execution back into the encounter deck and this card gains surge."
+  },
+  "abilities": [
+    {
+      "id": "x.mister-fantastic-dh.16.when-revealed"
+    }
+  ]
+}

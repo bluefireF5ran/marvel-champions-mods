@@ -1,0 +1,32 @@
+{
+  "id": "x.mister-fantastic-dh.14",
+  "name": "Hubris",
+  "setCode": "mister-fantastic-dh",
+  "cycleId": "mister-fantastic-dh",
+  "collectorNumber": "2",
+  "quantityInSet": 1,
+  "unique": false,
+  "encounterSetIds": [
+    "mister-fantastic-dh-nemesis"
+  ],
+  "boostIcons": 1,
+  "type": "side_scheme",
+  "startingThreat": {
+    "base": 1,
+    "perPlayer": 0
+  },
+  "icons": [
+    "hazard"
+  ],
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: Place X additional threat here, where X is the combined THW of all heroes.",
+    "current": "When Revealed: Place X additional threat here, where X is the combined THW of all heroes."
+  },
+  "abilities": [
+    {
+      "id": "x.mister-fantastic-dh.14.when-revealed"
+    }
+  ]
+}

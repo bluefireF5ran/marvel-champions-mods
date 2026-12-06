@@ -1,0 +1,34 @@
+{
+  "id": "x.mister-fantastic-dh.04",
+  "name": "Baxter Building",
+  "setCode": "mister-fantastic-dh",
+  "cycleId": "mister-fantastic-dh",
+  "collectorNumber": "3",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "support",
+  "aspect": "hero:x.mister-fantastic-dh.01a",
+  "deckLimit": 1,
+  "cost": 3,
+  "resourceIcons": {
+    "physical": 1
+  },
+  "traits": [
+    "FANTASTIC FOUR",
+    "LOCATION",
+    "TECH"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Alter-Ego Action: Exhaust Baxter Building → heal 2 damage from an identity.\nHero Action: Exhaust Baxter Building → search the top 4 cards of your deck for a Mister Fantastic card, then add it to your hand (top 8 instead if your hero has 10 or more hit points remaining).",
+    "current": "Alter-Ego Action: Exhaust Baxter Building → heal 2 damage from an identity.\nHero Action: Exhaust Baxter Building → search the top 4 cards of your deck for a Mister Fantastic card, then add it to your hand (top 8 instead if your hero has 10 or more hit points remaining)."
+  },
+  "abilities": [
+    {
+      "id": "x.mister-fantastic-dh.04.baxter-building-action"
+    },
+    {
+      "id": "x.mister-fantastic-dh.04.baxter-building-action-2"
+    }
+  ]
+}

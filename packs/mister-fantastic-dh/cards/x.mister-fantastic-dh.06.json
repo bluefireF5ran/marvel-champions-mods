@@ -1,0 +1,34 @@
+{
+  "id": "x.mister-fantastic-dh.06",
+  "name": "Unstable Uniform",
+  "setCode": "mister-fantastic-dh",
+  "cycleId": "mister-fantastic-dh",
+  "collectorNumber": "5",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "upgrade",
+  "aspect": "hero:x.mister-fantastic-dh.01a",
+  "deckLimit": 1,
+  "cost": 2,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "traits": [
+    "ARMOR",
+    "TECH"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Mister Fantastic gets +1 DEF.\nHero Response: After you defend against an attack, return the bottommost Mister Fantastic card from your discard pile to your hand.",
+    "current": "Mister Fantastic gets +1 DEF.\nHero Response: After you defend against an attack, return the bottommost Mister Fantastic card from your discard pile to your hand."
+  },
+  "flavor": "\"My costume's molecules shift.\" —Reed Richards",
+  "abilities": [
+    {
+      "id": "x.mister-fantastic-dh.06.unstable-uniform-constant"
+    },
+    {
+      "id": "x.mister-fantastic-dh.06.unstable-uniform-response"
+    }
+  ]
+}

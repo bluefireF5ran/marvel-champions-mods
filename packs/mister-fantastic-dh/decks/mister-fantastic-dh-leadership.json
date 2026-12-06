@@ -1,0 +1,126 @@
+{
+  "id": "mister-fantastic-dh-leadership",
+  "name": "Mister Fantastic - Leadership - Starter Deck",
+  "packCode": "mister-fantastic-dh",
+  "identityCardId": "x.mister-fantastic-dh.01a",
+  "aspects": [
+    "leadership"
+  ],
+  "provenance": {
+    "verified": false,
+    "sources": [
+      "Batch 3 handoff, decks/mister-fantastic-leadership.json (Mister Fantastic - Leadership - Starter Deck): Starter deck from the author's deck list (40 cards).",
+      "Substituted until a pack can require another (registry refuses requires.packs): the FF campaign basics Brainstorm (ally, ff-campaign-cards-dh 01), The Thing (ally, 06), Better Together (event, 11) and Smart Move (event, 12) are replaced by Leadership or basic base-game cards of the same type and cost: Blade (21019), Vision (01068), Morale Boost (05032), Ready for Action (04017). Restore the originals once ff-campaign-cards-dh can be required."
+    ]
+  },
+  "cards": [
+    {
+      "cardId": "x.mister-fantastic-dh.02",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.mister-fantastic-dh.03",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.mister-fantastic-dh.04",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.mister-fantastic-dh.05",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.mister-fantastic-dh.06",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.mister-fantastic-dh.07",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.mister-fantastic-dh.08",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.mister-fantastic-dh.09",
+      "quantity": 2
+    },
+    {
+      "cardId": "x.mister-fantastic-dh.10",
+      "quantity": 3
+    },
+    {
+      "cardId": "x.mister-fantastic-dh.11",
+      "quantity": 2
+    },
+    {
+      "cardId": "x.mister-fantastic-dh.12",
+      "quantity": 1
+    },
+    {
+      "cardId": "12011",
+      "quantity": 1
+    },
+    {
+      "cardId": "01066",
+      "quantity": 1
+    },
+    {
+      "cardId": "12013",
+      "quantity": 1
+    },
+    {
+      "cardId": "01072",
+      "quantity": 2
+    },
+    {
+      "cardId": "01074",
+      "quantity": 3
+    },
+    {
+      "cardId": "12017",
+      "quantity": 3
+    },
+    {
+      "cardId": "12018",
+      "quantity": 3
+    },
+    {
+      "cardId": "21019",
+      "quantity": 1
+    },
+    {
+      "cardId": "01068",
+      "quantity": 1
+    },
+    {
+      "cardId": "12033",
+      "quantity": 3
+    },
+    {
+      "cardId": "05032",
+      "quantity": 1
+    },
+    {
+      "cardId": "04017",
+      "quantity": 1
+    },
+    {
+      "cardId": "01088",
+      "quantity": 1
+    },
+    {
+      "cardId": "01089",
+      "quantity": 1
+    },
+    {
+      "cardId": "01090",
+      "quantity": 1
+    },
+    {
+      "cardId": "01091",
+      "quantity": 1
+    }
+  ]
+}

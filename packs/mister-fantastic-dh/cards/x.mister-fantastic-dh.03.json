@@ -1,0 +1,33 @@
+{
+  "id": "x.mister-fantastic-dh.03",
+  "name": "H.E.R.B.I.E.",
+  "setCode": "mister-fantastic-dh",
+  "cycleId": "mister-fantastic-dh",
+  "collectorNumber": "2",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "support",
+  "aspect": "hero:x.mister-fantastic-dh.01a",
+  "deckLimit": 1,
+  "cost": 3,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [
+    "ROBOT",
+    "TECH"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Action: Exhaust H.E.R.B.I.E. → discard X cards from your hand, then draw X cards.\nAction: Exhaust then discard H.E.R.B.I.E. → draw X cards, then discard X cards from your hand.",
+    "current": "Action: Exhaust H.E.R.B.I.E. → discard X cards from your hand, then draw X cards.\nAction: Exhaust then discard H.E.R.B.I.E. → draw X cards, then discard X cards from your hand."
+  },
+  "abilities": [
+    {
+      "id": "x.mister-fantastic-dh.03.h-e-r-b-i-e-action"
+    },
+    {
+      "id": "x.mister-fantastic-dh.03.h-e-r-b-i-e-action-2"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "x.mister-fantastic-dh.11",
+  "name": "Slippery",
+  "setCode": "mister-fantastic-dh",
+  "cycleId": "mister-fantastic-dh",
+  "collectorNumber": "13",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.mister-fantastic-dh.01a",
+  "deckLimit": 2,
+  "cost": 0,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [
+    "SUPERPOWER"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Interrupt: When you would take any amount of damage, prevent 2 of that damage and draw 2 cards.",
+    "current": "Interrupt: When you would take any amount of damage, prevent 2 of that damage and draw 2 cards."
+  },
+  "flavor": "\"Good thing I saved some unstable molecules for the towels!\" —Mister Fantastic",
+  "abilities": [
+    {
+      "id": "x.mister-fantastic-dh.11.slippery-interrupt"
+    }
+  ]
+}

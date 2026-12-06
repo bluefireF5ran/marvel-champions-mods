@@ -1,0 +1,38 @@
+{
+  "id": "x.mister-fantastic-dh.15",
+  "name": "Projection",
+  "setCode": "mister-fantastic-dh",
+  "cycleId": "mister-fantastic-dh",
+  "collectorNumber": "3",
+  "quantityInSet": 2,
+  "unique": false,
+  "encounterSetIds": [
+    "mister-fantastic-dh-nemesis"
+  ],
+  "boostIcons": 0,
+  "starIcon": true,
+  "type": "attachment",
+  "attachesTo": {
+    "kind": "yourIdentity"
+  },
+  "traits": [],
+  "keywords": [
+    {
+      "name": "incite",
+      "value": 1
+    },
+    {
+      "name": "surge"
+    }
+  ],
+  "text": {
+    "printed": "Incite 1. Surge.\nAttach to your identity card.\n\n[star] Boost: Attach to your identity card.",
+    "current": "Incite 1. Surge.\nAttach to your identity card.\n\n[star] Boost: Attach to your identity card."
+  },
+  "flavor": "\"As is your nature, clod... you look, but you do not see... the FULL picture.\" —Wizard",
+  "abilities": [
+    {
+      "id": "x.mister-fantastic-dh.15.boost"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "x.mister-fantastic-dh.09",
+  "name": "Stretched Thin",
+  "setCode": "mister-fantastic-dh",
+  "cycleId": "mister-fantastic-dh",
+  "collectorNumber": "8",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.mister-fantastic-dh.01a",
+  "deckLimit": 2,
+  "cost": 1,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [
+    "SUPERPOWER",
+    "THWART"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Action (thwart): Remove 2 threat from a scheme. Then, if you have no cards remaining in your hand, remove 1 threat from each scheme in play.",
+    "current": "Hero Action (thwart): Remove 2 threat from a scheme. Then, if you have no cards remaining in your hand, remove 1 threat from each scheme in play."
+  },
+  "flavor": "\"I know what I have to do to fix it...to make things right. Every problem can be solved.\" —Mister Fantastic",
+  "abilities": [
+    {
+      "id": "x.mister-fantastic-dh.09.stretched-thin-action"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "x.mister-fantastic-dh.05",
+  "name": "Fantasticar",
+  "setCode": "mister-fantastic-dh",
+  "cycleId": "mister-fantastic-dh",
+  "collectorNumber": "4",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "support",
+  "aspect": "hero:x.mister-fantastic-dh.01a",
+  "deckLimit": 1,
+  "cost": 3,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "traits": [
+    "TECH",
+    "VEHICLE"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Mister Fantastic gets +1 hand size.\nHero Action: Exhaust Fantasticar → choose a player in hero form. Reduce the cost of the next event card that player plays this phase by 1.",
+    "current": "Mister Fantastic gets +1 hand size.\nHero Action: Exhaust Fantasticar → choose a player in hero form. Reduce the cost of the next event card that player plays this phase by 1."
+  },
+  "abilities": [
+    {
+      "id": "x.mister-fantastic-dh.05.fantasticar-constant"
+    },
+    {
+      "id": "x.mister-fantastic-dh.05.fantasticar-action"
+    }
+  ]
+}
