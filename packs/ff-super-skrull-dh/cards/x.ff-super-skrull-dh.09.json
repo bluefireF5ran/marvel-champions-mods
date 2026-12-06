@@ -1,0 +1,45 @@
+{
+  "id": "x.ff-super-skrull-dh.09",
+  "name": "Fantastic Flexibility",
+  "setCode": "ff-super-skrull-dh",
+  "cycleId": "ff-super-skrull-dh",
+  "collectorNumber": "9",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "attachment",
+  "encounterSetIds": [
+    "ff-super-skrull-dh-super-skrull"
+  ],
+  "attachesTo": {
+    "kind": "namedVillain",
+    "name": "Super-Skrull"
+  },
+  "statModifiers": {
+    "sch": 1
+  },
+  "statStars": [
+    "sch"
+  ],
+  "boostIcons": 0,
+  "starIcon": true,
+  "traits": [
+    "SHAPESHIFTING",
+    "SUPERPOWER"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Attach to Super-Skrull.\n[star] Forced Interrupt: When Super-Skrull schemes, place 1 additional threat on each side scheme.\nHero Action: Spend [energy] [mental] resources → discard this card.\n[star] Boost: Reveal this card.",
+    "current": "Attach to Super-Skrull.\n[star] Forced Interrupt: When Super-Skrull schemes, place 1 additional threat on each side scheme.\nHero Action: Spend [energy] [mental] resources → discard this card.\n[star] Boost: Reveal this card."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-super-skrull-dh.09.forced-interrupt"
+    },
+    {
+      "id": "x.ff-super-skrull-dh.09.hero-action"
+    },
+    {
+      "id": "x.ff-super-skrull-dh.09.boost"
+    }
+  ]
+}

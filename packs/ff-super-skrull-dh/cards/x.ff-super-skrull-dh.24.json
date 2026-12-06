@@ -1,0 +1,25 @@
+{
+  "id": "x.ff-super-skrull-dh.24",
+  "name": "Invisible Suckerpunch",
+  "setCode": "ff-super-skrull-dh",
+  "cycleId": "ff-super-skrull-dh",
+  "collectorNumber": "29-30",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "treachery",
+  "encounterSetIds": [
+    "ff-super-skrull-dh-super-skrull"
+  ],
+  "boostIcons": 1,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: Deal 3 damage to your identity. If you would be defeated this way, you may discard your hand and exhaust your identity instead.",
+    "current": "When Revealed: Deal 3 damage to your identity. If you would be defeated this way, you may discard your hand and exhaust your identity instead."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-super-skrull-dh.24.when-revealed"
+    }
+  ]
+}

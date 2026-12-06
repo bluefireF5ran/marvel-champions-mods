@@ -1,0 +1,35 @@
+{
+  "id": "x.ff-super-skrull-dh.16",
+  "name": "Stone Stabilizing",
+  "setCode": "ff-super-skrull-dh",
+  "cycleId": "ff-super-skrull-dh",
+  "collectorNumber": "16",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "side_scheme",
+  "encounterSetIds": [
+    "ff-super-skrull-dh-super-skrull"
+  ],
+  "startingThreat": {
+    "base": 0,
+    "perPlayer": 3
+  },
+  "icons": [
+    "acceleration"
+  ],
+  "boostIcons": 2,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Stone attachments cannot be discarded.\nWhen Revealed: Discard 5 cards from the encounter deck. If a Stone attachment was discarded in this way, reveal it.\n[acceleration]",
+    "current": "Stone attachments cannot be discarded.\nWhen Revealed: Discard 5 cards from the encounter deck. If a Stone attachment was discarded in this way, reveal it.\n[acceleration]"
+  },
+  "abilities": [
+    {
+      "id": "x.ff-super-skrull-dh.16.constant"
+    },
+    {
+      "id": "x.ff-super-skrull-dh.16.when-revealed"
+    }
+  ]
+}

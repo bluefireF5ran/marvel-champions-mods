@@ -1,0 +1,25 @@
+{
+  "id": "x.ff-super-skrull-dh.25",
+  "name": "Stone Strength",
+  "setCode": "ff-super-skrull-dh",
+  "cycleId": "ff-super-skrull-dh",
+  "collectorNumber": "31-32",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "treachery",
+  "encounterSetIds": [
+    "ff-super-skrull-dh-super-skrull"
+  ],
+  "boostIcons": 2,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: Super-Skrull attacks you. This attack gains overkill.",
+    "current": "When Revealed: Super-Skrull attacks you. This attack gains overkill."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-super-skrull-dh.25.when-revealed"
+    }
+  ]
+}

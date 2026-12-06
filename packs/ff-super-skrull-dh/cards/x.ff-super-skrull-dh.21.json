@@ -1,0 +1,38 @@
+{
+  "id": "x.ff-super-skrull-dh.21",
+  "name": "Preak",
+  "setCode": "ff-super-skrull-dh",
+  "cycleId": "ff-super-skrull-dh",
+  "collectorNumber": "21",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "minion",
+  "encounterSetIds": [
+    "ff-super-skrull-dh-super-skrull"
+  ],
+  "atk": 1,
+  "sch": 1,
+  "hp": 8,
+  "statStars": [
+    "atk"
+  ],
+  "boostIcons": 3,
+  "traits": [
+    "ALIEN",
+    "ELITE"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "[star] Preak attacks once for each clone counter here.\nForced Response: After Preak takes damage, place a clone counter here.",
+    "current": "[star] Preak attacks once for each clone counter here.\nForced Response: After Preak takes damage, place a clone counter here."
+  },
+  "flavor": "\"Let's fight.\"",
+  "abilities": [
+    {
+      "id": "x.ff-super-skrull-dh.21.constant"
+    },
+    {
+      "id": "x.ff-super-skrull-dh.21.forced-response"
+    }
+  ]
+}

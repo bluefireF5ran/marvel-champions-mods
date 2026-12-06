@@ -1,0 +1,25 @@
+{
+  "id": "x.ff-super-skrull-dh.27",
+  "name": "Fiery Fists",
+  "setCode": "ff-super-skrull-dh",
+  "cycleId": "ff-super-skrull-dh",
+  "collectorNumber": "35-36",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "treachery",
+  "encounterSetIds": [
+    "ff-super-skrull-dh-super-skrull"
+  ],
+  "boostIcons": 2,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: Choose 3 of the following (you may choose the same option multiple times):\n• Deal 1 damage to your identity.\n• Discard 1 card from your hand.",
+    "current": "When Revealed: Choose 3 of the following (you may choose the same option multiple times):\n• Deal 1 damage to your identity.\n• Discard 1 card from your hand."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-super-skrull-dh.27.when-revealed"
+    }
+  ]
+}

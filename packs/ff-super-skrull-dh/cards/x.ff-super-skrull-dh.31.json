@@ -1,0 +1,26 @@
+{
+  "id": "x.ff-super-skrull-dh.31",
+  "name": "Stabilized: Fire",
+  "setCode": "ff-super-skrull-dh",
+  "cycleId": "ff-super-skrull-dh",
+  "collectorNumber": "40",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "environment",
+  "encounterSetIds": [
+    "ff-super-skrull-dh-super-skrull"
+  ],
+  "boostIcons": 0,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Attachments with the Fire trait cannot be discarded.",
+    "current": "Attachments with the Fire trait cannot be discarded."
+  },
+  "flavor": "\"Flame. On.\"",
+  "abilities": [
+    {
+      "id": "x.ff-super-skrull-dh.31.constant"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "x.ff-super-skrull-dh.18",
+  "name": "Fire Stabilizing",
+  "setCode": "ff-super-skrull-dh",
+  "cycleId": "ff-super-skrull-dh",
+  "collectorNumber": "18",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "side_scheme",
+  "encounterSetIds": [
+    "ff-super-skrull-dh-super-skrull"
+  ],
+  "startingThreat": {
+    "base": 0,
+    "perPlayer": 3
+  },
+  "icons": [
+    "acceleration"
+  ],
+  "boostIcons": 2,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Fire attachments cannot be discarded.\nWhen Revealed: Discard 5 cards from the encounter deck. If a Fire attachment was discarded in this way, reveal it.\n[acceleration]",
+    "current": "Fire attachments cannot be discarded.\nWhen Revealed: Discard 5 cards from the encounter deck. If a Fire attachment was discarded in this way, reveal it.\n[acceleration]"
+  },
+  "abilities": [
+    {
+      "id": "x.ff-super-skrull-dh.18.constant"
+    },
+    {
+      "id": "x.ff-super-skrull-dh.18.when-revealed"
+    }
+  ]
+}

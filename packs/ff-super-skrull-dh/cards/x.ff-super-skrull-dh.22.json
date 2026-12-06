@@ -1,0 +1,32 @@
+{
+  "id": "x.ff-super-skrull-dh.22",
+  "name": "Skrull Aerialist",
+  "setCode": "ff-super-skrull-dh",
+  "cycleId": "ff-super-skrull-dh",
+  "collectorNumber": "22-24",
+  "quantityInSet": 3,
+  "unique": false,
+  "type": "minion",
+  "encounterSetIds": [
+    "ff-super-skrull-dh-super-skrull"
+  ],
+  "atk": 2,
+  "sch": 1,
+  "hp": 5,
+  "boostIcons": 1,
+  "traits": [
+    "AERIAL",
+    "SKRULL"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Forced Response: After Skrull Aerialist schemes, discard a card from the encounter deck. If an attachment is discarded this way, reveal it.",
+    "current": "Forced Response: After Skrull Aerialist schemes, discard a card from the encounter deck. If an attachment is discarded this way, reveal it."
+  },
+  "flavor": "\"Our scientists can help you, my liege.\"",
+  "abilities": [
+    {
+      "id": "x.ff-super-skrull-dh.22.forced-response"
+    }
+  ]
+}

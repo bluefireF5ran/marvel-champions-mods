@@ -1,0 +1,105 @@
+{
+  "id": "x.ff-super-skrull-dh.01",
+  "name": "Super-Skrull",
+  "setCode": "ff-super-skrull-dh",
+  "cycleId": "ff-super-skrull-dh",
+  "collectorNumber": "1/2/3",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "villain",
+  "encounterSetIds": [
+    "ff-super-skrull-dh-super-skrull"
+  ],
+  "sides": [
+    {
+      "side": "A",
+      "name": "Super-Skrull",
+      "stages": [
+        {
+          "stageNumber": 1,
+          "hp": {
+            "base": 0,
+            "perPlayer": 14
+          },
+          "atk": 1,
+          "sch": 1,
+          "text": {
+            "printed": "[star] Forced Interrupt: When Super-Skrull activates, if he has an attachment with the:\n• Fire or Stone trait, he gets +1 ATK for that activation.\n• Invisibility or Shapeshifting trait, he gets +1 SCH for that activation.",
+            "current": "[star] Forced Interrupt: When Super-Skrull activates, if he has an attachment with the:\n• Fire or Stone trait, he gets +1 ATK for that activation.\n• Invisibility or Shapeshifting trait, he gets +1 SCH for that activation."
+          },
+          "traits": [
+            "SKRULL",
+            "SOLDIER"
+          ],
+          "keywords": [],
+          "abilities": [
+            {
+              "id": "x.ff-super-skrull-dh.01.forced-interrupt-i"
+            }
+          ],
+          "statStars": [
+            "atk",
+            "sch"
+          ]
+        },
+        {
+          "stageNumber": 2,
+          "hp": {
+            "base": 0,
+            "perPlayer": 18
+          },
+          "atk": 2,
+          "sch": 2,
+          "text": {
+            "printed": "[star] Forced Interrupt: When Super-Skrull activates, if he has an attachment with the:\n• Fire or Stone trait, he gets +1 ATK for that activation.\n• Invisibility or Shapeshifting trait, he gets +1 SCH for that activation.",
+            "current": "[star] Forced Interrupt: When Super-Skrull activates, if he has an attachment with the:\n• Fire or Stone trait, he gets +1 ATK for that activation.\n• Invisibility or Shapeshifting trait, he gets +1 SCH for that activation."
+          },
+          "traits": [
+            "SKRULL",
+            "SOLDIER"
+          ],
+          "keywords": [],
+          "abilities": [
+            {
+              "id": "x.ff-super-skrull-dh.01.forced-interrupt-ii"
+            }
+          ],
+          "statStars": [
+            "atk",
+            "sch"
+          ]
+        },
+        {
+          "stageNumber": 3,
+          "hp": {
+            "base": 0,
+            "perPlayer": 22
+          },
+          "atk": 3,
+          "sch": 2,
+          "text": {
+            "printed": "[star] Forced Interrupt: When Super-Skrull activates, if he has an attachment with the:\n• Fire or Stone trait, he gets +1 ATK for that activation.\n• Invisibility or Shapeshifting trait, he gets +1 SCH for that activation.\nWhen Revealed: Reveal the top card of the Stabilized Powers deck.",
+            "current": "[star] Forced Interrupt: When Super-Skrull activates, if he has an attachment with the:\n• Fire or Stone trait, he gets +1 ATK for that activation.\n• Invisibility or Shapeshifting trait, he gets +1 SCH for that activation.\nWhen Revealed: Reveal the top card of the Stabilized Powers deck."
+          },
+          "traits": [
+            "SKRULL",
+            "SOLDIER"
+          ],
+          "keywords": [],
+          "abilities": [
+            {
+              "id": "x.ff-super-skrull-dh.01.forced-interrupt-iii"
+            },
+            {
+              "id": "x.ff-super-skrull-dh.01.when-revealed-iii"
+            }
+          ],
+          "statStars": [
+            "atk",
+            "sch"
+          ]
+        }
+      ]
+    }
+  ]
+}

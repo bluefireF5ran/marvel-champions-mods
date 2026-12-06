@@ -1,0 +1,45 @@
+{
+  "id": "x.ff-super-skrull-dh.08",
+  "name": "Built to Clobber",
+  "setCode": "ff-super-skrull-dh",
+  "cycleId": "ff-super-skrull-dh",
+  "collectorNumber": "8",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "attachment",
+  "encounterSetIds": [
+    "ff-super-skrull-dh-super-skrull"
+  ],
+  "attachesTo": {
+    "kind": "namedVillain",
+    "name": "Super-Skrull"
+  },
+  "statModifiers": {
+    "atk": 1
+  },
+  "statStars": [
+    "atk"
+  ],
+  "boostIcons": 1,
+  "starIcon": true,
+  "traits": [
+    "STONE",
+    "SUPERPOWER"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Attach to Super-Skrull.\n[star] Forced Interrupt: When Super-Skrull attacks, that attack gains overkill.\nHero Action: Spend [energy] [physical] resources → discard this card.\n[star] Boost: Reveal this card.",
+    "current": "Attach to Super-Skrull.\n[star] Forced Interrupt: When Super-Skrull attacks, that attack gains overkill.\nHero Action: Spend [energy] [physical] resources → discard this card.\n[star] Boost: Reveal this card."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-super-skrull-dh.08.forced-interrupt"
+    },
+    {
+      "id": "x.ff-super-skrull-dh.08.hero-action"
+    },
+    {
+      "id": "x.ff-super-skrull-dh.08.boost"
+    }
+  ]
+}

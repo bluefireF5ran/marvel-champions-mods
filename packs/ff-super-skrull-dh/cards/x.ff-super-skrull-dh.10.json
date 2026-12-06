@@ -1,0 +1,41 @@
+{
+  "id": "x.ff-super-skrull-dh.10",
+  "name": "Flame Thrower",
+  "setCode": "ff-super-skrull-dh",
+  "cycleId": "ff-super-skrull-dh",
+  "collectorNumber": "10",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "attachment",
+  "encounterSetIds": [
+    "ff-super-skrull-dh-super-skrull"
+  ],
+  "attachesTo": {
+    "kind": "namedVillain",
+    "name": "Super-Skrull"
+  },
+  "statModifiers": {
+    "atk": 1
+  },
+  "statStars": [
+    "atk"
+  ],
+  "boostIcons": 3,
+  "traits": [
+    "FIRE",
+    "SUPERPOWER"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Attach to Super-Skrull.\n[star] Forced Response: After Super-Skrull damages your hero, discard a card from your hand or take 1 additional damage.\nHero Action: Spend [mental] [mental] resources → discard this card.",
+    "current": "Attach to Super-Skrull.\n[star] Forced Response: After Super-Skrull damages your hero, discard a card from your hand or take 1 additional damage.\nHero Action: Spend [mental] [mental] resources → discard this card."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-super-skrull-dh.10.forced-response"
+    },
+    {
+      "id": "x.ff-super-skrull-dh.10.hero-action"
+    }
+  ]
+}

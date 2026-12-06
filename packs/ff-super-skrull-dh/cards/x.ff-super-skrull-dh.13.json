@@ -1,0 +1,39 @@
+{
+  "id": "x.ff-super-skrull-dh.13",
+  "name": "Adaptive Agility",
+  "setCode": "ff-super-skrull-dh",
+  "cycleId": "ff-super-skrull-dh",
+  "collectorNumber": "13",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "attachment",
+  "encounterSetIds": [
+    "ff-super-skrull-dh-super-skrull"
+  ],
+  "attachesTo": {
+    "kind": "namedVillain",
+    "name": "Super-Skrull"
+  },
+  "boostIcons": 0,
+  "starIcon": true,
+  "traits": [
+    "SHAPESHIFTING",
+    "SUPERPOWER"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Attach to Super-Skrull.\nForced Interrupt: When Super-Skrull would take damage, reduce that damage by 1.\nHero Action: Spend [physical] [wild] resources → discard this card.\n[star] Boost: Reveal this card.",
+    "current": "Attach to Super-Skrull.\nForced Interrupt: When Super-Skrull would take damage, reduce that damage by 1.\nHero Action: Spend [physical] [wild] resources → discard this card.\n[star] Boost: Reveal this card."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-super-skrull-dh.13.forced-interrupt"
+    },
+    {
+      "id": "x.ff-super-skrull-dh.13.hero-action"
+    },
+    {
+      "id": "x.ff-super-skrull-dh.13.boost"
+    }
+  ]
+}

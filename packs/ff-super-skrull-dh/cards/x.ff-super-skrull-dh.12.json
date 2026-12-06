@@ -1,0 +1,39 @@
+{
+  "id": "x.ff-super-skrull-dh.12",
+  "name": "Hard Hide",
+  "setCode": "ff-super-skrull-dh",
+  "cycleId": "ff-super-skrull-dh",
+  "collectorNumber": "12",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "attachment",
+  "encounterSetIds": [
+    "ff-super-skrull-dh-super-skrull"
+  ],
+  "attachesTo": {
+    "kind": "namedVillain",
+    "name": "Super-Skrull"
+  },
+  "boostIcons": 0,
+  "starIcon": true,
+  "traits": [
+    "STONE",
+    "SUPERPOWER"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Attach to Super-Skrull.\nForced Response: After your turn ends, give Super-Skrull a tough status card. If Super-Skrull is already tough, heal 1 damage from him instead.\nHero Action: Spend [energy] [wild] resources → discard this card.\n[star] Boost: Reveal this card.",
+    "current": "Attach to Super-Skrull.\nForced Response: After your turn ends, give Super-Skrull a tough status card. If Super-Skrull is already tough, heal 1 damage from him instead.\nHero Action: Spend [energy] [wild] resources → discard this card.\n[star] Boost: Reveal this card."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-super-skrull-dh.12.forced-response"
+    },
+    {
+      "id": "x.ff-super-skrull-dh.12.hero-action"
+    },
+    {
+      "id": "x.ff-super-skrull-dh.12.boost"
+    }
+  ]
+}

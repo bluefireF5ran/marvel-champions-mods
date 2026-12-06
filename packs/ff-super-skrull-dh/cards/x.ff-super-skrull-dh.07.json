@@ -1,0 +1,41 @@
+{
+  "id": "x.ff-super-skrull-dh.07",
+  "name": "Force Fields",
+  "setCode": "ff-super-skrull-dh",
+  "cycleId": "ff-super-skrull-dh",
+  "collectorNumber": "7",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "attachment",
+  "encounterSetIds": [
+    "ff-super-skrull-dh-super-skrull"
+  ],
+  "attachesTo": {
+    "kind": "namedVillain",
+    "name": "Super-Skrull"
+  },
+  "statModifiers": {
+    "atk": 1
+  },
+  "statStars": [
+    "atk"
+  ],
+  "boostIcons": 2,
+  "traits": [
+    "INVISIBILITY",
+    "SUPERPOWER"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Attach to Super-Skrull.\n[star] Forced Interrupt: When Super-Skrull attacks you, only your hero can defend against that attack.\nHero Action: Spend [mental] [physical] resources → discard this card.",
+    "current": "Attach to Super-Skrull.\n[star] Forced Interrupt: When Super-Skrull attacks you, only your hero can defend against that attack.\nHero Action: Spend [mental] [physical] resources → discard this card."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-super-skrull-dh.07.forced-interrupt"
+    },
+    {
+      "id": "x.ff-super-skrull-dh.07.hero-action"
+    }
+  ]
+}

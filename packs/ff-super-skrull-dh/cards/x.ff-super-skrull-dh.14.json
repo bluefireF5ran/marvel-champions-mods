@@ -1,0 +1,39 @@
+{
+  "id": "x.ff-super-skrull-dh.14",
+  "name": "Scorching Skin",
+  "setCode": "ff-super-skrull-dh",
+  "cycleId": "ff-super-skrull-dh",
+  "collectorNumber": "14",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "attachment",
+  "encounterSetIds": [
+    "ff-super-skrull-dh-super-skrull"
+  ],
+  "attachesTo": {
+    "kind": "namedVillain",
+    "name": "Super-Skrull"
+  },
+  "boostIcons": 0,
+  "starIcon": true,
+  "traits": [
+    "FIRE",
+    "SUPERPOWER"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Attach to Super-Skrull.\nSuper-Skrull gains retaliate 1.\nHero Action: Spend [mental] [wild] resources → discard this card.\n[star] Boost: Reveal this card.",
+    "current": "Attach to Super-Skrull.\nSuper-Skrull gains retaliate 1.\nHero Action: Spend [mental] [wild] resources → discard this card.\n[star] Boost: Reveal this card."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-super-skrull-dh.14.constant"
+    },
+    {
+      "id": "x.ff-super-skrull-dh.14.hero-action"
+    },
+    {
+      "id": "x.ff-super-skrull-dh.14.boost"
+    }
+  ]
+}

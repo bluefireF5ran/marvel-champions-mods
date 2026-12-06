@@ -1,0 +1,26 @@
+{
+  "id": "x.ff-super-skrull-dh.30",
+  "name": "Stabilized: Stone",
+  "setCode": "ff-super-skrull-dh",
+  "cycleId": "ff-super-skrull-dh",
+  "collectorNumber": "39",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "environment",
+  "encounterSetIds": [
+    "ff-super-skrull-dh-super-skrull"
+  ],
+  "boostIcons": 0,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Attachments with the Stone trait cannot be discarded.",
+    "current": "Attachments with the Stone trait cannot be discarded."
+  },
+  "flavor": "\"--time to what? ROCK? That's what you were gonna say, wasn't it? Laaame.\" —Ms. Marvel",
+  "abilities": [
+    {
+      "id": "x.ff-super-skrull-dh.30.constant"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "x.ff-super-skrull-dh.11",
+  "name": "Vanishing Veneer",
+  "setCode": "ff-super-skrull-dh",
+  "cycleId": "ff-super-skrull-dh",
+  "collectorNumber": "11",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "attachment",
+  "encounterSetIds": [
+    "ff-super-skrull-dh-super-skrull"
+  ],
+  "attachesTo": {
+    "kind": "namedVillain",
+    "name": "Super-Skrull"
+  },
+  "statModifiers": {
+    "sch": 1
+  },
+  "boostIcons": 0,
+  "starIcon": true,
+  "traits": [
+    "INVISIBILITY",
+    "SUPERPOWER"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Attach to Super-Skrull.\nTreat each minion as if they have the guard keyword.\nHero Action: Spend [energy] [energy] resources → discard this card.\n[star] Boost: Reveal this card.",
+    "current": "Attach to Super-Skrull.\nTreat each minion as if they have the guard keyword.\nHero Action: Spend [energy] [energy] resources → discard this card.\n[star] Boost: Reveal this card."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-super-skrull-dh.11.constant"
+    },
+    {
+      "id": "x.ff-super-skrull-dh.11.hero-action"
+    },
+    {
+      "id": "x.ff-super-skrull-dh.11.boost"
+    }
+  ]
+}

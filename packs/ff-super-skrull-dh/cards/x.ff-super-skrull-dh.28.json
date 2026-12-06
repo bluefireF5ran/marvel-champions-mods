@@ -1,0 +1,26 @@
+{
+  "id": "x.ff-super-skrull-dh.28",
+  "name": "Stabilized: Invisibility",
+  "setCode": "ff-super-skrull-dh",
+  "cycleId": "ff-super-skrull-dh",
+  "collectorNumber": "37",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "environment",
+  "encounterSetIds": [
+    "ff-super-skrull-dh-super-skrull"
+  ],
+  "boostIcons": 0,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Attachments with the Invisibility trait cannot be discarded.",
+    "current": "Attachments with the Invisibility trait cannot be discarded."
+  },
+  "flavor": "\"...Now you don't.\" —Super-Skrull",
+  "abilities": [
+    {
+      "id": "x.ff-super-skrull-dh.28.constant"
+    }
+  ]
+}

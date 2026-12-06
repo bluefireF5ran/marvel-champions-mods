@@ -1,0 +1,40 @@
+{
+  "id": "x.ff-super-skrull-dh.23",
+  "name": "Skrull Soldier",
+  "setCode": "ff-super-skrull-dh",
+  "cycleId": "ff-super-skrull-dh",
+  "collectorNumber": "25-28",
+  "quantityInSet": 4,
+  "unique": false,
+  "type": "minion",
+  "encounterSetIds": [
+    "ff-super-skrull-dh-super-skrull"
+  ],
+  "atk": 2,
+  "sch": 1,
+  "hp": 4,
+  "statStars": [
+    "atk"
+  ],
+  "boostIcons": 1,
+  "traits": [
+    "SKRULL",
+    "SOLDIER"
+  ],
+  "keywords": [
+    {
+      "name": "incite",
+      "value": 1
+    }
+  ],
+  "text": {
+    "printed": "Incite 1.\n[star] Skrull Soldier's attacks gain piercing and ranged.",
+    "current": "Incite 1.\n[star] Skrull Soldier's attacks gain piercing and ranged."
+  },
+  "flavor": "\"You may be packing heat, Sir, but so are we!\"",
+  "abilities": [
+    {
+      "id": "x.ff-super-skrull-dh.23.constant"
+    }
+  ]
+}

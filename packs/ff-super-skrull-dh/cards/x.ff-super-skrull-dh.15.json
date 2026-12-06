@@ -1,0 +1,35 @@
+{
+  "id": "x.ff-super-skrull-dh.15",
+  "name": "Invisibility Stabilizing",
+  "setCode": "ff-super-skrull-dh",
+  "cycleId": "ff-super-skrull-dh",
+  "collectorNumber": "15",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "side_scheme",
+  "encounterSetIds": [
+    "ff-super-skrull-dh-super-skrull"
+  ],
+  "startingThreat": {
+    "base": 0,
+    "perPlayer": 3
+  },
+  "icons": [
+    "acceleration"
+  ],
+  "boostIcons": 2,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Invisibility attachments cannot be discarded.\nWhen Revealed: Discard 5 cards from the encounter deck. If an Invisibility attachment was discarded in this way, reveal it.\n[acceleration]",
+    "current": "Invisibility attachments cannot be discarded.\nWhen Revealed: Discard 5 cards from the encounter deck. If an Invisibility attachment was discarded in this way, reveal it.\n[acceleration]"
+  },
+  "abilities": [
+    {
+      "id": "x.ff-super-skrull-dh.15.constant"
+    },
+    {
+      "id": "x.ff-super-skrull-dh.15.when-revealed"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": "x.ff-super-skrull-dh.04a",
+  "name": "Enraged Escapee",
+  "setCode": "ff-super-skrull-dh",
+  "cycleId": "ff-super-skrull-dh",
+  "collectorNumber": "4A/4B/5A/5B/6A/6B",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "main_scheme",
+  "encounterSetIds": [
+    "ff-super-skrull-dh-super-skrull"
+  ],
+  "stages": [
+    {
+      "stageNumber": 1,
+      "name": "Enraged Escapee",
+      "startingThreat": {
+        "base": 0,
+        "perPlayer": 0
+      },
+      "targetThreat": {
+        "base": 0,
+        "perPlayer": 6
+      },
+      "acceleration": {
+        "base": 0,
+        "perPlayer": 1
+      },
+      "icons": [],
+      "text": {
+        "printed": "When Revealed: Reveal the top card of the Stabilized Powers deck.\nWhen Completed: Reveal the top card of the Stabilized Powers deck.",
+        "current": "When Revealed: Reveal the top card of the Stabilized Powers deck.\nWhen Completed: Reveal the top card of the Stabilized Powers deck."
+      },
+      "traits": [],
+      "keywords": [],
+      "abilities": [
+        {
+          "id": "x.ff-super-skrull-dh.04b.when-revealed"
+        },
+        {
+          "id": "x.ff-super-skrull-dh.04b.when-completed"
+        }
+      ],
+      "aSide": {
+        "text": {
+          "printed": "Contents: Super-Skrull (I) and Super-Skrull (II). (Super-Skrull (II) and Super-Skrull (III) for expert.) Super-Skrull and Standard encounter sets. One modular encounter set (recommended: Experimental Weapons).\nSetup: Set aside the four environment cards from the Super-Skrull encounter set to create the Stabilized Powers deck and put it next to the main scheme. Advance to stage 1B.",
+          "current": "Contents: Super-Skrull (I) and Super-Skrull (II). (Super-Skrull (II) and Super-Skrull (III) for expert.) Super-Skrull and Standard encounter sets. One modular encounter set (recommended: Experimental Weapons).\nSetup: Set aside the four environment cards from the Super-Skrull encounter set to create the Stabilized Powers deck and put it next to the main scheme. Advance to stage 1B."
+        },
+        "abilities": [
+          {
+            "id": "x.ff-super-skrull-dh.04a.setup"
+          }
+        ]
+      }
+    },
+    {
+      "stageNumber": 2,
+      "name": "Partial Powers",
+      "startingThreat": {
+        "base": 0,
+        "perPlayer": 0
+      },
+      "targetThreat": {
+        "base": 0,
+        "perPlayer": 6
+      },
+      "acceleration": {
+        "base": 0,
+        "perPlayer": 1
+      },
+      "icons": [],
+      "text": {
+        "printed": "When Completed: Reveal the top card of the Stabilized Powers deck.",
+        "current": "When Completed: Reveal the top card of the Stabilized Powers deck."
+      },
+      "traits": [],
+      "keywords": [],
+      "abilities": [
+        {
+          "id": "x.ff-super-skrull-dh.04d.when-completed"
+        }
+      ],
+      "aSide": {
+        "text": {
+          "printed": "Advance to stage 2B.",
+          "current": "Advance to stage 2B."
+        },
+        "abilities": []
+      }
+    },
+    {
+      "stageNumber": 3,
+      "name": "Now or Never",
+      "startingThreat": {
+        "base": 0,
+        "perPlayer": 0
+      },
+      "targetThreat": {
+        "base": 0,
+        "perPlayer": 6
+      },
+      "acceleration": {
+        "base": 0,
+        "perPlayer": 1
+      },
+      "icons": [],
+      "text": {
+        "printed": "If this stage is completed, the players lose the game.",
+        "current": "If this stage is completed, the players lose the game."
+      },
+      "traits": [],
+      "keywords": [],
+      "abilities": [],
+      "completionLoses": true,
+      "aSide": {
+        "text": {
+          "printed": "Advance to stage 3B.",
+          "current": "Advance to stage 3B."
+        },
+        "abilities": []
+      }
+    }
+  ]
+}

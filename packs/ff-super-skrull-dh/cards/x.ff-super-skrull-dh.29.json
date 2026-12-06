@@ -1,0 +1,26 @@
+{
+  "id": "x.ff-super-skrull-dh.29",
+  "name": "Stabilized: Shapeshifting",
+  "setCode": "ff-super-skrull-dh",
+  "cycleId": "ff-super-skrull-dh",
+  "collectorNumber": "38",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "environment",
+  "encounterSetIds": [
+    "ff-super-skrull-dh-super-skrull"
+  ],
+  "boostIcons": 0,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Attachments with the Shapeshifting trait cannot be discarded.",
+    "current": "Attachments with the Shapeshifting trait cannot be discarded."
+  },
+  "flavor": "\"You'll find I can get a lot more...creative with this than Richards.\" —Super-Skrull",
+  "abilities": [
+    {
+      "id": "x.ff-super-skrull-dh.29.constant"
+    }
+  ]
+}

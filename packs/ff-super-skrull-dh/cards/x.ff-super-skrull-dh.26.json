@@ -1,0 +1,25 @@
+{
+  "id": "x.ff-super-skrull-dh.26",
+  "name": "Stretchy Strike",
+  "setCode": "ff-super-skrull-dh",
+  "cycleId": "ff-super-skrull-dh",
+  "collectorNumber": "33-34",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "treachery",
+  "encounterSetIds": [
+    "ff-super-skrull-dh-super-skrull"
+  ],
+  "boostIcons": 1,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: Deal 1 damage to each identity. Then, place 1 threat on each scheme in play. If there are no side schemes in play, place 2 threat on the main scheme instead.",
+    "current": "When Revealed: Deal 1 damage to each identity. Then, place 1 threat on each scheme in play. If there are no side schemes in play, place 2 threat on the main scheme instead."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-super-skrull-dh.26.when-revealed"
+    }
+  ]
+}

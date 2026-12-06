@@ -1,0 +1,31 @@
+{
+  "id": "x.ff-super-skrull-dh.19",
+  "name": "R'kin",
+  "setCode": "ff-super-skrull-dh",
+  "cycleId": "ff-super-skrull-dh",
+  "collectorNumber": "19",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "minion",
+  "encounterSetIds": [
+    "ff-super-skrull-dh-super-skrull"
+  ],
+  "atk": 1,
+  "sch": 1,
+  "hp": 2,
+  "boostIcons": 0,
+  "traits": [
+    "SKRULL"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "When Defeated: Super-Skrull attacks the player who defeated R'kin.",
+    "current": "When Defeated: Super-Skrull attacks the player who defeated R'kin."
+  },
+  "flavor": "\"Super-Skrull! This is amazing!\"",
+  "abilities": [
+    {
+      "id": "x.ff-super-skrull-dh.19.when-defeated"
+    }
+  ]
+}

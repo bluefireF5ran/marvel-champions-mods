@@ -1,0 +1,32 @@
+{
+  "id": "x.ff-super-skrull-dh.20",
+  "name": "Praxagora",
+  "setCode": "ff-super-skrull-dh",
+  "cycleId": "ff-super-skrull-dh",
+  "collectorNumber": "20",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "minion",
+  "encounterSetIds": [
+    "ff-super-skrull-dh-super-skrull"
+  ],
+  "atk": 2,
+  "sch": 2,
+  "hp": 7,
+  "boostIcons": 2,
+  "traits": [
+    "ELITE",
+    "ROBOT"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Forced Response: After Praxagora activates, discard 3 cards from the encounter deck. If an attachment is discarded this way, reveal it.",
+    "current": "Forced Response: After Praxagora activates, discard 3 cards from the encounter deck. If an attachment is discarded this way, reveal it."
+  },
+  "flavor": "\"Master...Kl'rt...we are now your family. Your people.\"",
+  "abilities": [
+    {
+      "id": "x.ff-super-skrull-dh.20.forced-response"
+    }
+  ]
+}

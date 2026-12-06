@@ -1,0 +1,51 @@
+{
+  "id": "ff-super-skrull-dh-super-skrull",
+  "name": "Super-Skrull",
+  "packCode": "ff-super-skrull-dh",
+  "villainCardId": "x.ff-super-skrull-dh.01",
+  "mainSchemeCardId": "x.ff-super-skrull-dh.04a",
+  "encounterSetIds": [
+    "ff-super-skrull-dh-super-skrull"
+  ],
+  "recommendedModularSetIds": [
+    "exper_weapon"
+  ],
+  "standardEncounterSetIds": [
+    "standard"
+  ],
+  "expertEncounterSetIds": [
+    "expert"
+  ],
+  "villainStages": {
+    "standard": [
+      1,
+      2
+    ],
+    "expert": [
+      2,
+      3
+    ]
+  },
+  "modularSetCount": 1,
+  "setAsideCardIds": [
+    "x.ff-super-skrull-dh.28",
+    "x.ff-super-skrull-dh.29",
+    "x.ff-super-skrull-dh.30",
+    "x.ff-super-skrull-dh.31"
+  ],
+  "separateDecks": [
+    {
+      "name": "Stabilized Powers",
+      "contents": {
+        "cardIds": [
+          "x.ff-super-skrull-dh.28",
+          "x.ff-super-skrull-dh.29",
+          "x.ff-super-skrull-dh.30",
+          "x.ff-super-skrull-dh.31"
+        ]
+      },
+      "discardPile": "none",
+      "whenEmpty": "remainsEmpty"
+    }
+  ]
+}
