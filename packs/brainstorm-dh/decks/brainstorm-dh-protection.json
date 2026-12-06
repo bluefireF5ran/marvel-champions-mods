@@ -1,0 +1,129 @@
+{
+  "id": "brainstorm-dh-protection",
+  "name": "Brainstorm - Protection - Starter Deck",
+  "packCode": "brainstorm-dh",
+  "identityCardId": "x.brainstorm-dh.01a",
+  "aspects": [
+    "protection"
+  ],
+  "provenance": {
+    "verified": false,
+    "sources": [
+      "Batch 3 handoff, decks/brainstorm-protection.json (Brainstorm - Protection - Starter Deck): Starter deck from the author's deck list (40 cards). The user's list 'Stay Perfectly Steel, but NEVER stay still.' (2026-12-02), drafted with Colossus as a stand-in hero: Colossus's 15 hero-kit cards are replaced by Brainstorm's kit."
+    ]
+  },
+  "cards": [
+    {
+      "cardId": "x.brainstorm-dh.02",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.brainstorm-dh.03",
+      "quantity": 2
+    },
+    {
+      "cardId": "x.brainstorm-dh.04",
+      "quantity": 2
+    },
+    {
+      "cardId": "x.brainstorm-dh.05",
+      "quantity": 2
+    },
+    {
+      "cardId": "x.brainstorm-dh.06",
+      "quantity": 3
+    },
+    {
+      "cardId": "x.brainstorm-dh.07",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.brainstorm-dh.08",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.brainstorm-dh.09",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.brainstorm-dh.10",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.brainstorm-dh.11",
+      "quantity": 1
+    },
+    {
+      "cardId": "52019",
+      "quantity": 3
+    },
+    {
+      "cardId": "13033",
+      "quantity": 3
+    },
+    {
+      "cardId": "48016",
+      "quantity": 2
+    },
+    {
+      "cardId": "64016",
+      "quantity": 3
+    },
+    {
+      "cardId": "56043",
+      "quantity": 1
+    },
+    {
+      "cardId": "01091",
+      "quantity": 1
+    },
+    {
+      "cardId": "01092",
+      "quantity": 1
+    },
+    {
+      "cardId": "09019",
+      "quantity": 1
+    },
+    {
+      "cardId": "01088",
+      "quantity": 1
+    },
+    {
+      "cardId": "01089",
+      "quantity": 1
+    },
+    {
+      "cardId": "01090",
+      "quantity": 1
+    },
+    {
+      "cardId": "19012",
+      "quantity": 1
+    },
+    {
+      "cardId": "56041",
+      "quantity": 1
+    },
+    {
+      "cardId": "62021",
+      "quantity": 1
+    },
+    {
+      "cardId": "40020",
+      "quantity": 1
+    },
+    {
+      "cardId": "40027",
+      "quantity": 1
+    },
+    {
+      "cardId": "40059",
+      "quantity": 1
+    },
+    {
+      "cardId": "43021",
+      "quantity": 1
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "x.brainstorm-dh.10",
+  "name": "Battle Tactics",
+  "setCode": "brainstorm-dh",
+  "cycleId": "brainstorm-dh",
+  "collectorNumber": "14",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "upgrade",
+  "aspect": "hero:x.brainstorm-dh.01a",
+  "deckLimit": 1,
+  "cost": 3,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [
+    "TACTIC"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Action: Exhaust Battle Tactics → draw 1 card. If that card has the Tactic trait, choose one:\n• Give a minion a tough status card.\n• Change to hero form.\n• Ready your hero.",
+    "current": "Action: Exhaust Battle Tactics → draw 1 card. If that card has the Tactic trait, choose one:\n• Give a minion a tough status card.\n• Change to hero form.\n• Ready your hero."
+  },
+  "abilities": [
+    {
+      "id": "x.brainstorm-dh.10.battle-tactics-action"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "x.brainstorm-dh.15b",
+  "name": "Strained Relationships",
+  "setCode": "brainstorm-dh",
+  "cycleId": "brainstorm-dh",
+  "collectorNumber": "15b",
+  "quantityInSet": 1,
+  "unique": false,
+  "encounterSetIds": [],
+  "boostIcons": 1,
+  "type": "obligation",
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Give to the Valeria Richards player.\nThe Doctor Doom ally cannot enter play. If he is already in play, discard him.\nAlter-Ego Action: Spend 3 Focus resources → discard this obligation.",
+    "current": "Give to the Valeria Richards player.\nThe Doctor Doom ally cannot enter play. If he is already in play, discard him.\nAlter-Ego Action: Spend 3 Focus resources → discard this obligation."
+  },
+  "abilities": [
+    {
+      "id": "x.brainstorm-dh.15b.obligation"
+    },
+    {
+      "id": "x.brainstorm-dh.15b.strained-relationships-constant"
+    },
+    {
+      "id": "x.brainstorm-dh.15b.strained-relationships-forced-response"
+    },
+    {
+      "id": "x.brainstorm-dh.15b.strained-relationships-action"
+    }
+  ]
+}

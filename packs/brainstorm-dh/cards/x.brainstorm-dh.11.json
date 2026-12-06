@@ -1,0 +1,30 @@
+{
+  "id": "x.brainstorm-dh.11",
+  "name": "Brainstorming",
+  "setCode": "brainstorm-dh",
+  "cycleId": "brainstorm-dh",
+  "collectorNumber": "15",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "upgrade",
+  "aspect": "hero:x.brainstorm-dh.01a",
+  "deckLimit": 1,
+  "cost": 1,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [
+    "CONDITION"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Cards in your hand with the Tactic trait gain Focus.\n(If you pay for a card using only Focus resources, reduce its resource cost by 1.)",
+    "current": "Cards in your hand with the Tactic trait gain Focus.\n(If you pay for a card using only Focus resources, reduce its resource cost by 1.)"
+  },
+  "flavor": "\"Carry the X, minus 1...\" —Valeria Richards",
+  "abilities": [
+    {
+      "id": "x.brainstorm-dh.11.brainstorming-constant"
+    }
+  ]
+}

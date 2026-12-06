@@ -1,0 +1,40 @@
+{
+  "id": "x.brainstorm-dh.08",
+  "name": "Broad Theory",
+  "setCode": "brainstorm-dh",
+  "cycleId": "brainstorm-dh",
+  "collectorNumber": "12",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "player_side_scheme",
+  "aspect": "hero:x.brainstorm-dh.01a",
+  "deckLimit": 1,
+  "cost": 0,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "startingThreat": {
+    "base": 2,
+    "perPlayer": 0
+  },
+  "traits": [],
+  "keywords": [
+    {
+      "name": "victory",
+      "value": 0
+    }
+  ],
+  "text": {
+    "printed": "Victory 0.\nThreat can only be removed from this scheme by Brainstorm's \"String Theory\" ability.\nWhile this card is in the Victory display, Brainstorm's \"String Theory\" ability removes 1 additional threat.",
+    "current": "Victory 0.\nThreat can only be removed from this scheme by Brainstorm's \"String Theory\" ability.\nWhile this card is in the Victory display, Brainstorm's \"String Theory\" ability removes 1 additional threat."
+  },
+  "flavor": "\"I've got it!\" —Brainstorm",
+  "abilities": [
+    {
+      "id": "x.brainstorm-dh.08.broad-theory-constant"
+    },
+    {
+      "id": "x.brainstorm-dh.08.broad-theory-constant-2"
+    }
+  ]
+}

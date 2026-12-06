@@ -1,0 +1,56 @@
+{
+  "id": "x.brainstorm-dh.01a",
+  "name": "Brainstorm",
+  "setCode": "brainstorm-dh",
+  "cycleId": "brainstorm-dh",
+  "collectorNumber": "1A/1B",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "hero_identity",
+  "hp": 8,
+  "hero": {
+    "faceName": "Brainstorm",
+    "traits": [
+      "FANTASTIC FOUR",
+      "GENIUS"
+    ],
+    "atk": 1,
+    "thw": 3,
+    "def": 1,
+    "handSize": 5,
+    "keywords": [],
+    "text": {
+      "printed": "String Theory — Response: After you discard a tough status card from an enemy or character you control, deal 2 damage to an enemy. If that enemy is defeated this way, remove 2 threat from a scheme. If that scheme is defeated this way, draw 2 cards.",
+      "current": "String Theory — Response: After you discard a tough status card from an enemy or character you control, deal 2 damage to an enemy. If that enemy is defeated this way, remove 2 threat from a scheme. If that scheme is defeated this way, draw 2 cards."
+    },
+    "abilities": [
+      {
+        "id": "x.brainstorm-dh.01a.string-theory",
+        "label": "String Theory"
+      }
+    ]
+  },
+  "alterEgo": {
+    "faceName": "Valeria Richards",
+    "traits": [
+      "GENIUS",
+      "SCIENTIST"
+    ],
+    "rec": 3,
+    "handSize": 6,
+    "keywords": [],
+    "text": {
+      "printed": "Obviate — Response: After you exhaust Valeria Richards, give a character a tough status card.",
+      "current": "Obviate — Response: After you exhaust Valeria Richards, give a character a tough status card."
+    },
+    "flavor": "\"I'll be right back. Don't let them get too cocky without me there!\"",
+    "abilities": [
+      {
+        "id": "x.brainstorm-dh.01b.obviate",
+        "label": "Obviate"
+      }
+    ]
+  },
+  "obligationCardId": "x.brainstorm-dh.15b",
+  "nemesisEncounterSetId": "brainstorm-dh-nemesis"
+}

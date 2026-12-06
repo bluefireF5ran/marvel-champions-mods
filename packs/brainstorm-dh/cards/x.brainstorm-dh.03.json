@@ -1,0 +1,29 @@
+{
+  "id": "x.brainstorm-dh.03",
+  "name": "Bolster",
+  "setCode": "brainstorm-dh",
+  "cycleId": "brainstorm-dh",
+  "collectorNumber": "2",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.brainstorm-dh.01a",
+  "deckLimit": 2,
+  "cost": 2,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [
+    "TACTIC"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Action: Give a character a tough status card. If it was given to a friendly character, search the top 10 cards of the encounter deck for a minion and reveal it. If it was given to an enemy, find the Doctor Doom ally and put him into play.",
+    "current": "Hero Action: Give a character a tough status card. If it was given to a friendly character, search the top 10 cards of the encounter deck for a minion and reveal it. If it was given to an enemy, find the Doctor Doom ally and put him into play."
+  },
+  "abilities": [
+    {
+      "id": "x.brainstorm-dh.03.bolster-action"
+    }
+  ]
+}

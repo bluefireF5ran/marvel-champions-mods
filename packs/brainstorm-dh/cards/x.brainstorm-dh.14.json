@@ -1,0 +1,28 @@
+{
+  "id": "x.brainstorm-dh.14",
+  "name": "Mind Manipulation",
+  "setCode": "brainstorm-dh",
+  "cycleId": "brainstorm-dh",
+  "collectorNumber": "3",
+  "quantityInSet": 3,
+  "unique": false,
+  "encounterSetIds": [
+    "brainstorm-dh-nemesis"
+  ],
+  "boostIcons": 2,
+  "type": "attachment",
+  "attachesTo": {
+    "kind": "yourIdentity"
+  },
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Attach to your identity.\nForced Interrupt: When you would resolve the effects of an event you just played, choose:\n• Cancel those effects → discard this card.\n• Cancel those effects and discard 2 cards from your hand → remove this card from the game.",
+    "current": "Attach to your identity.\nForced Interrupt: When you would resolve the effects of an event you just played, choose:\n• Cancel those effects → discard this card.\n• Cancel those effects and discard 2 cards from your hand → remove this card from the game."
+  },
+  "abilities": [
+    {
+      "id": "x.brainstorm-dh.14.mind-manipulation-forced-interrupt"
+    }
+  ]
+}

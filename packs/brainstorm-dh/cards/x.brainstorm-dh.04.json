@@ -1,0 +1,29 @@
+{
+  "id": "x.brainstorm-dh.04",
+  "name": "Inspire",
+  "setCode": "brainstorm-dh",
+  "cycleId": "brainstorm-dh",
+  "collectorNumber": "4",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.brainstorm-dh.01a",
+  "deckLimit": 2,
+  "cost": 2,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [
+    "TACTIC"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Action: Give a character a tough status card. If it was given to a friendly character, search a deck for a side scheme and put it into play. If it was given to an enemy, Brainstorm gets +1 THW, +1 ATK, and +1 DEF until the end of the round.",
+    "current": "Hero Action: Give a character a tough status card. If it was given to a friendly character, search a deck for a side scheme and put it into play. If it was given to an enemy, Brainstorm gets +1 THW, +1 ATK, and +1 DEF until the end of the round."
+  },
+  "abilities": [
+    {
+      "id": "x.brainstorm-dh.04.inspire-action"
+    }
+  ]
+}

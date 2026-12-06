@@ -1,0 +1,40 @@
+{
+  "id": "x.brainstorm-dh.09",
+  "name": "Dangerous Theory",
+  "setCode": "brainstorm-dh",
+  "cycleId": "brainstorm-dh",
+  "collectorNumber": "13",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "player_side_scheme",
+  "aspect": "hero:x.brainstorm-dh.01a",
+  "deckLimit": 1,
+  "cost": 0,
+  "resourceIcons": {
+    "physical": 1
+  },
+  "startingThreat": {
+    "base": 2,
+    "perPlayer": 0
+  },
+  "traits": [],
+  "keywords": [
+    {
+      "name": "victory",
+      "value": 0
+    }
+  ],
+  "text": {
+    "printed": "Victory 0.\nThreat can only be removed from this scheme by Brainstorm's \"String Theory\" ability.\nWhile this card is in the Victory display, Brainstorm's \"String Theory\" ability deals 1 additional damage.",
+    "current": "Victory 0.\nThreat can only be removed from this scheme by Brainstorm's \"String Theory\" ability.\nWhile this card is in the Victory display, Brainstorm's \"String Theory\" ability deals 1 additional damage."
+  },
+  "flavor": "\"Gimme a sec, this'll help!\" —Brainstorm",
+  "abilities": [
+    {
+      "id": "x.brainstorm-dh.09.dangerous-theory-constant"
+    },
+    {
+      "id": "x.brainstorm-dh.09.dangerous-theory-constant-2"
+    }
+  ]
+}

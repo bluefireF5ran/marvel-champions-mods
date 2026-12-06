@@ -1,0 +1,30 @@
+{
+  "id": "x.brainstorm-dh.06",
+  "name": "Status Quotient",
+  "setCode": "brainstorm-dh",
+  "cycleId": "brainstorm-dh",
+  "collectorNumber": "8",
+  "quantityInSet": 3,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.brainstorm-dh.01a",
+  "deckLimit": 3,
+  "cost": 2,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [
+    "TACTIC"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Action: Give a status card to a character. If a tough status card was given to an enemy this way, ready a friendly character.",
+    "current": "Action: Give a status card to a character. If a tough status card was given to an enemy this way, ready a friendly character."
+  },
+  "flavor": "\"Yes! This'll do! Time to divide and conquer!\" —Brainstorm",
+  "abilities": [
+    {
+      "id": "x.brainstorm-dh.06.status-quotient-action"
+    }
+  ]
+}

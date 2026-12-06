@@ -1,0 +1,35 @@
+{
+  "id": "x.brainstorm-dh.07",
+  "name": "Universal Constant",
+  "setCode": "brainstorm-dh",
+  "cycleId": "brainstorm-dh",
+  "collectorNumber": "11",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "player_side_scheme",
+  "aspect": "hero:x.brainstorm-dh.01a",
+  "deckLimit": 1,
+  "cost": 0,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "startingThreat": {
+    "base": 2,
+    "perPlayer": 0
+  },
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "This scheme does not count against the player side scheme limit.\nForced Interrupt: When this card would be defeated, place 4 threat here instead → ready Brainstorm.",
+    "current": "This scheme does not count against the player side scheme limit.\nForced Interrupt: When this card would be defeated, place 4 threat here instead → ready Brainstorm."
+  },
+  "flavor": "\"Hold up, guys! BRB!\" —Brainstorm",
+  "abilities": [
+    {
+      "id": "x.brainstorm-dh.07.universal-constant-constant"
+    },
+    {
+      "id": "x.brainstorm-dh.07.universal-constant-forced-interrupt"
+    }
+  ]
+}
