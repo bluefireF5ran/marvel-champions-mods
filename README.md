@@ -51,10 +51,13 @@ older ones stay available, so games saved with them still load.
 To **withdraw** a pack, open a pull request that deletes its file. Players who already installed it keep their copy,
 but the store stops offering it.
 
-**Not supported yet: packs that need other packs.** A pack whose `pack.json` lists other packs in `requires.packs`
-(for example a campaign that uses another pack's scenario) can't be submitted yet: the registry's build has no way to
-resolve another approved pack's content, so the check refuses such a pack before building it. Make the pack stand
-alone for now, or ask in the custom content discussion.
+**Packs that need other packs.** A pack kept in this repo may list other packs kept here in `pack.json`'s
+`requires.packs` (for example a campaign that uses another pack's scenario, or a scenario that uses a campaign's
+cards). Each required pack, and each pack those require, needs its own `path` entry and folder here, with no `DRAFT`
+file, and no pack may lead back to itself. The check and the publish build hand them to `mc-pack` with `--with` (mod
+SDK 1.4.0 or later), so validation sees their cards and the smoke games install them; each required pack is still
+checked as its own entry. A pack in its creator's own repo (a `repo` entry) can't require other packs yet: the check
+refuses it before building it. Ask in the custom content discussion if you need that.
 
 ## Packs kept in this repo
 

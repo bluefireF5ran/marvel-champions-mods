@@ -11,11 +11,11 @@
 //
 // --publish is the registry-ready check, not just validate's flag: it first runs the registry's own preflight, the
 // script itself (scripts/build-entry.sh with PREFLIGHT_ONLY=1: the entry read with yq and jq, its path, pack.json's
-// id, a DRAFT file, `requires.packs`), and reports it as the "registry" step. Nothing of the pack runs unless that
-// passes; it needs bash, yq v4 and jq. Then, after validate and test, it builds the zip as the registry does
-// (`mc-pack build . --out <a temporary folder>`; the pack folder is left as it is), and the built pack.json must need
-// no other pack. Only all four passing is registry-ready. Without --publish the result is a local authoring pass only,
-// and says so.
+// id, a DRAFT file, and that each pack `requires.packs` lists is a pack kept here), and reports it as the "registry"
+// step. Nothing of the pack runs unless that passes; it needs bash, yq v4 and jq. Then, after validate and test, it
+// builds the zip as the registry does (`mc-pack build . --out <a temporary folder>`; the pack folder is left as it is).
+// Only all four passing is registry-ready. A pack that requires other packs finds them as mc-pack does, in the sibling
+// folders packs/<id>/. Without --publish the result is a local authoring pass only, and says so.
 //
 // Coverage: the test step reads which of the pack's cards the games played or revealed (mc-pack test prints them) and
 // lists every scripted card they never reached as `[untested]`. A smoke game proves a script loads and plays without
@@ -168,12 +168,9 @@ if (publish) {
     try {
       const built = run("mc-pack", ["build", ".", "--out", out]);
       const manifest = join(out, "pack.json");
-      const requires = existsSync(manifest) ? (readJson(manifest).requires?.packs ?? []) : [];
       const lines = `${built.stdout}\n${built.stderr}`.split(/\r?\n/).filter(Boolean);
       if (built.status !== 0 || !existsSync(manifest))
         step("build", "fail", { failures: lines.slice(-8).map((l) => clip(l, 300)) });
-      else if (requires.length > 0)
-        step("build", "fail", { failures: ["the built pack.json requires other packs: not supported in the registry yet"] });
       else step("build", "ok", { summary: clip(lines.find((l) => /bytes, sha256/.test(l))?.trim() ?? "built", 160) });
     } finally {
       rmSync(out, { recursive: true, force: true });

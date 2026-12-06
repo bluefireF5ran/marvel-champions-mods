@@ -8,8 +8,12 @@
 #   - `path: packs/<pack-id>`: the pack's source is kept in this repo (packs curated here). It builds with this repo's
 #     own SDK version (the root package.json and package-lock.json); without those a `path` entry fails here.
 #
-# Not supported yet: a pack whose pack.json `requires.packs` names other packs. `mc-pack` has no way to resolve another
-# approved pack's content in this build yet, so such a pack fails early, before any of its code runs.
+# A pack kept here may list other packs kept here in pack.json's `requires.packs` (it uses their cards, encounter sets or
+# scenarios). Each one, and each pack those require in turn, must have its own `path` entry packs/<id>.yaml and folder
+# under SOURCE_ROOT, with no DRAFT file; they are copied side by side into <work dir>/requires/<id> and handed to
+# `mc-pack validate|test|build` with `--with` (SDK 1.4.0+, game issue #1222), so the games install them. A required pack
+# is checked as its own entry, not here. A repo entry may not require other packs yet: its creator's repo can't be
+# built against another approved pack's content. Both are refused early, before any of the pack's code runs.
 #
 # The validate step is `mc-pack validate --publish`, which also requires pack.json's permission to record the
 # creator's grant; a pack with a DRAFT file is refused before that (--publish would skip the permission for it).
@@ -92,13 +96,53 @@ fi
 pack_id=$(jq -er '.id' "$work/src/pack.json")
 [[ "$pack_id" == "$id" ]] || { echo "::error file=$entry_file::pack.json's id is $pack_id, not $id"; exit 1; }
 [[ ! -e "$work/src/DRAFT" ]] || { echo "::error file=$entry_file::the pack has a DRAFT file: it is not ready to publish"; exit 1; }
-# Checked before any pack code runs (and again on the built pack.json below).
-required=$(jq -r '(.requires.packs // []) | join(", ")' "$work/src/pack.json")
-if [[ -n "$required" ]]; then
-  echo "::error file=$entry_file::pack.json requires other packs ($required): packs that use another pack's content" \
-    "can't be submitted to the registry yet (the build can't resolve another approved pack's content). Make the pack" \
-    "stand alone, or ask in the custom content discussion."
-  exit 1
+# requires.packs, checked before any pack code runs (and again on the built pack.json below): every pack it lists, and
+# every pack those list in turn, must be a pack kept here with an approved-shape entry. They are copied into
+# $work/requires/<id>/, side by side, which is also where mc-pack looks for a required pack's own requirements.
+required_of() {
+  jq -r '(.requires.packs // []) | if type == "array" then .[] else error("requires.packs must be a list") end' "$1" \
+    || { echo "::error file=$entry_file::$1: requires.packs must be a list of pack ids" >&2; exit 1; }
+}
+# (Assigned first so a malformed list fails the script: a failure inside <(...) would not.)
+direct_list=$(required_of "$work/src/pack.json")
+mapfile -t direct <<< "$direct_list"
+[[ -n "$direct_list" ]] || direct=()
+with_args=()
+rm -rf "$work/requires"
+if (( ${#direct[@]} > 0 )); then
+  [[ -n "$path" ]] || {
+    echo "::error file=$entry_file::pack.json requires other packs (${direct[*]}): only a pack kept in this repo" \
+      "(a path entry) may require other packs for now. Make the pack stand alone, or ask in the custom content discussion."
+    exit 1
+  }
+  mkdir -p "$work/requires"
+  queue=("${direct[@]}")
+  seen=" "
+  while (( ${#queue[@]} > 0 )); do
+    rid="${queue[0]}"
+    queue=("${queue[@]:1}")
+    [[ "$seen" == *" $rid "* ]] && continue
+    seen+="$rid "
+    [[ "$rid" =~ ^[a-z0-9]+(-[a-z0-9]+)*$ ]] \
+      || { echo "::error file=$entry_file::requires.packs lists \"$rid\", which is not a pack id"; exit 1; }
+    [[ "$rid" != "$id" ]] \
+      || { echo "::error file=$entry_file::requires.packs leads back to $id itself: packs can't require each other in a loop"; exit 1; }
+    rentry="$source_root/packs/$rid.yaml"
+    [[ -f "$rentry" ]] \
+      || { echo "::error file=$entry_file::requires pack $rid, which has no entry packs/$rid.yaml in this registry"; exit 1; }
+    [[ "$(yq -r '.path // ""' "$rentry")" == "packs/$rid" ]] \
+      || { echo "::error file=$entry_file::requires pack $rid, which is not kept in this repo (packs/$rid.yaml is not path: packs/$rid): only packs kept here can be required for now"; exit 1; }
+    [[ -f "$source_root/packs/$rid/pack.json" ]] \
+      || { echo "::error file=$entry_file::requires pack $rid, but packs/$rid/pack.json is missing"; exit 1; }
+    [[ "$(jq -r '.id' "$source_root/packs/$rid/pack.json")" == "$rid" ]] \
+      || { echo "::error file=$entry_file::requires pack $rid, but packs/$rid/pack.json's id is not $rid"; exit 1; }
+    [[ ! -e "$source_root/packs/$rid/DRAFT" ]] \
+      || { echo "::error file=$entry_file::requires pack $rid, which has a DRAFT file: it is not ready to publish"; exit 1; }
+    cp -r "$source_root/packs/$rid" "$work/requires/$rid"
+    more_list=$(required_of "$work/requires/$rid/pack.json")
+    [[ -z "$more_list" ]] || { mapfile -t more <<< "$more_list"; queue+=("${more[@]}"); }
+  done
+  for rid in "${direct[@]}"; do with_args+=(--with "$work/requires/$rid"); done
 fi
 
 # PREFLIGHT_ONLY=1 stops here, before any pack code runs: everything above is the registry's whole preflight (the
@@ -112,13 +156,13 @@ fi
 # The pack (or this repo, for packs kept here) pins its SDK version in its lockfile; install with scripts off so a
 # pack can't run code here.
 (cd "$work/src" && npm ci --ignore-scripts --no-audit --no-fund)
-(cd "$work/src" && npx --no-install mc-pack validate . --publish)
-(cd "$work/src" && npx --no-install mc-pack test .)
-(cd "$work/src" && npx --no-install mc-pack build . --out "$work/out")
+(cd "$work/src" && npx --no-install mc-pack validate . --publish "${with_args[@]}")
+(cd "$work/src" && npx --no-install mc-pack test . "${with_args[@]}")
+(cd "$work/src" && npx --no-install mc-pack build . --out "$work/out" "${with_args[@]}")
 
 version=$(jq -er '.version' "$work/out/pack.json")
-[[ "$(jq -r '(.requires.packs // []) | length' "$work/out/pack.json")" == "0" ]] \
-  || { echo "::error file=$entry_file::the built pack.json requires other packs: not supported in the registry yet"; exit 1; }
+[[ "$(jq -c '.requires.packs // []' "$work/out/pack.json")" == "$(jq -c '.requires.packs // []' "$work/src/pack.json")" ]] \
+  || { echo "::error file=$entry_file::the built pack.json's requires.packs differs from the source's"; exit 1; }
 zip="$work/out/$id-$version.zip"
 sha=$(sha256sum "$zip" | awk '{print $1}')
 

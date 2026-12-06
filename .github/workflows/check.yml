@@ -71,7 +71,7 @@ jobs:
             bash scripts/fetch-release.sh "$entry" "$RUNNER_TEMP/trusted/work/$(basename "$entry" .yaml)"
           done
       # A pack kept here is built from the pull request's folder, read as data from the head's tarball (with the root
-      # package.json / package-lock.json that pin its SDK).
+      # package.json / package-lock.json that pin its SDK, and the packs it requires).
       - name: Fetch the folders of packs kept here
         env:
           GH_TOKEN: ${{ github.token }}
@@ -87,6 +87,10 @@ jobs:
           while read -r id; do
             if [ -d "$RUNNER_TEMP/head/packs/$id" ]; then cp -r "$RUNNER_TEMP/head/packs/$id" "$trusted/source/packs/"; fi
           done < "$trusted/kept-ids.txt"
+          # The packs those require (pack.json requires.packs), entry and folder, read from the same head: build-entry.sh
+          # hands them to mc-pack with --with. Copies files only.
+          mapfile -t kept < "$trusted/kept-ids.txt"
+          node scripts/copy-required.mjs "$RUNNER_TEMP/head" "$trusted/source" "${kept[@]}"
           for file in package.json package-lock.json; do
             if [ -f "$RUNNER_TEMP/head/$file" ]; then cp "$RUNNER_TEMP/head/$file" "$trusted/source/"; fi
           done

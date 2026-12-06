@@ -39,7 +39,7 @@ function keptPack(id, entryChange = (e) => e, packChange = () => {}) {
 
 /**
  * Runs check.mjs with a stand-in mc-pack that only records that it was called, so a test sees whether pack code ran.
- * Its build writes a pack.json to --out, unless MC_FAKE_BUILD is "fail" (it exits 1) or "requires" (it needs a pack).
+ * Its build writes a pack.json to --out, unless MC_FAKE_BUILD is "fail" (it exits 1).
  */
 function checkWithSentinel(root, pack, ...args) {
   return checkWithSentinelEnv(root, pack, {}, ...args);
@@ -56,8 +56,7 @@ function checkWithSentinelEnv(root, pack, env, ...args) {
       `appendFileSync(${JSON.stringify(marker + ".args")}, process.argv.slice(2).join(" ") + "\\n");`,
       'if (process.argv[2] === "build") {',
       '  if (process.env.MC_FAKE_BUILD === "fail") { console.error("build broke"); process.exit(1); }',
-      '  const requires = process.env.MC_FAKE_BUILD === "requires" ? { packs: ["other"] } : {};',
-      '  writeFileSync(join(process.argv[process.argv.indexOf("--out") + 1], "pack.json"), JSON.stringify({ id: "x", requires }));',
+      '  writeFileSync(join(process.argv[process.argv.indexOf("--out") + 1], "pack.json"), JSON.stringify({ id: "x" }));',
       '  console.log("  1 bytes, sha256 00");',
       '} else console.log("@x: valid");',
       "",
@@ -153,15 +152,13 @@ test("--publish: a matching entry is registry-ready; --no-test is only partial",
   }
 });
 
-test("--publish: a build that fails, or that needs another pack, is not registry-ready", PREFLIGHT, () => {
+test("--publish: a build that fails is not registry-ready", PREFLIGHT, () => {
   const f = keptPack("zz-check-build");
   try {
-    for (const mode of ["fail", "requires"]) {
-      const { out } = checkWithSentinelEnv(f.root, f.pack, { MC_FAKE_BUILD: mode }, "--publish");
-      assert.equal(out.status, 1, mode);
-      assert.equal(json(out).result, "fail", mode);
-      assert.equal(json(out).steps.find((s) => s.name === "build").status, "fail", mode);
-    }
+    const { out } = checkWithSentinelEnv(f.root, f.pack, { MC_FAKE_BUILD: "fail" }, "--publish");
+    assert.equal(out.status, 1);
+    assert.equal(json(out).result, "fail");
+    assert.equal(json(out).steps.find((s) => s.name === "build").status, "fail");
   } finally {
     f.cleanup();
   }
@@ -175,7 +172,7 @@ test("--publish refuses, without running it, every pack the registry's preflight
   };
   const cases = [
     ["zz-check-draft", (e) => e, /DRAFT file/, draft],
-    ["zz-check-requires", (e) => e, /requires other packs \(other\)/, requires],
+    ["zz-check-requires", (e) => e, /requires pack other, which has no entry packs\/other\.yaml/, requires],
     ["zz-check-entryid", (e) => e.replace(/^id: .*$/m, "id: some-other-pack"), /file name must be <id>\.yaml/],
     ["zz-check-entrypath", (e) => e.replace(/^path: .*$/m, "path: packs/elsewhere"), /path: packs\/zz-check-entrypath|path must be packs\/zz-check-entrypath/],
     ["zz-check-entryrepo", (e) => `${e}repo: https://github.com/someone/pack\ntag: v1.0.0\n`, /either path or repo\/tag\/commit/],

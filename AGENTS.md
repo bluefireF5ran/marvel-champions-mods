@@ -126,7 +126,7 @@ Reference docs (`docs/`): `card-json.md` (every card field by type), `dsl-refere
 
 A new kept pack goes in one pull request: its folder and its entry, `packs/<id>.yaml` in the `path:` form (README,
 "Packs kept in this repo"). Before opening it, `npm run pack:validate -- packs/<id> --publish` and
-`npm run pack:test -- packs/<id>` pass. Packs that need other packs (`requires.packs`) are refused for now.
+`npm run pack:test -- packs/<id>` pass. A pack may list other packs kept here in `requires.packs` (README, "Packs that need other packs").
 
 ### Agent links on every system
 
@@ -146,6 +146,6 @@ the canonical files.
 - A pack id has one publisher: this repo (`source: "registry"`) or the game repo (`source: "game"`). An id the game
   repo publishes is refused here, unless the maintainer's `path` entry adopts it (`adopt: game`, README).
 - The check runs `mc-pack validate --publish`: `pack.json`'s permission must record the creator's grant. A pack
-  with a `DRAFT` file, or with other packs in `requires.packs` (not supported yet), is refused before it builds.
+  with a `DRAFT` file, or that requires a pack not kept here (`requires.packs`), is refused before it builds.
 - A card that needs a rule the engine lacks can't be approved until a game release adds it
   ([custom content discussion](https://github.com/quincarter/marvel-champions-digital-game/issues/488)).
