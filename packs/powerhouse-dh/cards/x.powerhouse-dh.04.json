@@ -1,0 +1,30 @@
+{
+  "id": "x.powerhouse-dh.04",
+  "name": "Quantum Manipulation",
+  "setCode": "powerhouse-dh",
+  "cycleId": "powerhouse-dh",
+  "collectorNumber": "4",
+  "quantityInSet": 4,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.powerhouse-dh.01a",
+  "deckLimit": 4,
+  "cost": 0,
+  "resourceIcons": {
+    "wild": 1
+  },
+  "traits": [
+    "PSIONIC"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Interrupt: When a treachery is revealed, play an aspect or basic event from your hand, reducing its resource cost by 1. If you do, cancel all of that treachery's effects and discard it.",
+    "current": "Hero Interrupt: When a treachery is revealed, play an aspect or basic event from your hand, reducing its resource cost by 1. If you do, cancel all of that treachery's effects and discard it."
+  },
+  "flavor": "\"I'll see your army, and raise you a million! Shut up! I don't care if it doesn't make sense!\" —Powerhouse",
+  "abilities": [
+    {
+      "id": "x.powerhouse-dh.04.quantum-manipulation-interrupt"
+    }
+  ]
+}

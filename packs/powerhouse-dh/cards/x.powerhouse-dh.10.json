@@ -1,0 +1,29 @@
+{
+  "id": "x.powerhouse-dh.10",
+  "name": "Twice the Power",
+  "setCode": "powerhouse-dh",
+  "cycleId": "powerhouse-dh",
+  "collectorNumber": "15",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "upgrade",
+  "aspect": "hero:x.powerhouse-dh.01a",
+  "deckLimit": 1,
+  "cost": 2,
+  "resourceIcons": {
+    "physical": 2
+  },
+  "traits": [
+    "PSIONIC"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Action: Exhaust Twice the Power → look at the top 2 cards of the encounter deck and choose one to deal to yourself as a facedown encounter card. Draw 2 cards.",
+    "current": "Hero Action: Exhaust Twice the Power → look at the top 2 cards of the encounter deck and choose one to deal to yourself as a facedown encounter card. Draw 2 cards."
+  },
+  "abilities": [
+    {
+      "id": "x.powerhouse-dh.10.twice-the-power-action"
+    }
+  ]
+}

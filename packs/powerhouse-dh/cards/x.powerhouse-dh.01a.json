@@ -1,0 +1,61 @@
+{
+  "id": "x.powerhouse-dh.01a",
+  "name": "Powerhouse",
+  "setCode": "powerhouse-dh",
+  "cycleId": "powerhouse-dh",
+  "collectorNumber": "1A/1B",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "hero_identity",
+  "hp": 12,
+  "hero": {
+    "faceName": "Powerhouse",
+    "traits": [
+      "FANTASTIC FOUR",
+      "PSIONIC"
+    ],
+    "atk": 3,
+    "thw": 2,
+    "def": 2,
+    "handSize": 5,
+    "keywords": [],
+    "text": {
+      "printed": "Empowerment — Interrupt: When an ability on an aspect or basic card you play would remove any amount of threat from a scheme, deal any amount of damage to a character, or heal any amount of damage from a character, increase that amount by 1.",
+      "current": "Empowerment — Interrupt: When an ability on an aspect or basic card you play would remove any amount of threat from a scheme, deal any amount of damage to a character, or heal any amount of damage from a character, increase that amount by 1."
+    },
+    "abilities": [
+      {
+        "id": "x.powerhouse-dh.01a.empowerment",
+        "label": "Empowerment"
+      }
+    ]
+  },
+  "alterEgo": {
+    "faceName": "Franklin Richards",
+    "traits": [
+      "PSIONIC"
+    ],
+    "rec": 5,
+    "handSize": 6,
+    "keywords": [],
+    "text": {
+      "printed": "During deck-building you may include up to 2 cards from each aspect other than your chosen aspect.\n[star] Interrupt: When you recover, reduce your REC by X → shuffle X Powerhouse cards from your discard pile back into your deck.",
+      "current": "During deck-building you may include up to 2 cards from each aspect other than your chosen aspect.\n[star] Interrupt: When you recover, reduce your REC by X → shuffle X Powerhouse cards from your discard pile back into your deck."
+    },
+    "abilities": [
+      {
+        "id": "x.powerhouse-dh.01b.franklin-richards-constant"
+      },
+      {
+        "id": "x.powerhouse-dh.01b.franklin-richards-interrupt"
+      }
+    ]
+  },
+  "obligationCardId": "x.powerhouse-dh.15b",
+  "nemesisEncounterSetId": "powerhouse-dh-nemesis",
+  "deckbuilding": {
+    "offAspectAllowance": {
+      "maxCardsPerAspect": 2
+    }
+  }
+}

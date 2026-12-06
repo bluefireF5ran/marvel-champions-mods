@@ -1,0 +1,41 @@
+{
+  "id": "x.powerhouse-dh.11",
+  "name": "Pocket Dimension",
+  "setCode": "powerhouse-dh",
+  "cycleId": "powerhouse-dh",
+  "collectorNumber": "16",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "support",
+  "aspect": "hero:x.powerhouse-dh.01a",
+  "deckLimit": 1,
+  "cost": 0,
+  "specialCost": "dash",
+  "resourceIcons": {
+    "wild": 1
+  },
+  "traits": [
+    "COSMIC",
+    "LOCATION"
+  ],
+  "keywords": [
+    {
+      "name": "permanent"
+    },
+    {
+      "name": "setup"
+    }
+  ],
+  "text": {
+    "printed": "Permanent. Setup.\nEvents attached to Pocket Dimension may be played as if they were in your hand.\nAction: Exhaust Pocket Dimension → attach 1 Powerhouse event from your hand faceup here.",
+    "current": "Permanent. Setup.\nEvents attached to Pocket Dimension may be played as if they were in your hand.\nAction: Exhaust Pocket Dimension → attach 1 Powerhouse event from your hand faceup here."
+  },
+  "abilities": [
+    {
+      "id": "x.powerhouse-dh.11.pocket-dimension-constant"
+    },
+    {
+      "id": "x.powerhouse-dh.11.pocket-dimension-action"
+    }
+  ]
+}

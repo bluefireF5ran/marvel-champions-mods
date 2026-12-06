@@ -1,0 +1,29 @@
+{
+  "id": "x.powerhouse-dh.09",
+  "name": "Twice the Genius",
+  "setCode": "powerhouse-dh",
+  "cycleId": "powerhouse-dh",
+  "collectorNumber": "14",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "upgrade",
+  "aspect": "hero:x.powerhouse-dh.01a",
+  "deckLimit": 1,
+  "cost": 2,
+  "resourceIcons": {
+    "mental": 2
+  },
+  "traits": [
+    "CONDITION"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Action: Deal X damage to a character you control, where X is equal to your number of facedown encounter cards → choose to either discard 1 facedown encounter card or draw 1 card (draw X cards instead if a Genius was damaged this way).",
+    "current": "Hero Action: Deal X damage to a character you control, where X is equal to your number of facedown encounter cards → choose to either discard 1 facedown encounter card or draw 1 card (draw X cards instead if a Genius was damaged this way)."
+  },
+  "abilities": [
+    {
+      "id": "x.powerhouse-dh.09.twice-the-genius-action"
+    }
+  ]
+}

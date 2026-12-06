@@ -1,0 +1,30 @@
+{
+  "id": "x.powerhouse-dh.08",
+  "name": "Twice the Energy",
+  "setCode": "powerhouse-dh",
+  "cycleId": "powerhouse-dh",
+  "collectorNumber": "13",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "upgrade",
+  "aspect": "hero:x.powerhouse-dh.01a",
+  "deckLimit": 1,
+  "cost": 2,
+  "resourceIcons": {
+    "energy": 2
+  },
+  "traits": [
+    "PSIONIC"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Action: Exhaust Twice the Energy and deal yourself a facedown encounter card → you may ready both Powerhouse and the Pocket Dimension support.",
+    "current": "Hero Action: Exhaust Twice the Energy and deal yourself a facedown encounter card → you may ready both Powerhouse and the Pocket Dimension support."
+  },
+  "flavor": "\"I've got this. Trust me.\" —Powerhouse",
+  "abilities": [
+    {
+      "id": "x.powerhouse-dh.08.twice-the-energy-action"
+    }
+  ]
+}

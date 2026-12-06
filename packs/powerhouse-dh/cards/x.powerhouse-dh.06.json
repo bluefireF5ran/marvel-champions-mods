@@ -1,0 +1,34 @@
+{
+  "id": "x.powerhouse-dh.06",
+  "name": "\"What's in my Pocket?\"",
+  "setCode": "powerhouse-dh",
+  "cycleId": "powerhouse-dh",
+  "collectorNumber": "10",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.powerhouse-dh.01a",
+  "deckLimit": 2,
+  "cost": 0,
+  "resourceIcons": {
+    "wild": 1
+  },
+  "traits": [
+    "ATTACK",
+    "PSIONIC"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Action: Choose a player → ready a support or upgrade that player controls.\nHero Action (attack): Deal X damage to an enemy, where X is the number of events attached to Pocket Dimension.",
+    "current": "Action: Choose a player → ready a support or upgrade that player controls.\nHero Action (attack): Deal X damage to an enemy, where X is the number of events attached to Pocket Dimension."
+  },
+  "flavor": "\"What? Haven't you read The Hobbit?\" —Powerhouse",
+  "abilities": [
+    {
+      "id": "x.powerhouse-dh.06.whats-in-my-pocket-action"
+    },
+    {
+      "id": "x.powerhouse-dh.06.whats-in-my-pocket-action-2"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "id": "powerhouse-dh-aggression",
+  "name": "Powerhouse - Aggression - Starter Deck",
+  "packCode": "powerhouse-dh",
+  "identityCardId": "x.powerhouse-dh.01a",
+  "aspects": [
+    "aggression"
+  ],
+  "provenance": {
+    "verified": false,
+    "sources": [
+      "Batch 3 handoff, decks/the-karate-kid.json (The Karate Kid): Starter deck from the author's deck list (43 cards). The user's list 'The Karate Kid' (2026-12-02), drafted with Ms. Marvel as a stand-in hero: Ms. Marvel's 15 hero-kit cards are replaced by Powerhouse's kit."
+    ]
+  },
+  "cards": [
+    {
+      "cardId": "x.powerhouse-dh.02",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.powerhouse-dh.03",
+      "quantity": 2
+    },
+    {
+      "cardId": "x.powerhouse-dh.04",
+      "quantity": 4
+    },
+    {
+      "cardId": "x.powerhouse-dh.05",
+      "quantity": 2
+    },
+    {
+      "cardId": "x.powerhouse-dh.06",
+      "quantity": 2
+    },
+    {
+      "cardId": "x.powerhouse-dh.07",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.powerhouse-dh.08",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.powerhouse-dh.09",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.powerhouse-dh.10",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.powerhouse-dh.11",
+      "quantity": 1
+    },
+    {
+      "cardId": "28017",
+      "quantity": 1
+    },
+    {
+      "cardId": "61035",
+      "quantity": 1
+    },
+    {
+      "cardId": "13013",
+      "quantity": 2
+    },
+    {
+      "cardId": "28013",
+      "quantity": 3
+    },
+    {
+      "cardId": "63019",
+      "quantity": 3
+    },
+    {
+      "cardId": "01052",
+      "quantity": 3
+    },
+    {
+      "cardId": "01092",
+      "quantity": 1
+    },
+    {
+      "cardId": "06017",
+      "quantity": 1
+    },
+    {
+      "cardId": "32047",
+      "quantity": 2
+    },
+    {
+      "cardId": "01055",
+      "quantity": 2
+    },
+    {
+      "cardId": "01088",
+      "quantity": 1
+    },
+    {
+      "cardId": "01089",
+      "quantity": 1
+    },
+    {
+      "cardId": "01090",
+      "quantity": 1
+    },
+    {
+      "cardId": "63015",
+      "quantity": 1
+    },
+    {
+      "cardId": "63016",
+      "quantity": 1
+    },
+    {
+      "cardId": "63022",
+      "quantity": 1
+    },
+    {
+      "cardId": "64021",
+      "quantity": 1
+    },
+    {
+      "cardId": "40027",
+      "quantity": 1
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "x.powerhouse-dh.15b",
+  "name": "Restrained Wild Side",
+  "setCode": "powerhouse-dh",
+  "cycleId": "powerhouse-dh",
+  "collectorNumber": "15b",
+  "quantityInSet": 1,
+  "unique": false,
+  "encounterSetIds": [],
+  "boostIcons": 1,
+  "type": "obligation",
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Give to the Franklin Richards player.\nYou cannot spend cards with a printed [wild] resource.\nAlter-Ego Action: Discard 2 Powerhouse cards from your hand → remove Restrained Wild Side from the game.",
+    "current": "Give to the Franklin Richards player.\nYou cannot spend cards with a printed [wild] resource.\nAlter-Ego Action: Discard 2 Powerhouse cards from your hand → remove Restrained Wild Side from the game."
+  },
+  "abilities": [
+    {
+      "id": "x.powerhouse-dh.15b.restrained-wild-side-constant"
+    },
+    {
+      "id": "x.powerhouse-dh.15b.restrained-wild-side-action"
+    }
+  ]
+}

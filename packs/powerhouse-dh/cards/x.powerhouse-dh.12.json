@@ -1,0 +1,38 @@
+{
+  "id": "x.powerhouse-dh.12",
+  "name": "The Maker",
+  "setCode": "powerhouse-dh",
+  "cycleId": "powerhouse-dh",
+  "collectorNumber": "1",
+  "quantityInSet": 1,
+  "unique": true,
+  "encounterSetIds": [
+    "powerhouse-dh-nemesis"
+  ],
+  "boostIcons": 3,
+  "type": "minion",
+  "atk": 1,
+  "sch": 3,
+  "hp": 3,
+  "nemesisMinion": true,
+  "traits": [
+    "GENIUS"
+  ],
+  "keywords": [
+    {
+      "name": "toughness"
+    }
+  ],
+  "text": {
+    "printed": "Toughness.\nForced Interrupt: When The Maker would take 3 or less damage from an attack, if he has a tough status card, prevent all of that damage. (He does not discard the tough status card.)\nForced Interrupt: When The Maker would enter the encounter discard pile, shuffle him into the encounter deck instead.",
+    "current": "Toughness.\nForced Interrupt: When The Maker would take 3 or less damage from an attack, if he has a tough status card, prevent all of that damage. (He does not discard the tough status card.)\nForced Interrupt: When The Maker would enter the encounter discard pile, shuffle him into the encounter deck instead."
+  },
+  "abilities": [
+    {
+      "id": "x.powerhouse-dh.12.the-maker-forced-interrupt"
+    },
+    {
+      "id": "x.powerhouse-dh.12.the-maker-forced-interrupt-2"
+    }
+  ]
+}

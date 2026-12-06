@@ -1,0 +1,33 @@
+{
+  "id": "x.powerhouse-dh.13",
+  "name": "Mind Games",
+  "setCode": "powerhouse-dh",
+  "cycleId": "powerhouse-dh",
+  "collectorNumber": "2",
+  "quantityInSet": 1,
+  "unique": false,
+  "encounterSetIds": [
+    "powerhouse-dh-nemesis"
+  ],
+  "boostIcons": 1,
+  "type": "side_scheme",
+  "startingThreat": {
+    "base": 3,
+    "perPlayer": 0
+  },
+  "icons": [],
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Psionic and Tactic cards cost 1 additional resource to play.\nWhen Revealed: Each player must choose to either discard a basic or aspect card from their hand or place 2 threat here.",
+    "current": "Psionic and Tactic cards cost 1 additional resource to play.\nWhen Revealed: Each player must choose to either discard a basic or aspect card from their hand or place 2 threat here."
+  },
+  "abilities": [
+    {
+      "id": "x.powerhouse-dh.13.mind-games-constant"
+    },
+    {
+      "id": "x.powerhouse-dh.13.when-revealed"
+    }
+  ]
+}

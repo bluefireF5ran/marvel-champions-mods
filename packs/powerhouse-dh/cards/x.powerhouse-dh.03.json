@@ -1,0 +1,30 @@
+{
+  "id": "x.powerhouse-dh.03",
+  "name": "Matter Manipulation",
+  "setCode": "powerhouse-dh",
+  "cycleId": "powerhouse-dh",
+  "collectorNumber": "2",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.powerhouse-dh.01a",
+  "deckLimit": 2,
+  "cost": 0,
+  "resourceIcons": {
+    "wild": 1
+  },
+  "traits": [
+    "PSIONIC"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Interrupt: When a minion is revealed, play an aspect or basic ally from your hand, reducing its resource cost by 1. If you do, cancel all of that minion's effects and discard it.",
+    "current": "Hero Interrupt: When a minion is revealed, play an aspect or basic ally from your hand, reducing its resource cost by 1. If you do, cancel all of that minion's effects and discard it."
+  },
+  "flavor": "\"I don't think so! Say hello to my little friend instead!\" —Powerhouse",
+  "abilities": [
+    {
+      "id": "x.powerhouse-dh.03.matter-manipulation-interrupt"
+    }
+  ]
+}

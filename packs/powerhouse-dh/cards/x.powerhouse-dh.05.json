@@ -1,0 +1,30 @@
+{
+  "id": "x.powerhouse-dh.05",
+  "name": "Reality Manipulation",
+  "setCode": "powerhouse-dh",
+  "cycleId": "powerhouse-dh",
+  "collectorNumber": "8",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.powerhouse-dh.01a",
+  "deckLimit": 2,
+  "cost": 0,
+  "resourceIcons": {
+    "wild": 1
+  },
+  "traits": [
+    "PSIONIC"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Interrupt: When an attachment or side scheme is revealed, play an aspect or basic support or upgrade from your hand, reducing its resource cost by 1. If you do, cancel all of that card's effects and discard it.",
+    "current": "Hero Interrupt: When an attachment or side scheme is revealed, play an aspect or basic support or upgrade from your hand, reducing its resource cost by 1. If you do, cancel all of that card's effects and discard it."
+  },
+  "flavor": "\"Hmm, nah. I like this better.\" —Powerhouse",
+  "abilities": [
+    {
+      "id": "x.powerhouse-dh.05.reality-manipulation-interrupt"
+    }
+  ]
+}

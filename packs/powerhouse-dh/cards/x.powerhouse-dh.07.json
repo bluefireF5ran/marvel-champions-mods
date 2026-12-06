@@ -1,0 +1,29 @@
+{
+  "id": "x.powerhouse-dh.07",
+  "name": "Status Quo",
+  "setCode": "powerhouse-dh",
+  "cycleId": "powerhouse-dh",
+  "collectorNumber": "12",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "upgrade",
+  "aspect": "hero:x.powerhouse-dh.01a",
+  "deckLimit": 1,
+  "cost": 0,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [
+    "CONDITION"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Interrupt: When Powerhouse is stunned or confused, choose to either deal yourself a facedown encounter card or discard Status Quo → give him a tough status card instead.",
+    "current": "Hero Interrupt: When Powerhouse is stunned or confused, choose to either deal yourself a facedown encounter card or discard Status Quo → give him a tough status card instead."
+  },
+  "abilities": [
+    {
+      "id": "x.powerhouse-dh.07.status-quo-interrupt"
+    }
+  ]
+}
