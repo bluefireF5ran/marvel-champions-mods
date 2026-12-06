@@ -1,0 +1,31 @@
+{
+  "id": "x.infamous-iron-man-aqt.13",
+  "name": "Repulsor Blast",
+  "setCode": "infamous-iron-man-aqt",
+  "cycleId": "infamous-iron-man-aqt",
+  "collectorNumber": "14",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.infamous-iron-man-aqt.01a",
+  "deckLimit": 2,
+  "cost": 1,
+  "resourceIcons": {
+    "physical": 1
+  },
+  "traits": [
+    "ATTACK",
+    "SPELL"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Action (attack): Deal 2 damage to an enemy. Place 2 all-purpose counters on a Tech upgrade you control.",
+    "current": "Hero Action (attack): Deal 2 damage to an enemy. Place 2 all-purpose counters on a Tech upgrade you control."
+  },
+  "flavor": "\"Only purpose. Only precision. Only Doom.\"",
+  "abilities": [
+    {
+      "id": "x.infamous-iron-man-aqt.13.repulsor-blast-action"
+    }
+  ]
+}

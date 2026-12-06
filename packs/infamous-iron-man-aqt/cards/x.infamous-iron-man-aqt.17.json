@@ -1,0 +1,26 @@
+{
+  "id": "x.infamous-iron-man-aqt.17",
+  "name": "Enough!",
+  "setCode": "infamous-iron-man-aqt",
+  "cycleId": "infamous-iron-man-aqt",
+  "collectorNumber": "5",
+  "quantityInSet": 1,
+  "unique": false,
+  "encounterSetIds": [
+    "infamous-iron-man-aqt-nemesis"
+  ],
+  "boostIcons": 3,
+  "type": "treachery",
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: Find Mephisto and Damnation and reveal them. If Mephisto was already in play, he activates.",
+    "current": "When Revealed: Find Mephisto and Damnation and reveal them. If Mephisto was already in play, he activates."
+  },
+  "flavor": "\"I was willing to wait for you, but there is no way in hell that I am going to sit back and let you worm your way out of your cursed fate.\"",
+  "abilities": [
+    {
+      "id": "x.infamous-iron-man-aqt.17.when-revealed"
+    }
+  ]
+}

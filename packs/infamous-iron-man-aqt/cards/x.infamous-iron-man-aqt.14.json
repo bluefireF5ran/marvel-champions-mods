@@ -1,0 +1,39 @@
+{
+  "id": "x.infamous-iron-man-aqt.14",
+  "name": "Damnation",
+  "setCode": "infamous-iron-man-aqt",
+  "cycleId": "infamous-iron-man-aqt",
+  "collectorNumber": "1",
+  "quantityInSet": 1,
+  "unique": false,
+  "encounterSetIds": [
+    "infamous-iron-man-aqt-nemesis"
+  ],
+  "boostIcons": 3,
+  "type": "side_scheme",
+  "startingThreat": {
+    "base": 1,
+    "perPlayer": 0
+  },
+  "icons": [],
+  "traits": [],
+  "keywords": [
+    {
+      "name": "hinder",
+      "value": 0,
+      "perPlayer": 2
+    }
+  ],
+  "text": {
+    "printed": "[star] Hinder 2[per_hero].\nMephisto cannot take damage while this card is in play.\nForced Response: After the player phase ends, deal 1 damage to each friendly character.",
+    "current": "[star] Hinder 2[per_hero].\nMephisto cannot take damage while this card is in play.\nForced Response: After the player phase ends, deal 1 damage to each friendly character."
+  },
+  "abilities": [
+    {
+      "id": "x.infamous-iron-man-aqt.14.damnation-constant"
+    },
+    {
+      "id": "x.infamous-iron-man-aqt.14.damnation-forced-response"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "x.infamous-iron-man-aqt.16",
+  "name": "The Devil's Machinations",
+  "setCode": "infamous-iron-man-aqt",
+  "cycleId": "infamous-iron-man-aqt",
+  "collectorNumber": "3",
+  "quantityInSet": 2,
+  "unique": false,
+  "encounterSetIds": [
+    "infamous-iron-man-aqt-nemesis"
+  ],
+  "boostIcons": 1,
+  "starIcon": true,
+  "type": "obligation",
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Forced Action: Exhaust this card → give the villain a facedown boost card and draw 1 card.\nAlter-Ego Action: Exhaust this card → discard this card.\n\n[star] Boost: Reveal this card.",
+    "current": "Forced Action: Exhaust this card → give the villain a facedown boost card and draw 1 card.\nAlter-Ego Action: Exhaust this card → discard this card.\n\n[star] Boost: Reveal this card."
+  },
+  "flavor": "\"I'll get his soul soon enough, just wait.\"",
+  "abilities": [
+    {
+      "id": "x.infamous-iron-man-aqt.16.forced-action"
+    },
+    {
+      "id": "x.infamous-iron-man-aqt.16.alter-ego-action"
+    },
+    {
+      "id": "x.infamous-iron-man-aqt.16.boost"
+    }
+  ]
+}

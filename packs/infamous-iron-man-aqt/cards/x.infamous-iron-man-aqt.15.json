@@ -1,0 +1,37 @@
+{
+  "id": "x.infamous-iron-man-aqt.15",
+  "name": "Mephisto",
+  "setCode": "infamous-iron-man-aqt",
+  "cycleId": "infamous-iron-man-aqt",
+  "collectorNumber": "2",
+  "quantityInSet": 1,
+  "unique": true,
+  "encounterSetIds": [
+    "infamous-iron-man-aqt-nemesis"
+  ],
+  "boostIcons": 2,
+  "starIcon": true,
+  "type": "minion",
+  "atk": 0,
+  "sch": 0,
+  "hp": 6,
+  "nemesisMinion": true,
+  "traits": [
+    "DEMON",
+    "ELITE"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "[star] Mephisto gets +1 SCH and +1 ATK for each upgrade the engaged player controls.\n(Iron Man's nemesis minion.)\n\n[star] Boost: Reveal this card.",
+    "current": "[star] Mephisto gets +1 SCH and +1 ATK for each upgrade the engaged player controls.\n(Iron Man's nemesis minion.)\n\n[star] Boost: Reveal this card."
+  },
+  "flavor": "\"His arrogant ass is mine.\"",
+  "abilities": [
+    {
+      "id": "x.infamous-iron-man-aqt.15.mephisto-constant"
+    },
+    {
+      "id": "x.infamous-iron-man-aqt.15.boost"
+    }
+  ]
+}

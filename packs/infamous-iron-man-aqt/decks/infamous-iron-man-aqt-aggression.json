@@ -1,0 +1,153 @@
+{
+  "id": "infamous-iron-man-aqt-aggression",
+  "name": "Infamous Iron Man - Aggression - Starter Deck",
+  "packCode": "infamous-iron-man-aqt",
+  "identityCardId": "x.infamous-iron-man-aqt.01a",
+  "aspects": [
+    "aggression"
+  ],
+  "provenance": {
+    "verified": false,
+    "sources": [
+      "Batch 3 handoff, decks/doom-puppetmaster.json (Doom: Puppetmaster): Starter deck from the author's deck list (40 cards). The user's list 'Doom: Puppetmaster' (2026-12-02), drafted with Doctor Strange as a stand-in hero: Doctor Strange's 15 hero-kit cards are replaced by Infamous Iron Man's kit."
+    ]
+  },
+  "cards": [
+    {
+      "cardId": "x.infamous-iron-man-aqt.02",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.infamous-iron-man-aqt.03",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.infamous-iron-man-aqt.04",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.infamous-iron-man-aqt.05",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.infamous-iron-man-aqt.06",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.infamous-iron-man-aqt.07",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.infamous-iron-man-aqt.08",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.infamous-iron-man-aqt.09",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.infamous-iron-man-aqt.10",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.infamous-iron-man-aqt.11",
+      "quantity": 2
+    },
+    {
+      "cardId": "x.infamous-iron-man-aqt.12",
+      "quantity": 2
+    },
+    {
+      "cardId": "x.infamous-iron-man-aqt.13",
+      "quantity": 2
+    },
+    {
+      "cardId": "16046",
+      "quantity": 1
+    },
+    {
+      "cardId": "20022",
+      "quantity": 1
+    },
+    {
+      "cardId": "23035",
+      "quantity": 2
+    },
+    {
+      "cardId": "29027",
+      "quantity": 1
+    },
+    {
+      "cardId": "09026",
+      "quantity": 1
+    },
+    {
+      "cardId": "15019",
+      "quantity": 3
+    },
+    {
+      "cardId": "21043",
+      "quantity": 1
+    },
+    {
+      "cardId": "13016",
+      "quantity": 1
+    },
+    {
+      "cardId": "50056",
+      "quantity": 1
+    },
+    {
+      "cardId": "56012",
+      "quantity": 1
+    },
+    {
+      "cardId": "08023",
+      "quantity": 1
+    },
+    {
+      "cardId": "01088",
+      "quantity": 1
+    },
+    {
+      "cardId": "01089",
+      "quantity": 1
+    },
+    {
+      "cardId": "01090",
+      "quantity": 1
+    },
+    {
+      "cardId": "13012",
+      "quantity": 1
+    },
+    {
+      "cardId": "13018",
+      "quantity": 1
+    },
+    {
+      "cardId": "18011",
+      "quantity": 1
+    },
+    {
+      "cardId": "25013",
+      "quantity": 1
+    },
+    {
+      "cardId": "25014",
+      "quantity": 1
+    },
+    {
+      "cardId": "28018",
+      "quantity": 1
+    },
+    {
+      "cardId": "29024",
+      "quantity": 1
+    },
+    {
+      "cardId": "63016",
+      "quantity": 1
+    }
+  ]
+}

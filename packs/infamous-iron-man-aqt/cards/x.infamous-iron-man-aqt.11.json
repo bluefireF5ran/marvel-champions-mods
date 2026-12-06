@@ -1,0 +1,31 @@
+{
+  "id": "x.infamous-iron-man-aqt.11",
+  "name": "Recharge",
+  "setCode": "infamous-iron-man-aqt",
+  "cycleId": "infamous-iron-man-aqt",
+  "collectorNumber": "10",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.infamous-iron-man-aqt.01a",
+  "deckLimit": 2,
+  "cost": 0,
+  "specialCost": "X",
+  "resourceIcons": {
+    "wild": 1
+  },
+  "traits": [
+    "SPELL"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Action: Place 2 all-purpose counters, divided as you choose among Tech upgrades you control, for each resource spent to pay for this card.",
+    "current": "Hero Action: Place 2 all-purpose counters, divided as you choose among Tech upgrades you control, for each resource spent to pay for this card."
+  },
+  "flavor": "\"While others play at heroics and banter, Doom is orchestrating a strategy that spans kingdoms and dimensions.\"",
+  "abilities": [
+    {
+      "id": "x.infamous-iron-man-aqt.11.recharge-action"
+    }
+  ]
+}

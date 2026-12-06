@@ -1,0 +1,27 @@
+{
+  "id": "x.infamous-iron-man-aqt.10",
+  "name": "Magic and Technology",
+  "setCode": "infamous-iron-man-aqt",
+  "cycleId": "infamous-iron-man-aqt",
+  "collectorNumber": "9",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "resource",
+  "aspect": "hero:x.infamous-iron-man-aqt.01a",
+  "deckLimit": 1,
+  "producesIcons": {
+    "wild": 2
+  },
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Response: After you use this card to pay for an upgrade or event, place 1 all-purpose counter on each Tech upgrade you control.",
+    "current": "Hero Response: After you use this card to pay for an upgrade or event, place 1 all-purpose counter on each Tech upgrade you control."
+  },
+  "flavor": "\"He stands tall, body surging with energy that not even Earth's mightiest heroes could comprehend—let alone contain.\"",
+  "abilities": [
+    {
+      "id": "x.infamous-iron-man-aqt.10.magic-and-technology-response"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "x.infamous-iron-man-aqt.01a",
+  "name": "Iron Man",
+  "setCode": "infamous-iron-man-aqt",
+  "cycleId": "infamous-iron-man-aqt",
+  "collectorNumber": "1A/1B",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "hero_identity",
+  "hp": 12,
+  "hero": {
+    "faceName": "Iron Man",
+    "traits": [
+      "AVENGER",
+      "MYSTIC"
+    ],
+    "atk": 2,
+    "thw": 2,
+    "def": 2,
+    "handSize": 5,
+    "keywords": [],
+    "text": {
+      "printed": "[star] Response: After you use one of Iron Man's basic powers, place 2 all-purpose counters on a Tech upgrade you control.",
+      "current": "[star] Response: After you use one of Iron Man's basic powers, place 2 all-purpose counters on a Tech upgrade you control."
+    },
+    "flavor": "\"Because I was Doctor Doom. I was his enemy. He will never see me as anything else. And I know that goes for most everyone else on the planet.\"",
+    "abilities": [
+      {
+        "id": "x.infamous-iron-man-aqt.01a.iron-man-response"
+      }
+    ]
+  },
+  "alterEgo": {
+    "faceName": "Victor von Doom",
+    "traits": [
+      "GENIUS",
+      "MYSTIC"
+    ],
+    "rec": 1,
+    "handSize": 6,
+    "keywords": [],
+    "text": {
+      "printed": "Arrogance — During deck-building, you cannot include more than 1 copy of any aspect Tech card.\nEnergy Surge — Action: Remove a counter from a Tech upgrade you control → heal 1 damage from your identity.",
+      "current": "Arrogance — During deck-building, you cannot include more than 1 copy of any aspect Tech card.\nEnergy Surge — Action: Remove a counter from a Tech upgrade you control → heal 1 damage from your identity."
+    },
+    "flavor": "\"Doom doesn't shout. He doesn't lose his temper. He doesn't need to.\"",
+    "abilities": [
+      {
+        "id": "x.infamous-iron-man-aqt.01b.arrogance",
+        "label": "Arrogance"
+      },
+      {
+        "id": "x.infamous-iron-man-aqt.01b.energy-surge",
+        "label": "Energy Surge"
+      }
+    ]
+  },
+  "obligationCardId": "x.infamous-iron-man-aqt.18b",
+  "nemesisEncounterSetId": "infamous-iron-man-aqt-nemesis",
+  "deckbuilding": {
+    "copyLimits": [
+      {
+        "filter": {
+          "anyAspect": true,
+          "trait": "TECH"
+        },
+        "max": 1
+      }
+    ]
+  }
+}

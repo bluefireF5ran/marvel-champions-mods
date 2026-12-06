@@ -1,0 +1,31 @@
+{
+  "id": "x.infamous-iron-man-aqt.04",
+  "name": "MK-51 Helmet",
+  "setCode": "infamous-iron-man-aqt",
+  "cycleId": "infamous-iron-man-aqt",
+  "collectorNumber": "3",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "upgrade",
+  "aspect": "hero:x.infamous-iron-man-aqt.01a",
+  "deckLimit": 1,
+  "cost": 1,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [
+    "ARMOR",
+    "TECH"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Action (thwart): Exhaust MK-51 Helmet and remove any number of counters from it → remove that much threat from a scheme.",
+    "current": "Hero Action (thwart): Exhaust MK-51 Helmet and remove any number of counters from it → remove that much threat from a scheme."
+  },
+  "flavor": "\"He doesn't shout. He declares.\"",
+  "abilities": [
+    {
+      "id": "x.infamous-iron-man-aqt.04.mk-51-helmet-action"
+    }
+  ]
+}

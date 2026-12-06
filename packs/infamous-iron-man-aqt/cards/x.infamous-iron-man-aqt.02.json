@@ -1,0 +1,34 @@
+{
+  "id": "x.infamous-iron-man-aqt.02",
+  "name": "Arc Reactor",
+  "setCode": "infamous-iron-man-aqt",
+  "cycleId": "infamous-iron-man-aqt",
+  "collectorNumber": "1",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "upgrade",
+  "aspect": "hero:x.infamous-iron-man-aqt.01a",
+  "deckLimit": 1,
+  "cost": 2,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [
+    "ARMOR",
+    "TECH"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Resource: Exhaust Arc Reactor → generate a [wild] resource.\nAction: Exhaust Arc Reactor → move up to 3 counters from a Tech upgrade you control to another Tech upgrade you control.",
+    "current": "Resource: Exhaust Arc Reactor → generate a [wild] resource.\nAction: Exhaust Arc Reactor → move up to 3 counters from a Tech upgrade you control to another Tech upgrade you control."
+  },
+  "flavor": "\"And Doom? He doesn't revel. He rises.\"",
+  "abilities": [
+    {
+      "id": "x.infamous-iron-man-aqt.02.arc-reactor-resource"
+    },
+    {
+      "id": "x.infamous-iron-man-aqt.02.arc-reactor-action"
+    }
+  ]
+}

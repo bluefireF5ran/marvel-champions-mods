@@ -1,0 +1,31 @@
+{
+  "id": "x.infamous-iron-man-aqt.05",
+  "name": "Magic Gauntlets",
+  "setCode": "infamous-iron-man-aqt",
+  "cycleId": "infamous-iron-man-aqt",
+  "collectorNumber": "4",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "upgrade",
+  "aspect": "hero:x.infamous-iron-man-aqt.01a",
+  "deckLimit": 1,
+  "cost": 1,
+  "resourceIcons": {
+    "physical": 1
+  },
+  "traits": [
+    "ARMOR",
+    "TECH"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Action (attack): Exhaust Magic Gauntlets and remove any number of counters from them → deal that much damage to an enemy.",
+    "current": "Hero Action (attack): Exhaust Magic Gauntlets and remove any number of counters from them → deal that much damage to an enemy."
+  },
+  "flavor": "\"The armor was not merely protection. It was exorcism.\"",
+  "abilities": [
+    {
+      "id": "x.infamous-iron-man-aqt.05.magic-gauntlets-action"
+    }
+  ]
+}

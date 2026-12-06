@@ -1,0 +1,47 @@
+{
+  "id": "infamous-iron-man-aqt",
+  "version": "0.1.0",
+  "kind": "hero",
+  "name": "Infamous Iron Man",
+  "authors": [
+    "AquaTama"
+  ],
+  "description": "Victor von Doom tries to be the hero.\nTech counters land on his upgrades after every basic power, and Victor spends them to recover, while Mephisto pulls the strings. Includes an Aggression starter deck. 23 cards. English and Spanish.",
+  "tags": [
+    "Doom",
+    "Tech",
+    "Aggression"
+  ],
+  "unlock": "open",
+  "cover": "cover.webp",
+  "pictures": { "hero": { "x.infamous-iron-man-aqt.01a": "art/hero.webp" } },
+  "license": "Fan-made, non-commercial; see CREDITS.md",
+  "requires": {
+    "app": ">=0.54.0",
+    "packs": []
+  },
+  "languages": {
+    "base": "en",
+    "available": [
+      "en",
+      "es"
+    ],
+    "text": "en"
+  },
+  "permission": {
+    "status": "granted",
+    "by": "AquaTama",
+    "date": "2026-11-27",
+    "evidence": "Discord DM from AquaTama, 2026-11-27: \"thank you man, it's okay if you wanna use it\"; on our wording notes: \"it's fine if you do it on your project\" (he will not update his own Tabletop Simulator release).",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "scope": "inclusion, translation and our wording corrections",
+    "note": "He does not use mini heads on his cards (\"i didnt make the mini head cus i dont like it\")."
+  },
+  "templateCredit": "Hitch",
+  "translators": {
+    "es": "Francisco Merchán"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "x.infamous-iron-man-aqt.06",
+  "name": "Cloak of Levitation",
+  "setCode": "infamous-iron-man-aqt",
+  "cycleId": "infamous-iron-man-aqt",
+  "collectorNumber": "5",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "upgrade",
+  "aspect": "hero:x.infamous-iron-man-aqt.01a",
+  "deckLimit": 1,
+  "cost": 2,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "traits": [
+    "ARMOR",
+    "TECH"
+  ],
+  "keywords": [],
+  "definedCounterTypes": [
+    "energy"
+  ],
+  "text": {
+    "printed": "Your hero gains the Aerial trait.\nResponse: After you play a Spell event, place 1 energy counter on Cloak of Levitation.\nAction: Remove 3 energy counters from Cloak of Levitation → draw 1 card.",
+    "current": "Your hero gains the Aerial trait.\nResponse: After you play a Spell event, place 1 energy counter on Cloak of Levitation.\nAction: Remove 3 energy counters from Cloak of Levitation → draw 1 card."
+  },
+  "flavor": "\"For Doom, the struggle never ends.\"",
+  "abilities": [
+    {
+      "id": "x.infamous-iron-man-aqt.06.cloak-of-levitation-constant"
+    },
+    {
+      "id": "x.infamous-iron-man-aqt.06.cloak-of-levitation-response"
+    },
+    {
+      "id": "x.infamous-iron-man-aqt.06.cloak-of-levitation-action"
+    }
+  ]
+}

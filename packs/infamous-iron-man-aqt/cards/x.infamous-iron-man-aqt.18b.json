@@ -1,0 +1,23 @@
+{
+  "id": "x.infamous-iron-man-aqt.18b",
+  "name": "Road to Redemption",
+  "setCode": "infamous-iron-man-aqt",
+  "cycleId": "infamous-iron-man-aqt",
+  "collectorNumber": "18b",
+  "quantityInSet": 1,
+  "unique": false,
+  "encounterSetIds": [],
+  "boostIcons": 2,
+  "type": "obligation",
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Give to the Victor von Doom player.\nYou may flip to alter-ego form. Choose:\n• Exhaust Victor von Doom → remove Road to Redemption from the game.\n• Remove all counters from a Tech upgrade you control → discard this obligation. If fewer than 3 counters were removed this way, this card gains surge.",
+    "current": "Give to the Victor von Doom player.\nYou may flip to alter-ego form. Choose:\n• Exhaust Victor von Doom → remove Road to Redemption from the game.\n• Remove all counters from a Tech upgrade you control. Discard this obligation. If fewer than 3 counters were removed this way, this card gains surge."
+  },
+  "abilities": [
+    {
+      "id": "x.infamous-iron-man-aqt.18b.obligation"
+    }
+  ]
+}

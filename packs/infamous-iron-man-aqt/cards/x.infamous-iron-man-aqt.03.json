@@ -1,0 +1,34 @@
+{
+  "id": "x.infamous-iron-man-aqt.03",
+  "name": "MK-51",
+  "setCode": "infamous-iron-man-aqt",
+  "cycleId": "infamous-iron-man-aqt",
+  "collectorNumber": "2",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "upgrade",
+  "aspect": "hero:x.infamous-iron-man-aqt.01a",
+  "deckLimit": 1,
+  "cost": 3,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [
+    "ARMOR",
+    "TECH"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Interrupt: When you would take any amount of damage, remove a counter from MK-51 → prevent 1 of that damage.\nAction: Exhaust MK-51 → ready Iron Man.",
+    "current": "Interrupt: When you would take any amount of damage, remove a counter from MK-51 → prevent 1 of that damage.\nAction: Exhaust MK-51 → ready Iron Man."
+  },
+  "flavor": "\"You don't shake Doom. You don't get under his skin.\"",
+  "abilities": [
+    {
+      "id": "x.infamous-iron-man-aqt.03.mk-51-interrupt"
+    },
+    {
+      "id": "x.infamous-iron-man-aqt.03.mk-51-action"
+    }
+  ]
+}

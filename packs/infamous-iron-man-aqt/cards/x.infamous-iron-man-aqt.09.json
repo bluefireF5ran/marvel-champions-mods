@@ -1,0 +1,31 @@
+{
+  "id": "x.infamous-iron-man-aqt.09",
+  "name": "Forcefield",
+  "setCode": "infamous-iron-man-aqt",
+  "cycleId": "infamous-iron-man-aqt",
+  "collectorNumber": "8",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "upgrade",
+  "aspect": "hero:x.infamous-iron-man-aqt.01a",
+  "deckLimit": 1,
+  "cost": 2,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [
+    "ITEM",
+    "TECH"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Interrupt: When a friendly character would take any amount of damage, exhaust Forcefield and remove X counters from it → prevent X of that damage.",
+    "current": "Interrupt: When a friendly character would take any amount of damage, exhaust Forcefield and remove X counters from it → prevent X of that damage."
+  },
+  "flavor": "\"But Doom doesn't flinch. Doesn't blink. Doesn't even respond—until he decides it's time to shut it down, permanently.\"",
+  "abilities": [
+    {
+      "id": "x.infamous-iron-man-aqt.09.forcefield-interrupt"
+    }
+  ]
+}

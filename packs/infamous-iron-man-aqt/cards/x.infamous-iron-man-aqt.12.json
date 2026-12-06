@@ -1,0 +1,31 @@
+{
+  "id": "x.infamous-iron-man-aqt.12",
+  "name": "Arcane Might",
+  "setCode": "infamous-iron-man-aqt",
+  "cycleId": "infamous-iron-man-aqt",
+  "collectorNumber": "12",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.infamous-iron-man-aqt.01a",
+  "deckLimit": 2,
+  "cost": 1,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "traits": [
+    "SPELL",
+    "THWART"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Action (thwart): Remove 2 threat from a scheme. Place 2 all-purpose counters on a Tech upgrade you control.",
+    "current": "Hero Action (thwart): Remove 2 threat from a scheme. Place 2 all-purpose counters on a Tech upgrade you control."
+  },
+  "flavor": "\"I found it beneath me.\"",
+  "abilities": [
+    {
+      "id": "x.infamous-iron-man-aqt.12.arcane-might-action"
+    }
+  ]
+}
