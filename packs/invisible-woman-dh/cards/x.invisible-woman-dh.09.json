@@ -1,0 +1,35 @@
+{
+  "id": "x.invisible-woman-dh.09",
+  "name": "Infiltrate",
+  "setCode": "invisible-woman-dh",
+  "cycleId": "invisible-woman-dh",
+  "collectorNumber": "8",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.invisible-woman-dh.01a",
+  "deckLimit": 2,
+  "cost": 2,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [
+    "INVISIBLE",
+    "THWART"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Play only if you are in Invisible hero form.\nHero Action (thwart): Remove up to 4 threat from a scheme or remove up to 2 threat from each scheme.",
+    "current": "Play only if you are in Invisible hero form.\nHero Action (thwart): Remove up to 4 threat from a scheme or remove up to 2 threat from each scheme."
+  },
+  "flavor": "\"I needed someone who can get in undetected . . . and who packs her own hazmat suit.\" —Agent Coulson",
+  "abilities": [
+    {
+      "id": "x.invisible-woman-dh.09.infiltrate-action"
+    }
+  ],
+  "playRestrictions": {
+    "form": "hero",
+    "requiresIdentityTrait": "INVISIBLE"
+  }
+}

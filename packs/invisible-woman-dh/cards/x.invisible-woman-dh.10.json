@@ -1,0 +1,34 @@
+{
+  "id": "x.invisible-woman-dh.10",
+  "name": "Forceful",
+  "setCode": "invisible-woman-dh",
+  "cycleId": "invisible-woman-dh",
+  "collectorNumber": "10",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.invisible-woman-dh.01a",
+  "deckLimit": 1,
+  "cost": 0,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "traits": [
+    "ATTACK",
+    "PSIONIC"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Play only if you are in Psionic hero form.\nHero Action (attack): Discard any number of tough status cards from characters you control → deal 3 damage to the villain for each tough status card discarded this way.",
+    "current": "Play only if you are in Psionic hero form.\nHero Action (attack): Discard any number of tough status cards from characters you control → deal 3 damage to the villain for each tough status card discarded this way."
+  },
+  "abilities": [
+    {
+      "id": "x.invisible-woman-dh.10.forceful-action"
+    }
+  ],
+  "playRestrictions": {
+    "form": "hero",
+    "requiresIdentityTrait": "PSIONIC"
+  }
+}

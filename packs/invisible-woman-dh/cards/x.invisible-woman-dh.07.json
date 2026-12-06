@@ -1,0 +1,30 @@
+{
+  "id": "x.invisible-woman-dh.07",
+  "name": "Force Shields",
+  "setCode": "invisible-woman-dh",
+  "cycleId": "invisible-woman-dh",
+  "collectorNumber": "6",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "upgrade",
+  "aspect": "hero:x.invisible-woman-dh.01a",
+  "deckLimit": 1,
+  "cost": 1,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "traits": [
+    "PSIONIC",
+    "SUPERPOWER"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Action: If you are in Psionic hero form, exhaust Force Shields and discard X cards with a printed [physical] resource → give X friendly characters a tough status card.",
+    "current": "Hero Action: If you are in Psionic hero form, exhaust Force Shields and discard X cards with a printed [physical] resource → give X friendly characters a tough status card."
+  },
+  "abilities": [
+    {
+      "id": "x.invisible-woman-dh.07.force-shields-action"
+    }
+  ]
+}

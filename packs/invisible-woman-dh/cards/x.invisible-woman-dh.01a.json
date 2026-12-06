@@ -1,0 +1,80 @@
+{
+  "id": "x.invisible-woman-dh.01a",
+  "name": "Invisible Woman",
+  "setCode": "invisible-woman-dh",
+  "cycleId": "invisible-woman-dh",
+  "collectorNumber": "1A/1B",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "hero_identity",
+  "hp": 8,
+  "hero": {
+    "faceName": "Invisible Woman",
+    "traits": [
+      "FANTASTIC FOUR",
+      "INVISIBLE"
+    ],
+    "atk": 1,
+    "thw": 2,
+    "def": 2,
+    "handSize": 5,
+    "keywords": [],
+    "text": {
+      "printed": "Boo! — Forced Response: After you attack an enemy, change to your other hero form.",
+      "current": "Boo! — Forced Response: After you attack an enemy, change to your other hero form."
+    },
+    "flavor": "\"I guess I've given away my position.\"",
+    "abilities": [
+      {
+        "id": "x.invisible-woman-dh.01a.boo",
+        "label": "Boo!"
+      }
+    ]
+  },
+  "alterEgo": {
+    "faceName": "Sue Storm",
+    "traits": [
+      "GENIUS"
+    ],
+    "rec": 3,
+    "handSize": 6,
+    "keywords": [],
+    "text": {
+      "printed": "Great Minds — Resource: Exhaust Sue Storm → generate a [mental] resource ([mental] [mental] resources instead if Reed Richards is in play). If you paid for a Tech card using resources from this ability, ready Sue Storm. (Limit once per round.)",
+      "current": "Great Minds — Resource: Exhaust Sue Storm → generate a [mental] resource ([mental] [mental] resources instead if Reed Richards is in play). If you paid for a Tech card using resources from this ability, ready Sue Storm. (Limit once per round.)"
+    },
+    "abilities": [
+      {
+        "id": "x.invisible-woman-dh.01b.great-minds",
+        "label": "Great Minds"
+      }
+    ]
+  },
+  "additionalHeroForms": [
+    {
+      "faceName": "Invisible Woman",
+      "traits": [
+        "FANTASTIC FOUR",
+        "PSIONIC"
+      ],
+      "atk": 2,
+      "thw": 1,
+      "def": 2,
+      "handSize": 4,
+      "keywords": [],
+      "text": {
+        "printed": "Invisible Barrier — Interrupt: When an enemy with 2 ATK or more initiates an attack against you, deal 1 damage to that enemy.",
+        "current": "Invisible Barrier — Interrupt: When an enemy with 2 ATK or more initiates an attack against you, deal 1 damage to that enemy."
+      },
+      "flavor": "\"Reed, I'm perfectly capable of protecting myself.\"",
+      "abilities": [
+        {
+          "id": "x.invisible-woman-dh.01c.invisible-barrier",
+          "label": "Invisible Barrier"
+        }
+      ]
+    }
+  ],
+  "obligationCardId": "x.invisible-woman-dh.18b",
+  "nemesisEncounterSetId": "invisible-woman-dh-nemesis"
+}

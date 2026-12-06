@@ -1,0 +1,43 @@
+{
+  "id": "x.invisible-woman-dh.15",
+  "name": "Microversal Maneuvers",
+  "setCode": "invisible-woman-dh",
+  "cycleId": "invisible-woman-dh",
+  "collectorNumber": "3",
+  "quantityInSet": 1,
+  "unique": false,
+  "encounterSetIds": [
+    "invisible-woman-dh-nemesis"
+  ],
+  "boostIcons": 0,
+  "starIcon": true,
+  "type": "attachment",
+  "attachesTo": {
+    "kind": "namedCard",
+    "name": "Psycho-Man"
+  },
+  "statModifiers": {
+    "sch": 2
+  },
+  "traits": [
+    "CONDITION",
+    "TINY"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Attach to Psycho-Man. If you cannot, this card gains surge.\nForced Response: After Psycho-Man schemes against you, take 1 indirect damage.\n\n[star] Boost: Reveal this card.",
+    "current": "Attach to Psycho-Man. If you cannot, this card gains surge.\nForced Response: After Psycho-Man schemes against you, take 1 indirect damage.\n\n[star] Boost: Reveal this card."
+  },
+  "flavor": "\"You will fear the Microverse!\" —Psycho-Man",
+  "abilities": [
+    {
+      "id": "x.invisible-woman-dh.15.microversal-maneuvers-constant"
+    },
+    {
+      "id": "x.invisible-woman-dh.15.microversal-maneuvers-forced-response"
+    },
+    {
+      "id": "x.invisible-woman-dh.15.boost"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "x.invisible-woman-dh.16",
+  "name": "Titanic Terror",
+  "setCode": "invisible-woman-dh",
+  "cycleId": "invisible-woman-dh",
+  "collectorNumber": "4",
+  "quantityInSet": 1,
+  "unique": false,
+  "encounterSetIds": [
+    "invisible-woman-dh-nemesis"
+  ],
+  "boostIcons": 0,
+  "starIcon": true,
+  "type": "attachment",
+  "attachesTo": {
+    "kind": "namedCard",
+    "name": "Psycho-Man"
+  },
+  "statModifiers": {
+    "atk": 2
+  },
+  "traits": [
+    "CONDITION",
+    "GIANT"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Attach to Psycho-Man. If you cannot, this card gains surge.\nForced Response: After Psycho-Man attacks, place 1 threat on the main scheme.\n\n[star] Boost: Reveal this card.",
+    "current": "Attach to Psycho-Man. If you cannot, this card gains surge.\nForced Response: After Psycho-Man attacks, place 1 threat on the main scheme.\n\n[star] Boost: Reveal this card."
+  },
+  "flavor": "\"Is your spirit broken yet? It soon will be.\" —Psycho-Man",
+  "abilities": [
+    {
+      "id": "x.invisible-woman-dh.16.titanic-terror-constant"
+    },
+    {
+      "id": "x.invisible-woman-dh.16.titanic-terror-forced-response"
+    },
+    {
+      "id": "x.invisible-woman-dh.16.boost"
+    }
+  ]
+}

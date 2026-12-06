@@ -1,0 +1,36 @@
+{
+  "id": "x.invisible-woman-dh.04",
+  "name": "Unstable Uniform",
+  "setCode": "invisible-woman-dh",
+  "cycleId": "invisible-woman-dh",
+  "collectorNumber": "3",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "upgrade",
+  "aspect": "hero:x.invisible-woman-dh.01a",
+  "deckLimit": 1,
+  "cost": 3,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "traits": [
+    "ARMOR",
+    "TECH"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Invisible Woman gets +1 DEF.\nHero Response: After you change to Invisible hero form, you get +1 THW until the end of this turn.\nHero Response: After you change to Psionic hero form, you get +1 ATK until the end of this turn.",
+    "current": "Invisible Woman gets +1 DEF.\nHero Response: After you change to Invisible hero form, you get +1 THW until the end of this turn.\nHero Response: After you change to Psionic hero form, you get +1 ATK until the end of this turn."
+  },
+  "abilities": [
+    {
+      "id": "x.invisible-woman-dh.04.unstable-uniform-constant"
+    },
+    {
+      "id": "x.invisible-woman-dh.04.unstable-uniform-response"
+    },
+    {
+      "id": "x.invisible-woman-dh.04.unstable-uniform-response-2"
+    }
+  ]
+}

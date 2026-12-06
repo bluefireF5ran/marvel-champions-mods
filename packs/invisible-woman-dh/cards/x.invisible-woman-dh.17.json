@@ -1,0 +1,26 @@
+{
+  "id": "x.invisible-woman-dh.17",
+  "name": "End Of The Line",
+  "setCode": "invisible-woman-dh",
+  "cycleId": "invisible-woman-dh",
+  "collectorNumber": "5",
+  "quantityInSet": 1,
+  "unique": false,
+  "encounterSetIds": [
+    "invisible-woman-dh-nemesis"
+  ],
+  "boostIcons": 2,
+  "type": "treachery",
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: Discard the top 8 cards from the encounter deck. If Microversal Maneuvers or Titanic Terror are discarded this way, reveal them.",
+    "current": "When Revealed: Discard the top 8 cards from the encounter deck. If Microversal Maneuvers or Titanic Terror are discarded this way, reveal them."
+  },
+  "flavor": "\"I will tear through your minds until you BEG me to stop. Then everyone can fear the Psycho-Man.\" —Psycho-Man",
+  "abilities": [
+    {
+      "id": "x.invisible-woman-dh.17.when-revealed"
+    }
+  ]
+}

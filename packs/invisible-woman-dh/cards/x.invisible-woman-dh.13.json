@@ -1,0 +1,34 @@
+{
+  "id": "x.invisible-woman-dh.13",
+  "name": "Psycho-Man",
+  "setCode": "invisible-woman-dh",
+  "cycleId": "invisible-woman-dh",
+  "collectorNumber": "1",
+  "quantityInSet": 1,
+  "unique": true,
+  "encounterSetIds": [
+    "invisible-woman-dh-nemesis"
+  ],
+  "boostIcons": 3,
+  "type": "minion",
+  "atk": 0,
+  "sch": 0,
+  "hp": 5,
+  "hpPerPlayer": true,
+  "nemesisMinion": true,
+  "traits": [
+    "SCIENTIST",
+    "TRAANIAN"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Forced Response: After Psycho-Man activates, discard 4 cards from the encounter deck. If any Invisible Woman Nemesis cards were discarded this way, reveal them instead.",
+    "current": "Forced Response: After Psycho-Man activates, discard 4 cards from the encounter deck. If any Invisible Woman Nemesis cards were discarded this way, reveal them instead."
+  },
+  "flavor": "\"Did you think I wear this armor merely for show?\"",
+  "abilities": [
+    {
+      "id": "x.invisible-woman-dh.13.psycho-man-forced-response"
+    }
+  ]
+}

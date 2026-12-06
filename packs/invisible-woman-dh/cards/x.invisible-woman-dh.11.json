@@ -1,0 +1,34 @@
+{
+  "id": "x.invisible-woman-dh.11",
+  "name": "Psionic Fields",
+  "setCode": "invisible-woman-dh",
+  "cycleId": "invisible-woman-dh",
+  "collectorNumber": "11",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.invisible-woman-dh.01a",
+  "deckLimit": 2,
+  "cost": 3,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "traits": [
+    "ATTACK",
+    "PSIONIC"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Play only if you are in Psionic hero form.\nHero Action (attack): Choose 2 of the following (you may choose the same option twice):\n• Deal 4 damage to an enemy.\n• Stun an enemy.",
+    "current": "Play only if you are in Psionic hero form.\nHero Action (attack): Choose 2 of the following (you may choose the same option twice):\n• Deal 4 damage to an enemy.\n• Stun an enemy."
+  },
+  "abilities": [
+    {
+      "id": "x.invisible-woman-dh.11.psionic-fields-action"
+    }
+  ],
+  "playRestrictions": {
+    "form": "hero",
+    "requiresIdentityTrait": "PSIONIC"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "x.invisible-woman-dh.08",
+  "name": "Incognito",
+  "setCode": "invisible-woman-dh",
+  "cycleId": "invisible-woman-dh",
+  "collectorNumber": "7",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.invisible-woman-dh.01a",
+  "deckLimit": 1,
+  "cost": 0,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [
+    "INVISIBLE",
+    "TACTIC"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Play only if you are in Invisible hero form.\nHero Action: Look at the top 4 cards of the encounter deck. For each star icon looked at this way, draw 1 card.",
+    "current": "Play only if you are in Invisible hero form.\nHero Action: Look at the top 4 cards of the encounter deck. For each star icon looked at this way, draw 1 card."
+  },
+  "flavor": "\"She's the specialist we need for this mission, Agent Simmons. It was a short list.\" —Agent Coulson",
+  "abilities": [
+    {
+      "id": "x.invisible-woman-dh.08.incognito-action"
+    }
+  ],
+  "playRestrictions": {
+    "form": "hero",
+    "requiresIdentityTrait": "INVISIBLE"
+  }
+}

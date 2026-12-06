@@ -1,0 +1,134 @@
+{
+  "id": "invisible-woman-dh-justice",
+  "name": "Invisible Woman - Justice - Starter Deck",
+  "packCode": "invisible-woman-dh",
+  "identityCardId": "x.invisible-woman-dh.01a",
+  "aspects": [
+    "justice"
+  ],
+  "provenance": {
+    "verified": false,
+    "sources": [
+      "Batch 3 handoff, decks/invisible-woman-justice.json (Invisible Woman - Justice - Starter Deck): Starter deck from the author's deck list (40 cards).",
+      "Substituted until a pack can require another (registry refuses requires.packs): the FF campaign basics Human Torch (ally, ff-campaign-cards-dh 02), Powerhouse (ally, 05), Flaming Force (event, 07) and Better Together (event, 11) are replaced by base-game cards of the same type and cost: Daredevil (01058), Blade (21019), Clear the Area (04049), Multitasking (15013). Restore the originals once ff-campaign-cards-dh can be required."
+    ]
+  },
+  "cards": [
+    {
+      "cardId": "x.invisible-woman-dh.02",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.invisible-woman-dh.03",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.invisible-woman-dh.04",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.invisible-woman-dh.05",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.invisible-woman-dh.06",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.invisible-woman-dh.07",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.invisible-woman-dh.08",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.invisible-woman-dh.09",
+      "quantity": 2
+    },
+    {
+      "cardId": "x.invisible-woman-dh.10",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.invisible-woman-dh.11",
+      "quantity": 2
+    },
+    {
+      "cardId": "x.invisible-woman-dh.12",
+      "quantity": 3
+    },
+    {
+      "cardId": "08011",
+      "quantity": 1
+    },
+    {
+      "cardId": "08012",
+      "quantity": 1
+    },
+    {
+      "cardId": "12031",
+      "quantity": 3
+    },
+    {
+      "cardId": "08013",
+      "quantity": 3
+    },
+    {
+      "cardId": "01062",
+      "quantity": 2
+    },
+    {
+      "cardId": "01063",
+      "quantity": 1
+    },
+    {
+      "cardId": "08017",
+      "quantity": 3
+    },
+    {
+      "cardId": "01065",
+      "quantity": 1
+    },
+    {
+      "cardId": "01058",
+      "quantity": 1
+    },
+    {
+      "cardId": "01083",
+      "quantity": 1
+    },
+    {
+      "cardId": "01084",
+      "quantity": 1
+    },
+    {
+      "cardId": "21019",
+      "quantity": 1
+    },
+    {
+      "cardId": "15013",
+      "quantity": 1
+    },
+    {
+      "cardId": "04049",
+      "quantity": 1
+    },
+    {
+      "cardId": "01088",
+      "quantity": 1
+    },
+    {
+      "cardId": "01089",
+      "quantity": 1
+    },
+    {
+      "cardId": "01090",
+      "quantity": 1
+    },
+    {
+      "cardId": "01092",
+      "quantity": 1
+    }
+  ]
+}

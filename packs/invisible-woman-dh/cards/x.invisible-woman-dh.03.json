@@ -1,0 +1,33 @@
+{
+  "id": "x.invisible-woman-dh.03",
+  "name": "Central City Estate",
+  "setCode": "invisible-woman-dh",
+  "cycleId": "invisible-woman-dh",
+  "collectorNumber": "2",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "support",
+  "aspect": "hero:x.invisible-woman-dh.01a",
+  "deckLimit": 1,
+  "cost": 2,
+  "resourceIcons": {
+    "physical": 1
+  },
+  "traits": [
+    "LOCATION"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "You get +1 REC.\nAlter-Ego Action: Exhaust Central City Estate → ready Sue Storm.",
+    "current": "You get +1 REC.\nAlter-Ego Action: Exhaust Central City Estate → ready Sue Storm."
+  },
+  "flavor": "\"Most of the world's forgotten the Fantastic Four even own this place.\" —Sue Storm",
+  "abilities": [
+    {
+      "id": "x.invisible-woman-dh.03.central-city-estate-constant"
+    },
+    {
+      "id": "x.invisible-woman-dh.03.central-city-estate-action"
+    }
+  ]
+}

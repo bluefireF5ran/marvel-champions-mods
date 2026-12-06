@@ -1,0 +1,30 @@
+{
+  "id": "x.invisible-woman-dh.12",
+  "name": "Spectral Shift",
+  "setCode": "invisible-woman-dh",
+  "cycleId": "invisible-woman-dh",
+  "collectorNumber": "13",
+  "quantityInSet": 3,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.invisible-woman-dh.01a",
+  "deckLimit": 3,
+  "cost": 0,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [
+    "SUPERPOWER"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Action: Change your form. Then, if you changed to:\nInvisible hero form - Draw 2 cards.\nPsionic hero form - Draw 1 card.",
+    "current": "Action: Change your form. Then, if you changed to:\nInvisible hero form - Draw 2 cards.\nPsionic hero form - Draw 1 card."
+  },
+  "flavor": "\"Now you see me...\" —Invisible Woman",
+  "abilities": [
+    {
+      "id": "x.invisible-woman-dh.12.spectral-shift-action"
+    }
+  ]
+}

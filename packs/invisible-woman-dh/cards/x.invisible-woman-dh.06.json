@@ -1,0 +1,31 @@
+{
+  "id": "x.invisible-woman-dh.06",
+  "name": "Vanishing Act",
+  "setCode": "invisible-woman-dh",
+  "cycleId": "invisible-woman-dh",
+  "collectorNumber": "5",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "upgrade",
+  "aspect": "hero:x.invisible-woman-dh.01a",
+  "deckLimit": 1,
+  "cost": 1,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [
+    "INVISIBLE",
+    "SUPERPOWER"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Action: If you are in Invisible hero form, exhaust Vanishing Act and spend [mental] [energy] resources → confuse an enemy.",
+    "current": "Hero Action: If you are in Invisible hero form, exhaust Vanishing Act and spend [mental] [energy] resources → confuse an enemy."
+  },
+  "flavor": "\"Huh? Where'd she go?\"",
+  "abilities": [
+    {
+      "id": "x.invisible-woman-dh.06.vanishing-act-action"
+    }
+  ]
+}

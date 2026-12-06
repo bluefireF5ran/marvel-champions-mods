@@ -1,0 +1,24 @@
+{
+  "id": "x.invisible-woman-dh.18b",
+  "name": "Family Time",
+  "setCode": "invisible-woman-dh",
+  "cycleId": "invisible-woman-dh",
+  "collectorNumber": "18b",
+  "quantityInSet": 1,
+  "unique": false,
+  "encounterSetIds": [],
+  "boostIcons": 1,
+  "type": "obligation",
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Give to the Sue Storm player.\nYou may flip to alter-ego form. Choose:\n• Exhaust Sue Storm → remove Family Time from the game.\n• Discard a card from your hand → discard this obligation.",
+    "current": "Give to the Sue Storm player.\nYou may flip to alter-ego form. Choose:\n• Exhaust Sue Storm → remove Family Time from the game.\n• Discard a card from your hand → discard this obligation."
+  },
+  "flavor": "\"More coffee.\" —Sue Storm",
+  "abilities": [
+    {
+      "id": "x.invisible-woman-dh.18b.obligation"
+    }
+  ]
+}

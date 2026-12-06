@@ -1,0 +1,33 @@
+{
+  "id": "x.invisible-woman-dh.14",
+  "name": "Emotional Masterplan",
+  "setCode": "invisible-woman-dh",
+  "cycleId": "invisible-woman-dh",
+  "collectorNumber": "2",
+  "quantityInSet": 1,
+  "unique": false,
+  "encounterSetIds": [
+    "invisible-woman-dh-nemesis"
+  ],
+  "boostIcons": 2,
+  "type": "side_scheme",
+  "startingThreat": {
+    "base": 0,
+    "perPlayer": 2
+  },
+  "icons": [],
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Heroes cannot change form.\nAction: Discard 2 cards from your hand → treat the printed text box of this card as if it were blank until the end of your turn.",
+    "current": "Heroes cannot change form.\nAction: Discard 2 cards from your hand → treat the printed text box of this card as if it were blank until the end of your turn."
+  },
+  "abilities": [
+    {
+      "id": "x.invisible-woman-dh.14.emotional-masterplan-constant"
+    },
+    {
+      "id": "x.invisible-woman-dh.14.emotional-masterplan-action"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "x.invisible-woman-dh.05",
+  "name": "Flying Disk",
+  "setCode": "invisible-woman-dh",
+  "cycleId": "invisible-woman-dh",
+  "collectorNumber": "4",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "upgrade",
+  "aspect": "hero:x.invisible-woman-dh.01a",
+  "deckLimit": 1,
+  "cost": 2,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "traits": [
+    "PSIONIC",
+    "SUPERPOWER"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "If you are in Psionic hero form, you gain the Aerial trait and your attacks gain ranged.\nHero Action: Discard Flying Disk → deal 4 damage to an enemy.",
+    "current": "If you are in Psionic hero form, you gain the Aerial trait and your attacks gain ranged.\nHero Action: Discard Flying Disk → deal 4 damage to an enemy."
+  },
+  "abilities": [
+    {
+      "id": "x.invisible-woman-dh.05.flying-disk-constant"
+    },
+    {
+      "id": "x.invisible-woman-dh.05.flying-disk-action"
+    }
+  ]
+}
