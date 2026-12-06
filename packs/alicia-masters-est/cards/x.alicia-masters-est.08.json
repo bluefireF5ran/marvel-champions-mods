@@ -1,0 +1,26 @@
+{
+  "id": "x.alicia-masters-est.08",
+  "name": "Clay",
+  "setCode": "alicia-masters-est",
+  "cycleId": "alicia-masters-est",
+  "collectorNumber": "11",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "resource",
+  "aspect": "hero:x.alicia-masters-est.01a",
+  "deckLimit": 2,
+  "producesIcons": {
+    "wild": 1
+  },
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Response: After you spend this card, an ally you control uses a basic power. That ally does not take consequential damage for this use.",
+    "current": "Hero Response: After you spend this card, an ally you control uses a basic power. That ally does not take consequential damage for this use."
+  },
+  "abilities": [
+    {
+      "id": "x.alicia-masters-est.08.clay-response"
+    }
+  ]
+}

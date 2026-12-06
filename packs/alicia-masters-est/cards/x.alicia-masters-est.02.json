@@ -1,0 +1,38 @@
+{
+  "id": "x.alicia-masters-est.02",
+  "name": "Jo-Venn",
+  "setCode": "alicia-masters-est",
+  "cycleId": "alicia-masters-est",
+  "collectorNumber": "1",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "ally",
+  "aspect": "hero:x.alicia-masters-est.01a",
+  "deckLimit": 1,
+  "cost": 2,
+  "resourceIcons": {
+    "physical": 1
+  },
+  "atk": 1,
+  "thw": 1,
+  "hp": 3,
+  "consequentialDamage": {
+    "attack": 1,
+    "thwart": 1
+  },
+  "traits": [
+    "FUTURE FOUNDATION",
+    "KREE"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Fragile. (Attacks against this character gain overkill.)",
+    "current": "Fragile. (Attacks against this character gain overkill.)"
+  },
+  "flavor": "\"I am Jo-Venn, the Kree Blood Chronicle! I fight my own battles, Earthling!\" —Jo-Venn",
+  "abilities": [
+    {
+      "id": "x.alicia-masters-est.02.jo-venn-constant"
+    }
+  ]
+}

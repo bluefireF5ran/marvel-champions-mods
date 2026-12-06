@@ -1,0 +1,36 @@
+{
+  "id": "x.alicia-masters-est.09",
+  "name": "Alicia's Figurine",
+  "setCode": "alicia-masters-est",
+  "cycleId": "alicia-masters-est",
+  "collectorNumber": "13",
+  "quantityInSet": 3,
+  "unique": false,
+  "type": "upgrade",
+  "aspect": "hero:x.alicia-masters-est.01a",
+  "deckLimit": 3,
+  "cost": 2,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "attachesTo": {
+    "kind": "minion"
+  },
+  "playRestrictions": {
+    "maxPerPlayer": 1
+  },
+  "traits": [
+    "CLAY",
+    "ITEM"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Attach to a minion. Max 1 per player.\nTake control of attached minion and treat it as a Clay ally with a blank text box. Its THW is equal to its printed SCH and it takes 1 consequential damage after it thwarts or attacks.",
+    "current": "Attach to a minion. Max 1 per player.\nTake control of attached minion and treat it as a Clay ally with a blank text box. Its THW is equal to its printed SCH and it takes 1 consequential damage after it thwarts or attacks."
+  },
+  "abilities": [
+    {
+      "id": "x.alicia-masters-est.09.alicias-figurine-constant-2"
+    }
+  ]
+}

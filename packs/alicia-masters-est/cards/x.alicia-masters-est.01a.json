@@ -1,0 +1,59 @@
+{
+  "id": "x.alicia-masters-est.01a",
+  "name": "Alicia Masters",
+  "setCode": "alicia-masters-est",
+  "cycleId": "alicia-masters-est",
+  "collectorNumber": "1A/1B",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "hero_identity",
+  "hp": 7,
+  "hero": {
+    "faceName": "Alicia Masters",
+    "traits": [
+      "CIVILIAN",
+      "FUTURE FOUNDATION"
+    ],
+    "atk": 0,
+    "thw": 2,
+    "def": 0,
+    "handSize": 5,
+    "keywords": [],
+    "text": {
+      "printed": "Alicia cannot play Attack or Defense events.\nInterrupt: When an enemy attacks Alicia Masters, discard cards from the top of your deck until you discard an ally. Put that ally into play under your control and declare it the defender without exhausting it. (Limit once per round.)",
+      "current": "Alicia cannot play Attack or Defense events.\nInterrupt: When an enemy attacks Alicia Masters, discard cards from the top of your deck until you discard an ally. Put that ally into play under your control and declare it the defender without exhausting it. (Limit once per round.)"
+    },
+    "abilities": [
+      {
+        "id": "x.alicia-masters-est.01a.alicia-masters-constant"
+      },
+      {
+        "id": "x.alicia-masters-est.01a.alicia-masters-interrupt"
+      }
+    ]
+  },
+  "alterEgo": {
+    "faceName": "Alicia Masters",
+    "traits": [
+      "CELEBRITY",
+      "CIVILIAN"
+    ],
+    "rec": 2,
+    "handSize": 6,
+    "keywords": [],
+    "text": {
+      "printed": "Family Clay — During deck-building, all non-identity-specific allies in your deck must share a trait.\nAction: Choose an Alicia Masters card in your discard pile and shuffle it into your deck. (Limit once per round.)",
+      "current": "Family Clay — During deck-building, all non-identity-specific allies in your deck must share a trait.\nAction: Choose an Alicia Masters card in your discard pile and shuffle it into your deck. (Limit once per round.)"
+    },
+    "abilities": [
+      {
+        "id": "x.alicia-masters-est.01b.alicia-masters-action"
+      }
+    ]
+  },
+  "obligationCardId": "x.alicia-masters-est.14b",
+  "nemesisEncounterSetId": "alicia-masters-est-nemesis",
+  "deckbuilding": {
+    "alliesShareTrait": {}
+  }
+}

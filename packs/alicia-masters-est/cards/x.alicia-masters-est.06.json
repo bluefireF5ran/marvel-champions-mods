@@ -1,0 +1,29 @@
+{
+  "id": "x.alicia-masters-est.06",
+  "name": "Change of Plans",
+  "setCode": "alicia-masters-est",
+  "cycleId": "alicia-masters-est",
+  "collectorNumber": "6",
+  "quantityInSet": 3,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.alicia-masters-est.01a",
+  "deckLimit": 3,
+  "cost": 1,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "traits": [
+    "CLAY"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Choose one:\n• Interrupt: When a minion attacks, choose another character in play to be the target of that attack.\n• Interrupt: When a minion would scheme, cancel that activation.",
+    "current": "Choose one:\n• Interrupt: When a minion attacks, choose another character in play to be the target of that attack.\n• Interrupt: When a minion would scheme, cancel that activation."
+  },
+  "abilities": [
+    {
+      "id": "x.alicia-masters-est.06.change-of-plans-constant"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "x.alicia-masters-est.05",
+  "name": "Reed's Care",
+  "setCode": "alicia-masters-est",
+  "cycleId": "alicia-masters-est",
+  "collectorNumber": "4",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.alicia-masters-est.01a",
+  "deckLimit": 2,
+  "cost": 0,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Action: Heal 2 damage from Alicia Masters or an ally you control.",
+    "current": "Action: Heal 2 damage from Alicia Masters or an ally you control."
+  },
+  "flavor": "\"I love Alicia, and she loves me more as... the Thing! So why don't you forget about trying to change me, and work on some way to make her see again?\" —Ben Grimm",
+  "abilities": [
+    {
+      "id": "x.alicia-masters-est.05.reeds-care-action"
+    }
+  ]
+}

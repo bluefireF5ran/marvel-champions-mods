@@ -1,0 +1,32 @@
+{
+  "id": "x.alicia-masters-est.10",
+  "name": "Family Distraction",
+  "setCode": "alicia-masters-est",
+  "cycleId": "alicia-masters-est",
+  "collectorNumber": "1",
+  "quantityInSet": 1,
+  "unique": false,
+  "encounterSetIds": [
+    "alicia-masters-est-nemesis"
+  ],
+  "boostIcons": 2,
+  "type": "side_scheme",
+  "startingThreat": {
+    "base": 3,
+    "perPlayer": 0
+  },
+  "icons": [
+    "hazard"
+  ],
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: Each player chooses to either discard each event in their hand or place 2 threat here.",
+    "current": "When Revealed: Each player chooses to either discard each event in their hand or place 2 threat here."
+  },
+  "abilities": [
+    {
+      "id": "x.alicia-masters-est.10.when-revealed"
+    }
+  ]
+}

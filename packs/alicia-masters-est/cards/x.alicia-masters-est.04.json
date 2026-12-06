@@ -1,0 +1,32 @@
+{
+  "id": "x.alicia-masters-est.04",
+  "name": "Sculpture Studio",
+  "setCode": "alicia-masters-est",
+  "cycleId": "alicia-masters-est",
+  "collectorNumber": "3",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "support",
+  "aspect": "hero:x.alicia-masters-est.01a",
+  "deckLimit": 1,
+  "cost": 3,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [
+    "LOCATION"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Alter-Ego Action: Exhaust Sculpture Studio → choose a Clay card in your discard pile and shuffle it into your deck.\nHero Action: Exhaust Sculpture Studio → ready an ally you control.",
+    "current": "Alter-Ego Action: Exhaust Sculpture Studio → choose a Clay card in your discard pile and shuffle it into your deck.\nHero Action: Exhaust Sculpture Studio → ready an ally you control."
+  },
+  "abilities": [
+    {
+      "id": "x.alicia-masters-est.04.sculpture-studio-action"
+    },
+    {
+      "id": "x.alicia-masters-est.04.sculpture-studio-action-2"
+    }
+  ]
+}

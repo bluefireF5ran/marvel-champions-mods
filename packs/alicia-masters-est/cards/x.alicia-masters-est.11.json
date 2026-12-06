@@ -1,0 +1,39 @@
+{
+  "id": "x.alicia-masters-est.11",
+  "name": "Puppet Master",
+  "setCode": "alicia-masters-est",
+  "cycleId": "alicia-masters-est",
+  "collectorNumber": "2",
+  "quantityInSet": 1,
+  "unique": true,
+  "encounterSetIds": [
+    "alicia-masters-est-nemesis"
+  ],
+  "boostIcons": 2,
+  "starIcon": true,
+  "type": "minion",
+  "atk": 1,
+  "sch": 3,
+  "hp": 6,
+  "nemesisMinion": true,
+  "traits": [
+    "CRIMINAL",
+    "ELITE"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Puppet Master cannot take damage while another minion is in play.\nMinions cannot have upgrades attached.\n(Alicia Masters's nemesis minion.)\n\n[star] Boost: Put this minion into play.",
+    "current": "Puppet Master cannot take damage while another minion is in play.\nMinions cannot have upgrades attached.\n(Alicia Masters's nemesis minion.)\n\n[star] Boost: Put this minion into play."
+  },
+  "abilities": [
+    {
+      "id": "x.alicia-masters-est.11.puppet-master-constant"
+    },
+    {
+      "id": "x.alicia-masters-est.11.puppet-master-constant-2"
+    },
+    {
+      "id": "x.alicia-masters-est.11.boost"
+    }
+  ]
+}

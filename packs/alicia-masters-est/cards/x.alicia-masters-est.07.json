@@ -1,0 +1,29 @@
+{
+  "id": "x.alicia-masters-est.07",
+  "name": "Call in the Cavalry",
+  "setCode": "alicia-masters-est",
+  "cycleId": "alicia-masters-est",
+  "collectorNumber": "9",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.alicia-masters-est.01a",
+  "deckLimit": 2,
+  "cost": 1,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [
+    "CLAY"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Choose one:\n• Action: Exhaust any number of allies you control → deal X damage to an enemy, where X is the total ATK of those allies.\n• Action: Exhaust any number of allies you control → remove X threat from a scheme, where X is the total THW of those allies.",
+    "current": "Choose one:\n• Action: Exhaust any number of allies you control → deal X damage to an enemy, where X is the total ATK of those allies.\n• Action: Exhaust any number of allies you control → remove X threat from a scheme, where X is the total THW of those allies."
+  },
+  "abilities": [
+    {
+      "id": "x.alicia-masters-est.07.call-in-the-cavalry-constant"
+    }
+  ]
+}

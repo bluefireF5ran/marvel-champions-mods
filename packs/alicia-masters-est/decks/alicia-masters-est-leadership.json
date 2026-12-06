@@ -1,0 +1,133 @@
+{
+  "id": "alicia-masters-est-leadership",
+  "name": "Alicia Masters - Leadership - Starter Deck",
+  "packCode": "alicia-masters-est",
+  "identityCardId": "x.alicia-masters-est.01a",
+  "aspects": [
+    "leadership"
+  ],
+  "provenance": {
+    "verified": false,
+    "sources": [
+      "Batch 3 handoff, decks/alicia-masters-leadership.json (Alicia Masters - Leadership - Starter Deck): Starter deck from the author's deck list (42 cards). The user's list (2026-12-02), drafted in a deckbuilder with Daredevil as a stand-in hero: Daredevil's 15 hero-kit cards are replaced by Alicia's 15. Reed's Care at cost 0 (our change)."
+    ]
+  },
+  "cards": [
+    {
+      "cardId": "x.alicia-masters-est.02",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.alicia-masters-est.03",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.alicia-masters-est.04",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.alicia-masters-est.05",
+      "quantity": 2
+    },
+    {
+      "cardId": "x.alicia-masters-est.06",
+      "quantity": 3
+    },
+    {
+      "cardId": "x.alicia-masters-est.07",
+      "quantity": 2
+    },
+    {
+      "cardId": "x.alicia-masters-est.08",
+      "quantity": 2
+    },
+    {
+      "cardId": "x.alicia-masters-est.09",
+      "quantity": 3
+    },
+    {
+      "cardId": "61037",
+      "quantity": 1
+    },
+    {
+      "cardId": "05023",
+      "quantity": 1
+    },
+    {
+      "cardId": "19032",
+      "quantity": 3
+    },
+    {
+      "cardId": "60029",
+      "quantity": 1
+    },
+    {
+      "cardId": "62018",
+      "quantity": 3
+    },
+    {
+      "cardId": "62019",
+      "quantity": 1
+    },
+    {
+      "cardId": "01073",
+      "quantity": 1
+    },
+    {
+      "cardId": "40060",
+      "quantity": 3
+    },
+    {
+      "cardId": "64033",
+      "quantity": 1
+    },
+    {
+      "cardId": "01088",
+      "quantity": 1
+    },
+    {
+      "cardId": "01089",
+      "quantity": 1
+    },
+    {
+      "cardId": "01090",
+      "quantity": 1
+    },
+    {
+      "cardId": "61025",
+      "quantity": 1
+    },
+    {
+      "cardId": "62012",
+      "quantity": 1
+    },
+    {
+      "cardId": "62013",
+      "quantity": 1
+    },
+    {
+      "cardId": "62014",
+      "quantity": 1
+    },
+    {
+      "cardId": "62020",
+      "quantity": 1
+    },
+    {
+      "cardId": "62021",
+      "quantity": 1
+    },
+    {
+      "cardId": "40018",
+      "quantity": 1
+    },
+    {
+      "cardId": "40027",
+      "quantity": 1
+    },
+    {
+      "cardId": "43021",
+      "quantity": 1
+    }
+  ]
+}

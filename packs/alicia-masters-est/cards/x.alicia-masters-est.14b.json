@@ -1,0 +1,23 @@
+{
+  "id": "x.alicia-masters-est.14b",
+  "name": "Controlled",
+  "setCode": "alicia-masters-est",
+  "cycleId": "alicia-masters-est",
+  "collectorNumber": "14b",
+  "quantityInSet": 1,
+  "unique": false,
+  "encounterSetIds": [],
+  "boostIcons": 2,
+  "type": "obligation",
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Give to the Alicia Masters player.\nYou may flip to alter-ego form. Choose:\n• Exhaust Alicia Masters → remove Controlled from the game.\n• Discard each ally you control. If no ally was discarded this way, this card gains surge. Discard this obligation.",
+    "current": "Give to the Alicia Masters player.\nYou may flip to alter-ego form. Choose:\n• Exhaust Alicia Masters → remove Controlled from the game.\n• Discard each ally you control. If no ally was discarded this way, this card gains surge. Discard this obligation."
+  },
+  "abilities": [
+    {
+      "id": "x.alicia-masters-est.14b.obligation"
+    }
+  ]
+}

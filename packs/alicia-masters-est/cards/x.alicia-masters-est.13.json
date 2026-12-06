@@ -1,0 +1,34 @@
+{
+  "id": "x.alicia-masters-est.13",
+  "name": "Phillip's Clay",
+  "setCode": "alicia-masters-est",
+  "cycleId": "alicia-masters-est",
+  "collectorNumber": "4",
+  "quantityInSet": 2,
+  "unique": false,
+  "encounterSetIds": [
+    "alicia-masters-est-nemesis"
+  ],
+  "boostIcons": 1,
+  "starIcon": true,
+  "type": "attachment",
+  "traits": [
+    "ITEM"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Treat attached ally as a minion with a blank text box (except for traits). Attached minion's SCH is equal to its printed THW and it does not take consequential damage.\nWhen Revealed: Discard cards from the top of your deck until you discard an ally. Put that ally into play and attach this card to it.\n\n[star] Boost: Resolve this card's \"When Revealed\" ability.",
+    "current": "Treat attached ally as a minion with a blank text box (except for traits). Attached minion's SCH is equal to its printed THW and it does not take consequential damage.\nWhen Revealed: Discard cards from the top of your deck until you discard an ally. Put that ally into play and attach this card to it.\n\n[star] Boost: Resolve this card's \"When Revealed\" ability."
+  },
+  "abilities": [
+    {
+      "id": "x.alicia-masters-est.13.phillips-clay-constant"
+    },
+    {
+      "id": "x.alicia-masters-est.13.when-revealed"
+    },
+    {
+      "id": "x.alicia-masters-est.13.boost"
+    }
+  ]
+}

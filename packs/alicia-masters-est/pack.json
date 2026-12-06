@@ -1,0 +1,45 @@
+{
+  "id": "alicia-masters-est",
+  "version": "0.1.0",
+  "kind": "hero",
+  "name": "Alicia Masters",
+  "authors": [
+    "Estwald"
+  ],
+  "description": "She sees what others miss.\nAlicia Masters never plays Attack or Defense events: when attacked, allies from her deck step in to defend her, and her clay figurines shape the fight. Spanish original, English translation. Includes a Leadership starter deck. 23 cards. English and Spanish.",
+  "tags": [
+    "Fantastic Four",
+    "Leadership"
+  ],
+  "unlock": "open",
+  "cover": "cover.webp",
+  "pictures": { "hero": { "x.alicia-masters-est.01a": "art/hero.webp" } },
+  "license": "Fan-made, non-commercial; see CREDITS.md",
+  "requires": {
+    "app": ">=0.54.0",
+    "packs": []
+  },
+  "languages": {
+    "base": "es",
+    "available": [
+      "en",
+      "es"
+    ],
+    "text": "en"
+  },
+  "permission": {
+    "status": "granted",
+    "by": "Estwald",
+    "date": "2026-11-27",
+    "evidence": "Discord DM from Estwald, 2026-11-27: \"Todo mi material lo puedes usar sin problema.\" (\"You can use all my material, no problem.\")",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "scope": "all his content; the English edition is our translation of his Spanish original"
+  },
+  "templateCredit": "Hitch",
+  "translators": {
+    "en": "Francisco Merchán"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "x.alicia-masters-est.12",
+  "name": "Bound",
+  "setCode": "alicia-masters-est",
+  "cycleId": "alicia-masters-est",
+  "collectorNumber": "3",
+  "quantityInSet": 1,
+  "unique": false,
+  "encounterSetIds": [
+    "alicia-masters-est-nemesis"
+  ],
+  "boostIcons": 3,
+  "type": "attachment",
+  "attachesTo": {
+    "kind": "yourIdentity"
+  },
+  "traits": [
+    "ITEM"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Attach to your identity.\nAttached character cannot use basic powers or play events.\nAlter-Ego Action: Discard an ally you control → discard this card.",
+    "current": "Attach to your identity.\nAttached character cannot use basic powers or play events.\nAlter-Ego Action: Discard an ally you control → discard this card."
+  },
+  "abilities": [
+    {
+      "id": "x.alicia-masters-est.12.bound-constant-2"
+    },
+    {
+      "id": "x.alicia-masters-est.12.bound-action"
+    }
+  ]
+}
