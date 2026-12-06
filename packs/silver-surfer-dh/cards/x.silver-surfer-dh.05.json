@@ -1,0 +1,33 @@
+{
+  "id": "x.silver-surfer-dh.05",
+  "name": "Rage of Retribution",
+  "setCode": "silver-surfer-dh",
+  "cycleId": "silver-surfer-dh",
+  "collectorNumber": "4",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "upgrade",
+  "aspect": "hero:x.silver-surfer-dh.01a",
+  "deckLimit": 1,
+  "cost": 2,
+  "resourceIcons": {
+    "physical": 1
+  },
+  "traits": [
+    "CONDITION"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Silver Surfer gains retaliate 1.\nInterrupt: When Silver Surfer would change form, discard Rage of Retribution → ready Silver Surfer instead.",
+    "current": "Silver Surfer gains retaliate 1.\nInterrupt: When Silver Surfer would change form, discard Rage of Retribution → ready Silver Surfer instead."
+  },
+  "flavor": "\"Face my full unbridled fury!\"",
+  "abilities": [
+    {
+      "id": "x.silver-surfer-dh.05.rage-of-retribution-constant"
+    },
+    {
+      "id": "x.silver-surfer-dh.05.rage-of-retribution-interrupt"
+    }
+  ]
+}

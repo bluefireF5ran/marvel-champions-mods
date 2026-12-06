@@ -1,0 +1,58 @@
+{
+  "id": "x.silver-surfer-dh.01a",
+  "name": "Silver Surfer",
+  "setCode": "silver-surfer-dh",
+  "cycleId": "silver-surfer-dh",
+  "collectorNumber": "1A/1B",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "hero_identity",
+  "hp": 14,
+  "hero": {
+    "faceName": "Silver Surfer",
+    "traits": [
+      "AERIAL",
+      "COSMIC",
+      "ADVENTURER"
+    ],
+    "atk": 3,
+    "thw": 1,
+    "def": 2,
+    "handSize": 5,
+    "keywords": [],
+    "text": {
+      "printed": "Compunction — Forced Response: After Silver Surfer makes a basic attack, change your form.",
+      "current": "Compunction — Forced Response: After Silver Surfer makes a basic attack, change your form."
+    },
+    "flavor": "\"You mistake restraint for weakness.\"",
+    "abilities": [
+      {
+        "id": "x.silver-surfer-dh.01a.compunction",
+        "label": "Compunction"
+      }
+    ]
+  },
+  "alterEgo": {
+    "faceName": "Norrin Radd",
+    "traits": [
+      "COSMIC",
+      "ADVENTURER"
+    ],
+    "rec": 4,
+    "handSize": 6,
+    "keywords": [],
+    "text": {
+      "printed": "Toomie! — Action: Exhaust Norrin Radd → search your deck and discard pile for The Silver Surfboard upgrade and add it to your hand. Shuffle your deck.",
+      "current": "Toomie! — Action: Exhaust Norrin Radd → search your deck and discard pile for The Silver Surfboard upgrade and add it to your hand. Shuffle your deck."
+    },
+    "flavor": "\"To me, my board!\"",
+    "abilities": [
+      {
+        "id": "x.silver-surfer-dh.01b.toomie",
+        "label": "Toomie!"
+      }
+    ]
+  },
+  "obligationCardId": "x.silver-surfer-dh.15b",
+  "nemesisEncounterSetId": "silver-surfer-dh-nemesis"
+}

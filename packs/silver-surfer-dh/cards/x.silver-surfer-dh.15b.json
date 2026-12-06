@@ -1,0 +1,23 @@
+{
+  "id": "x.silver-surfer-dh.15b",
+  "name": "Silver Down",
+  "setCode": "silver-surfer-dh",
+  "cycleId": "silver-surfer-dh",
+  "collectorNumber": "15b",
+  "quantityInSet": 1,
+  "unique": false,
+  "encounterSetIds": [],
+  "boostIcons": 1,
+  "type": "obligation",
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Give to the Norrin Radd player.\nYou may flip to alter-ego form. Choose:\n• Exhaust Norrin Radd → remove Silver Down from the game.\n• Summon Dawn Greenwood and remove her from the game → remove Silver Down from the game.",
+    "current": "Give to the Norrin Radd player.\nYou may flip to alter-ego form. Choose:\n• Exhaust Norrin Radd → remove Silver Down from the game.\n• Summon Dawn Greenwood and remove her from the game → remove Silver Down from the game."
+  },
+  "abilities": [
+    {
+      "id": "x.silver-surfer-dh.15b.obligation"
+    }
+  ]
+}

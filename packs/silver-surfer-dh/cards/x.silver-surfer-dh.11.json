@@ -1,0 +1,39 @@
+{
+  "id": "x.silver-surfer-dh.11",
+  "name": "Galactus",
+  "setCode": "silver-surfer-dh",
+  "cycleId": "silver-surfer-dh",
+  "collectorNumber": "1",
+  "quantityInSet": 1,
+  "unique": true,
+  "encounterSetIds": [
+    "silver-surfer-dh-nemesis"
+  ],
+  "boostIcons": 0,
+  "type": "minion",
+  "atk": 2,
+  "sch": 2,
+  "hp": 3,
+  "nemesisMinion": true,
+  "traits": [
+    "COSMIC",
+    "ELITE"
+  ],
+  "keywords": [
+    {
+      "name": "villainous"
+    }
+  ],
+  "text": {
+    "printed": "Villainous.\nWhen Revealed: Find The World Eater and put it into play engaged with you.\nWhen Defeated: Remove Galactus from the game.\n(Silver Surfer's nemesis minion.)",
+    "current": "Villainous.\nWhen Revealed: Find The World Eater and put it into play engaged with you.\nWhen Defeated: Remove Galactus from the game.\n(Silver Surfer's nemesis minion.)"
+  },
+  "abilities": [
+    {
+      "id": "x.silver-surfer-dh.11.when-revealed"
+    },
+    {
+      "id": "x.silver-surfer-dh.11.when-defeated"
+    }
+  ]
+}

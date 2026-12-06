@@ -1,0 +1,30 @@
+{
+  "id": "x.silver-surfer-dh.07",
+  "name": "Cosmic Strength",
+  "setCode": "silver-surfer-dh",
+  "cycleId": "silver-surfer-dh",
+  "collectorNumber": "7",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.silver-surfer-dh.01a",
+  "deckLimit": 2,
+  "cost": 3,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "traits": [
+    "COSMIC",
+    "SUPERPOWER"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Interrupt: When you make a basic attack, choose one:\n• You get +7 ATK for that attack.\n• Discard The Silver Surfboard → You get +9 ATK for that attack and it gains overkill.",
+    "current": "Hero Interrupt: When you make a basic attack, choose one:\n• You get +7 ATK for that attack.\n• Discard The Silver Surfboard → You get +9 ATK for that attack and it gains overkill."
+  },
+  "abilities": [
+    {
+      "id": "x.silver-surfer-dh.07.cosmic-strength-interrupt"
+    }
+  ]
+}

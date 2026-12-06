@@ -1,0 +1,33 @@
+{
+  "id": "x.silver-surfer-dh.04",
+  "name": "Energy Manipulation",
+  "setCode": "silver-surfer-dh",
+  "cycleId": "silver-surfer-dh",
+  "collectorNumber": "3",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "upgrade",
+  "aspect": "hero:x.silver-surfer-dh.01a",
+  "deckLimit": 1,
+  "cost": 0,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "traits": [
+    "COSMIC",
+    "SUPERPOWER"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Action: Spend X [energy] resources → put X energy counters here.\nHero Action: Discard Energy Manipulation → draw 1 card (to a maximum of 5) for each energy counter here.",
+    "current": "Action: Spend X [energy] resources → put X energy counters here.\nHero Action: Discard Energy Manipulation → draw 1 card (to a maximum of 5) for each energy counter here."
+  },
+  "abilities": [
+    {
+      "id": "x.silver-surfer-dh.04.energy-manipulation-action"
+    },
+    {
+      "id": "x.silver-surfer-dh.04.energy-manipulation-action-2"
+    }
+  ]
+}

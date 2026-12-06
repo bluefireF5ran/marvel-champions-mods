@@ -1,0 +1,33 @@
+{
+  "id": "x.silver-surfer-dh.09",
+  "name": "Silver Up",
+  "setCode": "silver-surfer-dh",
+  "cycleId": "silver-surfer-dh",
+  "collectorNumber": "12",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.silver-surfer-dh.01a",
+  "deckLimit": 2,
+  "cost": 2,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "traits": [
+    "COSMIC",
+    "SUPERPOWER"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "When you play this card, you may discard The Silver Surfboard, then choose two instead.\nAlter-Ego Action: Flip to Silver Surfer, then choose one: draw 2 cards, deal 4 damage to an enemy, or ready Silver Surfer.",
+    "current": "When you play this card, you may discard The Silver Surfboard, then choose two instead.\nAlter-Ego Action: Flip to Silver Surfer, then choose one: draw 2 cards, deal 4 damage to an enemy, or ready Silver Surfer."
+  },
+  "abilities": [
+    {
+      "id": "x.silver-surfer-dh.09.silver-up-constant"
+    },
+    {
+      "id": "x.silver-surfer-dh.09.silver-up-action"
+    }
+  ]
+}

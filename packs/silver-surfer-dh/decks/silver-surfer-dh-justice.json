@@ -1,0 +1,133 @@
+{
+  "id": "silver-surfer-dh-justice",
+  "name": "Silver Surfer - Justice - Starter Deck",
+  "packCode": "silver-surfer-dh",
+  "identityCardId": "x.silver-surfer-dh.01a",
+  "aspects": [
+    "justice"
+  ],
+  "provenance": {
+    "verified": false,
+    "sources": [
+      "Batch 3 handoff, decks/silver-surfer-justice.json (Silver Surfer - Justice - Starter Deck): Starter deck from the author's deck list (42 cards). The user's list (2026-12-02), drafted with Iron Fist as a stand-in hero: Iron Fist's 15 hero-kit cards are replaced by Silver Surfer's kit."
+    ]
+  },
+  "cards": [
+    {
+      "cardId": "x.silver-surfer-dh.02",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.silver-surfer-dh.03",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.silver-surfer-dh.04",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.silver-surfer-dh.05",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.silver-surfer-dh.06",
+      "quantity": 2
+    },
+    {
+      "cardId": "x.silver-surfer-dh.07",
+      "quantity": 2
+    },
+    {
+      "cardId": "x.silver-surfer-dh.08",
+      "quantity": 3
+    },
+    {
+      "cardId": "x.silver-surfer-dh.09",
+      "quantity": 2
+    },
+    {
+      "cardId": "x.silver-surfer-dh.10",
+      "quantity": 2
+    },
+    {
+      "cardId": "20015",
+      "quantity": 2
+    },
+    {
+      "cardId": "31024",
+      "quantity": 1
+    },
+    {
+      "cardId": "41017",
+      "quantity": 1
+    },
+    {
+      "cardId": "04047",
+      "quantity": 1
+    },
+    {
+      "cardId": "08017",
+      "quantity": 1
+    },
+    {
+      "cardId": "26036",
+      "quantity": 3
+    },
+    {
+      "cardId": "41015",
+      "quantity": 3
+    },
+    {
+      "cardId": "10029",
+      "quantity": 3
+    },
+    {
+      "cardId": "01091",
+      "quantity": 1
+    },
+    {
+      "cardId": "01092",
+      "quantity": 1
+    },
+    {
+      "cardId": "01088",
+      "quantity": 1
+    },
+    {
+      "cardId": "01089",
+      "quantity": 1
+    },
+    {
+      "cardId": "01090",
+      "quantity": 1
+    },
+    {
+      "cardId": "27041",
+      "quantity": 1
+    },
+    {
+      "cardId": "32019",
+      "quantity": 1
+    },
+    {
+      "cardId": "37012",
+      "quantity": 1
+    },
+    {
+      "cardId": "41013",
+      "quantity": 1
+    },
+    {
+      "cardId": "47011",
+      "quantity": 1
+    },
+    {
+      "cardId": "01083",
+      "quantity": 1
+    },
+    {
+      "cardId": "08011",
+      "quantity": 1
+    }
+  ]
+}

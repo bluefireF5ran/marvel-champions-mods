@@ -1,0 +1,37 @@
+{
+  "id": "x.silver-surfer-dh.02",
+  "name": "Dawn Greenwood",
+  "setCode": "silver-surfer-dh",
+  "cycleId": "silver-surfer-dh",
+  "collectorNumber": "1",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "ally",
+  "aspect": "hero:x.silver-surfer-dh.01a",
+  "deckLimit": 1,
+  "cost": 0,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "atk": 1,
+  "thw": 1,
+  "hp": 1,
+  "consequentialDamage": {
+    "attack": 1,
+    "thwart": 1
+  },
+  "traits": [
+    "ADVENTURER"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Interrupt: When Dawn Greenwood is defeated, deal 2 damage to your identity → return Dawn Greenwood to your hand.",
+    "current": "Interrupt: When Dawn Greenwood is defeated, deal 2 damage to your identity → return Dawn Greenwood to your hand."
+  },
+  "flavor": "\"You can't have her! I won't let you!\" —Silver Surfer",
+  "abilities": [
+    {
+      "id": "x.silver-surfer-dh.02.dawn-greenwood-interrupt"
+    }
+  ]
+}

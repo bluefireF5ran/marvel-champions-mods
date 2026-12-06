@@ -1,0 +1,39 @@
+{
+  "id": "x.silver-surfer-dh.14",
+  "name": "Cosmic Power",
+  "setCode": "silver-surfer-dh",
+  "cycleId": "silver-surfer-dh",
+  "collectorNumber": "4",
+  "quantityInSet": 2,
+  "unique": false,
+  "encounterSetIds": [
+    "silver-surfer-dh-nemesis"
+  ],
+  "boostIcons": 1,
+  "type": "attachment",
+  "attachesTo": {
+    "kind": "ifAble",
+    "preferred": {
+      "kind": "namedCard",
+      "name": "Galactus"
+    },
+    "otherwise": {
+      "kind": "villain"
+    }
+  },
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Attach to Galactus. If you cannot, attach to the villain.\n[star] Attached enemy's attacks gain overkill.\nHero Action: Take 3 damage → remove Cosmic Power from the game.",
+    "current": "Attach to Galactus. If you cannot, attach to the villain.\n[star] Attached enemy's attacks gain overkill.\nHero Action: Take 3 damage → remove Cosmic Power from the game."
+  },
+  "flavor": "\"The only power you possess, is the power I bestowed upon you.\"",
+  "abilities": [
+    {
+      "id": "x.silver-surfer-dh.14.cosmic-power-constant-2"
+    },
+    {
+      "id": "x.silver-surfer-dh.14.cosmic-power-action"
+    }
+  ]
+}

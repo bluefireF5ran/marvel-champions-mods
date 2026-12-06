@@ -1,0 +1,36 @@
+{
+  "id": "x.silver-surfer-dh.12",
+  "name": "The World Eater",
+  "setCode": "silver-surfer-dh",
+  "cycleId": "silver-surfer-dh",
+  "collectorNumber": "2",
+  "quantityInSet": 1,
+  "unique": true,
+  "encounterSetIds": [
+    "silver-surfer-dh-nemesis"
+  ],
+  "boostIcons": 0,
+  "type": "minion",
+  "atk": null,
+  "sch": null,
+  "hp": 5,
+  "nemesisMinion": true,
+  "traits": [
+    "COSMIC",
+    "ELITE"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Galactus cannot take damage and his attacks gain overkill.\nWhen Defeated: Remove The World Eater from the game.",
+    "current": "Galactus cannot take damage and his attacks gain overkill.\nWhen Defeated: Remove The World Eater from the game."
+  },
+  "flavor": "\"You will claim no victory here today, Norrin Radd. True, you may delay me for a time, but you cannot possibly stop me.\"",
+  "abilities": [
+    {
+      "id": "x.silver-surfer-dh.12.the-world-eater-constant"
+    },
+    {
+      "id": "x.silver-surfer-dh.12.when-defeated"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "x.silver-surfer-dh.13",
+  "name": "The Life Stealer",
+  "setCode": "silver-surfer-dh",
+  "cycleId": "silver-surfer-dh",
+  "collectorNumber": "3",
+  "quantityInSet": 1,
+  "unique": false,
+  "encounterSetIds": [
+    "silver-surfer-dh-nemesis"
+  ],
+  "boostIcons": 2,
+  "type": "side_scheme",
+  "startingThreat": {
+    "base": 2,
+    "perPlayer": 0
+  },
+  "icons": [],
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "All friendly characters get -1 ATK.\nWhen Revealed: Place 1 additional threat here for each friendly character in play.",
+    "current": "All friendly characters get -1 ATK.\nWhen Revealed: Place 1 additional threat here for each friendly character in play."
+  },
+  "abilities": [
+    {
+      "id": "x.silver-surfer-dh.13.the-life-stealer-constant"
+    },
+    {
+      "id": "x.silver-surfer-dh.13.when-revealed"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "x.silver-surfer-dh.10",
+  "name": "The Power Cosmic",
+  "setCode": "silver-surfer-dh",
+  "cycleId": "silver-surfer-dh",
+  "collectorNumber": "14",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "resource",
+  "aspect": "hero:x.silver-surfer-dh.01a",
+  "deckLimit": 2,
+  "producesIcons": {
+    "energy": 2
+  },
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Response: After you spend this card to play a Cosmic event, deal 2 damage to an enemy.",
+    "current": "Response: After you spend this card to play a Cosmic event, deal 2 damage to an enemy."
+  },
+  "flavor": "\"That's very...convenient.\" —Dawn Greenwood",
+  "abilities": [
+    {
+      "id": "x.silver-surfer-dh.10.the-power-cosmic-response"
+    }
+  ]
+}

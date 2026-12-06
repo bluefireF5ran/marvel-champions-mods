@@ -1,0 +1,33 @@
+{
+  "id": "x.silver-surfer-dh.08",
+  "name": "Cosmic Energy",
+  "setCode": "silver-surfer-dh",
+  "cycleId": "silver-surfer-dh",
+  "collectorNumber": "9",
+  "quantityInSet": 3,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.silver-surfer-dh.01a",
+  "deckLimit": 3,
+  "cost": 0,
+  "specialCost": "X",
+  "resourceIcons": {
+    "energy": 1
+  },
+  "traits": [
+    "ATTACK",
+    "COSMIC",
+    "THWART"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Action (attack): Remove X threat divided among schemes as you choose and deal X damage to an enemy, where X is the number of [energy] resources you paid for Cosmic Energy's cost.",
+    "current": "Hero Action (attack): Remove X threat divided among schemes as you choose and deal X damage to an enemy, where X is the number of [energy] resources you paid for Cosmic Energy's cost."
+  },
+  "flavor": "\"That's the power cosmic.\"",
+  "abilities": [
+    {
+      "id": "x.silver-surfer-dh.08.cosmic-energy-action"
+    }
+  ]
+}

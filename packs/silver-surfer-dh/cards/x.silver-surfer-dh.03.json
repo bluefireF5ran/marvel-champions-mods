@@ -1,0 +1,34 @@
+{
+  "id": "x.silver-surfer-dh.03",
+  "name": "The Silver Surfboard",
+  "setCode": "silver-surfer-dh",
+  "cycleId": "silver-surfer-dh",
+  "collectorNumber": "2",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "upgrade",
+  "aspect": "hero:x.silver-surfer-dh.01a",
+  "deckLimit": 1,
+  "cost": 0,
+  "resourceIcons": {
+    "wild": 1
+  },
+  "traits": [
+    "AERIAL",
+    "COSMIC",
+    "VEHICLE"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Action: Exhaust The Silver Surfboard → ready Silver Surfer.\nInterrupt: When you discard The Silver Surfboard, deal 1 damage to Silver Surfer → draw a card.",
+    "current": "Hero Action: Exhaust The Silver Surfboard → ready Silver Surfer.\nInterrupt: When you discard The Silver Surfboard, deal 1 damage to Silver Surfer → draw a card."
+  },
+  "abilities": [
+    {
+      "id": "x.silver-surfer-dh.03.the-silver-surfboard-action"
+    },
+    {
+      "id": "x.silver-surfer-dh.03.the-silver-surfboard-interrupt"
+    }
+  ]
+}

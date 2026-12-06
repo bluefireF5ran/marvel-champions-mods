@@ -1,0 +1,31 @@
+{
+  "id": "x.silver-surfer-dh.06",
+  "name": "Cosmic Speed",
+  "setCode": "silver-surfer-dh",
+  "cycleId": "silver-surfer-dh",
+  "collectorNumber": "5",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.silver-surfer-dh.01a",
+  "deckLimit": 2,
+  "cost": 3,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "traits": [
+    "COSMIC",
+    "THWART"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Action (thwart): Choose one:\n• Remove 4 threat from a scheme.\n• Discard The Silver Surfboard → remove up to 3 threat from each scheme in play.",
+    "current": "Hero Action (thwart): Choose one:\n• Remove 4 threat from a scheme.\n• Discard The Silver Surfboard → remove up to 3 threat from each scheme in play."
+  },
+  "flavor": "\"Board, listen! Go that way, I'll go the other.\"",
+  "abilities": [
+    {
+      "id": "x.silver-surfer-dh.06.cosmic-speed-action"
+    }
+  ]
+}
