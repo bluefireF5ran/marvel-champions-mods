@@ -1,0 +1,32 @@
+{
+  "id": "x.the-thing-dh.10",
+  "name": "It's Clobberin' Time!",
+  "setCode": "the-thing-dh",
+  "cycleId": "the-thing-dh",
+  "collectorNumber": "14",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.the-thing-dh.01a",
+  "deckLimit": 2,
+  "cost": 3,
+  "resourceIcons": {
+    "physical": 1
+  },
+  "traits": [
+    "ATTACK",
+    "STONE",
+    "SUPERPOWER"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Action: Make the following 2 attacks:\n• Deal 4 damage to an enemy.\n• Deal 4 damage to an enemy.",
+    "current": "Hero Action: Make the following 2 attacks:\n• Deal 4 damage to an enemy.\n• Deal 4 damage to an enemy."
+  },
+  "flavor": "\"Oh, it's time all right.\" —The Thing",
+  "abilities": [
+    {
+      "id": "x.the-thing-dh.10.its-clobberin-time-action"
+    }
+  ]
+}

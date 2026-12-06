@@ -1,0 +1,30 @@
+{
+  "id": "x.the-thing-dh.07",
+  "name": "True Grit",
+  "setCode": "the-thing-dh",
+  "cycleId": "the-thing-dh",
+  "collectorNumber": "7",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "upgrade",
+  "aspect": "hero:x.the-thing-dh.01a",
+  "deckLimit": 1,
+  "cost": 3,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [
+    "CONDITION"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Action: Deal 2 damage to The Thing → ready your hero and discard a status card from him. (Max once per round.)",
+    "current": "Hero Action: Deal 2 damage to The Thing → ready your hero and discard a status card from him. (Max once per round.)"
+  },
+  "flavor": "\"Ya'll never beat me! I'm just too stupid... and ugly... ta know when to quit!\" —The Thing",
+  "abilities": [
+    {
+      "id": "x.the-thing-dh.07.true-grit-action"
+    }
+  ]
+}

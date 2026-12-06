@@ -1,0 +1,34 @@
+{
+  "id": "x.the-thing-dh.05",
+  "name": "Unstable Uniform",
+  "setCode": "the-thing-dh",
+  "cycleId": "the-thing-dh",
+  "collectorNumber": "4",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "upgrade",
+  "aspect": "hero:x.the-thing-dh.01a",
+  "deckLimit": 1,
+  "cost": 1,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "traits": [
+    "ARMOR",
+    "TECH"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "The Thing gets +1 DEF.\nHero Response: After you defend against an attack, draw a card.",
+    "current": "The Thing gets +1 DEF.\nHero Response: After you defend against an attack, draw a card."
+  },
+  "flavor": "\"I can hardly move in this monkey suit!\" —The Thing",
+  "abilities": [
+    {
+      "id": "x.the-thing-dh.05.unstable-uniform-constant"
+    },
+    {
+      "id": "x.the-thing-dh.05.unstable-uniform-response"
+    }
+  ]
+}

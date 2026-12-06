@@ -1,0 +1,134 @@
+{
+  "id": "the-thing-dh-protection",
+  "name": "The Thing - Protection - Starter Deck",
+  "packCode": "the-thing-dh",
+  "identityCardId": "x.the-thing-dh.01a",
+  "aspects": [
+    "protection"
+  ],
+  "provenance": {
+    "verified": false,
+    "sources": [
+      "Batch 3 handoff, decks/the-thing-protection.json (The Thing - Protection - Starter Deck): Starter deck from the author's deck list (40 cards). DesignHacker's list prints 'The Power in All of Us x2' and 'Team-Building Exercise x2' (kept).",
+      "Substituted until a pack can require another (registry refuses requires.packs): the FF campaign basics Invisible Woman (ally, ff-campaign-cards-dh 03), Light it Up (08) and Shields Up! (09) are replaced by Core Set Protection cards of the same type and cost range: Luke Cage (01076), Counter-Punch (01077), Get Behind Me! (01078). Restore the originals once ff-campaign-cards-dh can be required."
+    ]
+  },
+  "cards": [
+    {
+      "cardId": "x.the-thing-dh.02",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.the-thing-dh.03",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.the-thing-dh.04",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.the-thing-dh.05",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.the-thing-dh.06",
+      "quantity": 2
+    },
+    {
+      "cardId": "x.the-thing-dh.07",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.the-thing-dh.08",
+      "quantity": 4
+    },
+    {
+      "cardId": "x.the-thing-dh.09",
+      "quantity": 2
+    },
+    {
+      "cardId": "x.the-thing-dh.10",
+      "quantity": 2
+    },
+    {
+      "cardId": "09014",
+      "quantity": 1
+    },
+    {
+      "cardId": "09015",
+      "quantity": 3
+    },
+    {
+      "cardId": "09016",
+      "quantity": 2
+    },
+    {
+      "cardId": "09019",
+      "quantity": 1
+    },
+    {
+      "cardId": "01081",
+      "quantity": 1
+    },
+    {
+      "cardId": "01082",
+      "quantity": 1
+    },
+    {
+      "cardId": "09020",
+      "quantity": 1
+    },
+    {
+      "cardId": "01076",
+      "quantity": 1
+    },
+    {
+      "cardId": "13018",
+      "quantity": 1
+    },
+    {
+      "cardId": "01083",
+      "quantity": 1
+    },
+    {
+      "cardId": "01084",
+      "quantity": 1
+    },
+    {
+      "cardId": "01077",
+      "quantity": 1
+    },
+    {
+      "cardId": "01078",
+      "quantity": 1
+    },
+    {
+      "cardId": "01089",
+      "quantity": 1
+    },
+    {
+      "cardId": "01088",
+      "quantity": 1
+    },
+    {
+      "cardId": "01090",
+      "quantity": 1
+    },
+    {
+      "cardId": "13024",
+      "quantity": 2
+    },
+    {
+      "cardId": "01091",
+      "quantity": 1
+    },
+    {
+      "cardId": "08023",
+      "quantity": 1
+    },
+    {
+      "cardId": "12024",
+      "quantity": 2
+    }
+  ]
+}

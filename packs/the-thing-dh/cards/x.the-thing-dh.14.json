@@ -1,0 +1,26 @@
+{
+  "id": "x.the-thing-dh.14",
+  "name": "Friendly Fire",
+  "setCode": "the-thing-dh",
+  "cycleId": "the-thing-dh",
+  "collectorNumber": "4",
+  "quantityInSet": 2,
+  "unique": false,
+  "encounterSetIds": [
+    "the-thing-dh-nemesis"
+  ],
+  "boostIcons": 1,
+  "type": "treachery",
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: You take X damage, where X is the ATK of the friendly character with the highest ATK. If your identity is the only friendly character in play, this card gains surge.",
+    "current": "When Revealed: You take X damage, where X is the ATK of the friendly character with the highest ATK. If your identity is the only friendly character in play, this card gains surge."
+  },
+  "flavor": "\"You've hurt me like no one ever has, Benjamin. And tonight, I'll kill you.\" —Puppet Master",
+  "abilities": [
+    {
+      "id": "x.the-thing-dh.14.when-revealed"
+    }
+  ]
+}

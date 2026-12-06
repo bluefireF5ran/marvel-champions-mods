@@ -1,0 +1,38 @@
+{
+  "id": "x.the-thing-dh.13",
+  "name": "Hulk",
+  "setCode": "the-thing-dh",
+  "cycleId": "the-thing-dh",
+  "collectorNumber": "3",
+  "quantityInSet": 1,
+  "unique": true,
+  "encounterSetIds": [
+    "the-thing-dh-nemesis"
+  ],
+  "boostIcons": 3,
+  "type": "minion",
+  "atk": 3,
+  "sch": 0,
+  "hp": 5,
+  "nemesisMinion": true,
+  "traits": [
+    "ENTHRALLED",
+    "BRUTE",
+    "GAMMA"
+  ],
+  "keywords": [
+    {
+      "name": "guard"
+    }
+  ],
+  "text": {
+    "printed": "Guard.\n[star] Hulk's attacks gain piercing and overkill.",
+    "current": "Guard.\n[star] Hulk's attacks gain piercing and overkill."
+  },
+  "flavor": "\"Fight me, Thing!\"",
+  "abilities": [
+    {
+      "id": "x.the-thing-dh.13.hulk-constant"
+    }
+  ]
+}

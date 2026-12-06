@@ -1,0 +1,30 @@
+{
+  "id": "x.the-thing-dh.12",
+  "name": "Pulling The Strings",
+  "setCode": "the-thing-dh",
+  "cycleId": "the-thing-dh",
+  "collectorNumber": "2",
+  "quantityInSet": 1,
+  "unique": false,
+  "encounterSetIds": [
+    "the-thing-dh-nemesis"
+  ],
+  "boostIcons": 1,
+  "type": "side_scheme",
+  "startingThreat": {
+    "base": 0,
+    "perPlayer": 2
+  },
+  "icons": [],
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "The minion in play with the lowest SCH gets +1 ATK and +1 SCH.",
+    "current": "The minion in play with the lowest SCH gets +1 ATK and +1 SCH."
+  },
+  "abilities": [
+    {
+      "id": "x.the-thing-dh.12.pulling-the-strings-constant"
+    }
+  ]
+}

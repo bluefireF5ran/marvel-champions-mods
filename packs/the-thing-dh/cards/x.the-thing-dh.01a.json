@@ -1,0 +1,76 @@
+{
+  "id": "x.the-thing-dh.01a",
+  "name": "The Thing",
+  "setCode": "the-thing-dh",
+  "cycleId": "the-thing-dh",
+  "collectorNumber": "1A/1B",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "hero_identity",
+  "hp": 17,
+  "hero": {
+    "faceName": "The Thing",
+    "traits": [
+      "AVENGER",
+      "FANTASTIC FOUR",
+      "STONE"
+    ],
+    "atk": 2,
+    "thw": 1,
+    "def": 3,
+    "handSize": 4,
+    "keywords": [],
+    "text": {
+      "printed": "Give 'Er — Action: Discard a tough status card from The Thing.\nTake That! — Response: After you discard a tough status card from The Thing, your attacks deal 1 additional damage until the end of the phase.",
+      "current": "Give 'Er — Action: Discard a tough status card from The Thing.\nTake That! — Response: After you discard a tough status card from The Thing, your attacks deal 1 additional damage until the end of the phase."
+    },
+    "abilities": [
+      {
+        "id": "x.the-thing-dh.01a.give-er",
+        "label": "Give 'Er"
+      },
+      {
+        "id": "x.the-thing-dh.01a.take-that",
+        "label": "Take That!"
+      }
+    ]
+  },
+  "alterEgo": {
+    "faceName": "Ben Grimm",
+    "traits": [
+      "PILOT"
+    ],
+    "rec": 4,
+    "handSize": 5,
+    "keywords": [],
+    "text": {
+      "printed": "Ever-Lovin' Blue-Eyed Thing — Response: After Ben Grimm heals 4 or more damage, give him a tough status card.",
+      "current": "Ever-Lovin' Blue-Eyed Thing — Response: After Ben Grimm heals 4 or more damage, give him a tough status card."
+    },
+    "flavor": "\"Ahh. Time fer some R 'n R!\"",
+    "abilities": [
+      {
+        "id": "x.the-thing-dh.01b.ever-lovin-blue-eyed-thing",
+        "label": "Ever-Lovin' Blue-Eyed Thing"
+      }
+    ]
+  },
+  "obligationCardId": "x.the-thing-dh.15b",
+  "nemesisEncounterSetId": "the-thing-dh-nemesis",
+  "alternatePrintings": [
+    {
+      "id": "x.the-thing-dh.01c",
+      "name": "Guardian",
+      "hero": {
+        "traits": [
+          "FANTASTIC FOUR",
+          "GUARDIAN",
+          "STONE"
+        ]
+      },
+      "alterEgo": {
+        "id": "x.the-thing-dh.01d"
+      }
+    }
+  ]
+}

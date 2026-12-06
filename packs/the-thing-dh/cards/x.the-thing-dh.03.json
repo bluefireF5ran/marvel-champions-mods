@@ -1,0 +1,30 @@
+{
+  "id": "x.the-thing-dh.03",
+  "name": "Alicia Masters",
+  "setCode": "the-thing-dh",
+  "cycleId": "the-thing-dh",
+  "collectorNumber": "2",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "support",
+  "aspect": "hero:x.the-thing-dh.01a",
+  "deckLimit": 1,
+  "cost": 2,
+  "resourceIcons": {
+    "mental": 2
+  },
+  "traits": [
+    "PERSONA"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Alter-Ego Action: Exhaust Alicia Masters → draw 2 cards.",
+    "current": "Alter-Ego Action: Exhaust Alicia Masters → draw 2 cards."
+  },
+  "flavor": "\"This fight isn't about brains or brawn. It's about heart. And no one has more heart than my Ben.\" —Alicia Masters",
+  "abilities": [
+    {
+      "id": "x.the-thing-dh.03.alicia-masters-action"
+    }
+  ]
+}

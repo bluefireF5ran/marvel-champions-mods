@@ -1,0 +1,46 @@
+{
+  "id": "the-thing-dh",
+  "version": "0.1.0",
+  "kind": "hero",
+  "name": "The Thing",
+  "authors": [
+    "DesignHacker"
+  ],
+  "description": "It's clobberin' time!\nBen Grimm turns tough status cards into extra damage and earns them back as Ben. Two printings of each identity side. Includes a Protection starter deck. 25 cards. English and Spanish.",
+  "tags": [
+    "Fantastic Four",
+    "Protection"
+  ],
+  "unlock": "open",
+  "cover": "cover.webp",
+  "pictures": { "hero": { "x.the-thing-dh.01a": "art/hero.webp" } },
+  "license": "Fan-made, non-commercial; see CREDITS.md",
+  "requires": {
+    "app": ">=0.54.0",
+    "packs": []
+  },
+  "languages": {
+    "base": "en",
+    "available": [
+      "en",
+      "es"
+    ],
+    "text": "en"
+  },
+  "permission": {
+    "status": "granted",
+    "by": "DesignHacker",
+    "date": "2026-11-03",
+    "evidence": "Green light for all of DesignHacker's content, sealed sets included, recorded by the project owner on 2026-11-03; DesignHacker's Discord DM of 2026-11-04 (Night Thrasher, the first of his packs): \"No problem! Thank you for YOURS!\". His sealed sets change only through his own errata: our text changes are listed in _handoff/RULINGS_REVIEW.md.",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "scope": "inclusion and translation: the Spanish edition is ours (owner's green light, 2026-11-03)",
+    "note": "No message specific to the Fantastic Four cycle was exchanged; the grant covers all his content."
+  },
+  "templateCredit": "Hitch",
+  "translators": {
+    "es": "Francisco Merchán"
+  }
+}

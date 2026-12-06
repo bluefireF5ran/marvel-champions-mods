@@ -1,0 +1,31 @@
+{
+  "id": "x.the-thing-dh.08",
+  "name": "Toughen Up",
+  "setCode": "the-thing-dh",
+  "cycleId": "the-thing-dh",
+  "collectorNumber": "8",
+  "quantityInSet": 4,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.the-thing-dh.01a",
+  "deckLimit": 4,
+  "cost": 0,
+  "resourceIcons": {
+    "physical": 1
+  },
+  "traits": [
+    "STONE",
+    "SUPERPOWER"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Response: After you take any amount of damage, give your identity a tough status card.",
+    "current": "Response: After you take any amount of damage, give your identity a tough status card."
+  },
+  "flavor": "\"This is Yancy Street! An' we don't bend to nobody!\" —The Thing",
+  "abilities": [
+    {
+      "id": "x.the-thing-dh.08.toughen-up-response"
+    }
+  ]
+}

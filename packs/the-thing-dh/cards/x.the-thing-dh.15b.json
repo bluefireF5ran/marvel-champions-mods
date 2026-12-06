@@ -1,0 +1,24 @@
+{
+  "id": "x.the-thing-dh.15b",
+  "name": "Annual Shedding",
+  "setCode": "the-thing-dh",
+  "cycleId": "the-thing-dh",
+  "collectorNumber": "15b",
+  "quantityInSet": 1,
+  "unique": false,
+  "encounterSetIds": [],
+  "boostIcons": 1,
+  "type": "obligation",
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Give to the Ben Grimm player.\nFlip to alter-ego form. Choose one:\n• Discard a tough status card from Ben Grimm → discard this obligation.\n• Stun or confuse Ben Grimm → discard this obligation.",
+    "current": "Give to the Ben Grimm player.\nFlip to alter-ego form. Choose one:\n• Discard a tough status card from Ben Grimm → discard this obligation.\n• Stun or confuse Ben Grimm → discard this obligation."
+  },
+  "flavor": "\"I'm runnin' outta clobberin' time!\"",
+  "abilities": [
+    {
+      "id": "x.the-thing-dh.15b.obligation"
+    }
+  ]
+}

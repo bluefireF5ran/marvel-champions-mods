@@ -1,0 +1,30 @@
+{
+  "id": "x.the-thing-dh.04",
+  "name": "Yancy Street Gang",
+  "setCode": "the-thing-dh",
+  "cycleId": "the-thing-dh",
+  "collectorNumber": "3",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "support",
+  "aspect": "hero:x.the-thing-dh.01a",
+  "deckLimit": 1,
+  "cost": 1,
+  "resourceIcons": {
+    "physical": 1
+  },
+  "traits": [
+    "GANG"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Action: Exhaust Yancy Street Gang → deal 1 damage to a character. This damage gains piercing. If a tough status card was discarded this way, ready Yancy Street Gang.",
+    "current": "Action: Exhaust Yancy Street Gang → deal 1 damage to a character. This damage gains piercing. If a tough status card was discarded this way, ready Yancy Street Gang."
+  },
+  "flavor": "\"Yancy Street Gang ain't lettin' anyone ELSE bother you, Grimm. We want you all to ourselves!\"",
+  "abilities": [
+    {
+      "id": "x.the-thing-dh.04.yancy-street-gang-action"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "x.the-thing-dh.11",
+  "name": "Puppet Master",
+  "setCode": "the-thing-dh",
+  "cycleId": "the-thing-dh",
+  "collectorNumber": "1",
+  "quantityInSet": 1,
+  "unique": true,
+  "encounterSetIds": [
+    "the-thing-dh-nemesis"
+  ],
+  "boostIcons": 3,
+  "type": "minion",
+  "atk": 0,
+  "sch": 3,
+  "hp": 2,
+  "nemesisMinion": true,
+  "traits": [
+    "CRIMINAL",
+    "GENIUS"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Puppet Master cannot be attacked while Hulk is in play.\nForced Response: After Puppet Master is revealed, search the encounter deck for Hulk and reveal him.\n(The Thing's nemesis minion.)",
+    "current": "Puppet Master cannot be attacked while Hulk is in play.\nForced Response: After Puppet Master is revealed, search the encounter deck for Hulk and reveal him.\n(The Thing's nemesis minion.)"
+  },
+  "abilities": [
+    {
+      "id": "x.the-thing-dh.11.puppet-master-constant"
+    },
+    {
+      "id": "x.the-thing-dh.11.puppet-master-forced-response"
+    }
+  ]
+}

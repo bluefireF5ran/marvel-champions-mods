@@ -1,0 +1,32 @@
+{
+  "id": "x.the-thing-dh.09",
+  "name": "Sock 'Em",
+  "setCode": "the-thing-dh",
+  "cycleId": "the-thing-dh",
+  "collectorNumber": "12",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.the-thing-dh.01a",
+  "deckLimit": 2,
+  "cost": 3,
+  "resourceIcons": {
+    "physical": 1
+  },
+  "traits": [
+    "ATTACK",
+    "STONE",
+    "SUPERPOWER"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Action (attack): Deal 4 damage to an enemy. If that enemy is defeated by this attack, give The Thing a tough status card or draw a card.",
+    "current": "Hero Action (attack): Deal 4 damage to an enemy. If that enemy is defeated by this attack, give The Thing a tough status card or draw a card."
+  },
+  "flavor": "\"Head's Up Handsome--cause I'm gonna knock yers off!\" —The Thing",
+  "abilities": [
+    {
+      "id": "x.the-thing-dh.09.sock-em-action"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "x.the-thing-dh.02",
+  "name": "Human Torch",
+  "subtitle": "Johnny Storm",
+  "setCode": "the-thing-dh",
+  "cycleId": "the-thing-dh",
+  "collectorNumber": "1",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "ally",
+  "aspect": "hero:x.the-thing-dh.01a",
+  "deckLimit": 1,
+  "cost": 3,
+  "resourceIcons": {
+    "wild": 1
+  },
+  "atk": 2,
+  "thw": 2,
+  "hp": 3,
+  "consequentialDamage": {
+    "attack": 1,
+    "thwart": 1
+  },
+  "traits": [
+    "AERIAL",
+    "FANTASTIC FOUR"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Response: After Human Torch enters play, choose one:\n• Deal 1 damage to The Thing, then give The Thing a tough status card.\n• Deal 3 damage to the villain.",
+    "current": "Response: After Human Torch enters play, choose one:\n• Deal 1 damage to The Thing, then give The Thing a tough status card.\n• Deal 3 damage to the villain."
+  },
+  "abilities": [
+    {
+      "id": "x.the-thing-dh.02.human-torch-response"
+    }
+  ]
+}

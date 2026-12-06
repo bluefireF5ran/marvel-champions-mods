@@ -1,0 +1,32 @@
+{
+  "id": "x.the-thing-dh.06",
+  "name": "Rock 'Em",
+  "setCode": "the-thing-dh",
+  "cycleId": "the-thing-dh",
+  "collectorNumber": "5",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.the-thing-dh.01a",
+  "deckLimit": 2,
+  "cost": 3,
+  "resourceIcons": {
+    "physical": 1
+  },
+  "traits": [
+    "STONE",
+    "SUPERPOWER",
+    "THWART"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Action (thwart): Remove 4 threat from a scheme. If this removes the last threat on that scheme, give The Thing a tough status card or confuse the villain.",
+    "current": "Hero Action (thwart): Remove 4 threat from a scheme. If this removes the last threat on that scheme, give The Thing a tough status card or confuse the villain."
+  },
+  "flavor": "\"Not on MY watch, fella!\" —The Thing",
+  "abilities": [
+    {
+      "id": "x.the-thing-dh.06.rock-em-action"
+    }
+  ]
+}
