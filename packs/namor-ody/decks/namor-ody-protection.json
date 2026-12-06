@@ -1,0 +1,131 @@
+{
+  "id": "namor-ody-protection",
+  "name": "Namor - Protection - Starter Deck",
+  "packCode": "namor-ody",
+  "identityCardId": "x.namor-ody.01a",
+  "aspects": [
+    "protection"
+  ],
+  "provenance": {
+    "verified": false,
+    "sources": [
+      "Batch 3 handoff, decks/namor-protection.json (Namor - Protection - Starter Deck): Starter deck from the author's deck list (40 cards). Odysseus's list. Captain America, Invisible Woman, Namora and The Long Game are Odysseus's own aspect cards (pack ody-aspect-cards, 2026-12-02), not the official / FF basic cards of the same name.",
+      "Substituted until a pack can require another (registry refuses requires.packs): Odysseus's aspect cards Captain America (Protection ally, cost 4, ody-aspect-cards 01), Invisible Woman (Protection ally, cost 3, 02), Namora (Protection ally, cost 3, 03) and The Long Game (Basic upgrade, cost 1, 04) are replaced by base-game cards of the same type, cost and aspect: Luke Cage (01076), Black Widow (01075), Brother Voodoo (09012), Resourceful (10032). Restore the originals once ody-aspect-cards can be required.",
+      "The Deep (x.namor-ody.15, Permanent, Setup; the author's reference card, printed as a bookmark) is added: the game requires every card of the identity's set in its deck. It starts the game in play."
+    ]
+  },
+  "cards": [
+    {
+      "cardId": "x.namor-ody.02",
+      "quantity": 2
+    },
+    {
+      "cardId": "x.namor-ody.03",
+      "quantity": 2
+    },
+    {
+      "cardId": "x.namor-ody.04",
+      "quantity": 4
+    },
+    {
+      "cardId": "x.namor-ody.05",
+      "quantity": 2
+    },
+    {
+      "cardId": "x.namor-ody.06",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.namor-ody.07",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.namor-ody.08",
+      "quantity": 2
+    },
+    {
+      "cardId": "x.namor-ody.09",
+      "quantity": 1
+    },
+    {
+      "cardId": "x.namor-ody.15",
+      "quantity": 1
+    },
+    {
+      "cardId": "01076",
+      "quantity": 1
+    },
+    {
+      "cardId": "01075",
+      "quantity": 1
+    },
+    {
+      "cardId": "09012",
+      "quantity": 1
+    },
+    {
+      "cardId": "09015",
+      "quantity": 2
+    },
+    {
+      "cardId": "01078",
+      "quantity": 2
+    },
+    {
+      "cardId": "01079",
+      "quantity": 2
+    },
+    {
+      "cardId": "01080",
+      "quantity": 2
+    },
+    {
+      "cardId": "01081",
+      "quantity": 1
+    },
+    {
+      "cardId": "05017",
+      "quantity": 3
+    },
+    {
+      "cardId": "09020",
+      "quantity": 1
+    },
+    {
+      "cardId": "01083",
+      "quantity": 1
+    },
+    {
+      "cardId": "01084",
+      "quantity": 1
+    },
+    {
+      "cardId": "01090",
+      "quantity": 1
+    },
+    {
+      "cardId": "01088",
+      "quantity": 1
+    },
+    {
+      "cardId": "01089",
+      "quantity": 1
+    },
+    {
+      "cardId": "05033",
+      "quantity": 1
+    },
+    {
+      "cardId": "05023",
+      "quantity": 1
+    },
+    {
+      "cardId": "10032",
+      "quantity": 1
+    },
+    {
+      "cardId": "01091",
+      "quantity": 1
+    }
+  ]
+}

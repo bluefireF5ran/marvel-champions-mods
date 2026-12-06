@@ -1,0 +1,37 @@
+{
+  "id": "x.namor-ody.09",
+  "name": "Neptune's Trident",
+  "setCode": "namor-ody",
+  "cycleId": "namor-ody",
+  "collectorNumber": "15",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "upgrade",
+  "aspect": "hero:x.namor-ody.01a",
+  "deckLimit": 1,
+  "cost": 2,
+  "resourceIcons": {
+    "physical": 1
+  },
+  "traits": [
+    "ATLANTIS",
+    "WEAPON"
+  ],
+  "keywords": [
+    {
+      "name": "restricted"
+    }
+  ],
+  "text": {
+    "printed": "Restricted.\nYour hero gains retaliate 1.\nHero Response: After you pay for an event using a [energy] resource, discard the top card of your deck. If it is a Namor card, add it to your hand.",
+    "current": "Restricted.\nYour hero gains retaliate 1.\nHero Response: After you pay for an event using a [energy] resource, discard the top card of your deck. If it is a Namor card, add it to your hand."
+  },
+  "abilities": [
+    {
+      "id": "x.namor-ody.09.neptunes-trident-constant"
+    },
+    {
+      "id": "x.namor-ody.09.neptunes-trident-response"
+    }
+  ]
+}

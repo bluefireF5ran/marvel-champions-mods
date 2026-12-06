@@ -1,0 +1,30 @@
+{
+  "id": "x.namor-ody.04",
+  "name": "Imperius Rex!",
+  "setCode": "namor-ody",
+  "cycleId": "namor-ody",
+  "collectorNumber": "5",
+  "quantityInSet": 4,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.namor-ody.01a",
+  "deckLimit": 4,
+  "cost": 0,
+  "resourceIcons": {
+    "physical": 1
+  },
+  "traits": [
+    "TACTIC"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Interrupt: When you use a basic power, choose to either deal 1 damage to an enemy or remove 1 threat from a scheme. Then, look at the top 2 cards of your deck. Add one to your hand and discard the other.",
+    "current": "Hero Interrupt: When you use a basic power, choose to either deal 1 damage to an enemy or remove 1 threat from a scheme. Then, look at the top 2 cards of your deck. Add one to your hand and discard the other."
+  },
+  "flavor": "\"IMPERIUS REX!!!\" —Namor McKenzie",
+  "abilities": [
+    {
+      "id": "x.namor-ody.04.imperius-rex-interrupt"
+    }
+  ]
+}

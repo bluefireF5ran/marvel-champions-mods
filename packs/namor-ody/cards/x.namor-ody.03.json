@@ -1,0 +1,33 @@
+{
+  "id": "x.namor-ody.03",
+  "name": "Furious Strike",
+  "setCode": "namor-ody",
+  "cycleId": "namor-ody",
+  "collectorNumber": "3",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.namor-ody.01a",
+  "deckLimit": 2,
+  "cost": 3,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "traits": [
+    "ATTACK"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Deep: Ready Namor.\nHero Action (attack): Deal 7 damage to an enemy.",
+    "current": "Deep: Ready Namor.\nHero Action (attack): Deal 7 damage to an enemy."
+  },
+  "flavor": "\"Compromise...? Never!\" —Namor McKenzie",
+  "abilities": [
+    {
+      "id": "x.namor-ody.03.furious-strike-constant"
+    },
+    {
+      "id": "x.namor-ody.03.furious-strike-action"
+    }
+  ]
+}

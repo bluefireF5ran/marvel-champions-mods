@@ -1,0 +1,39 @@
+{
+  "id": "x.namor-ody.11",
+  "name": "Attuma",
+  "setCode": "namor-ody",
+  "cycleId": "namor-ody",
+  "collectorNumber": "2",
+  "quantityInSet": 1,
+  "unique": true,
+  "encounterSetIds": [
+    "namor-ody-nemesis"
+  ],
+  "boostIcons": 2,
+  "starIcon": true,
+  "type": "minion",
+  "atk": 2,
+  "sch": 2,
+  "hp": 5,
+  "nemesisMinion": true,
+  "traits": [
+    "ATLANTIS",
+    "ELITE"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: Discard the top 5 cards of your deck.\n[star] Forced Response: After Attuma attacks you, discard cards from the top of your deck equal to damage dealt.\n\n[star] Boost: Discard cards from the top of your deck equal to cards in your hand.",
+    "current": "When Revealed: Discard the top 5 cards of your deck.\n[star] Forced Response: After Attuma attacks you, discard cards from the top of your deck equal to damage dealt.\n\n[star] Boost: Discard cards from the top of your deck equal to cards in your hand."
+  },
+  "abilities": [
+    {
+      "id": "x.namor-ody.11.when-revealed"
+    },
+    {
+      "id": "x.namor-ody.11.attuma-forced-response"
+    },
+    {
+      "id": "x.namor-ody.11.boost"
+    }
+  ]
+}

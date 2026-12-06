@@ -1,0 +1,33 @@
+{
+  "id": "x.namor-ody.02",
+  "name": "Atlantean Skin",
+  "setCode": "namor-ody",
+  "cycleId": "namor-ody",
+  "collectorNumber": "1",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.namor-ody.01a",
+  "deckLimit": 2,
+  "cost": 1,
+  "resourceIcons": {
+    "physical": 1
+  },
+  "traits": [
+    "SUPERPOWER"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Deep: Draw 1 card.\nHero Action: Give your hero a tough status card.",
+    "current": "Deep: Draw 1 card.\nHero Action: Give your hero a tough status card."
+  },
+  "flavor": "\"No one may come near the person of the Sub-Mariner.\" —Namor McKenzie",
+  "abilities": [
+    {
+      "id": "x.namor-ody.02.atlantean-skin-constant"
+    },
+    {
+      "id": "x.namor-ody.02.atlantean-skin-action"
+    }
+  ]
+}

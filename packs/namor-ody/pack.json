@@ -1,0 +1,46 @@
+{
+  "id": "namor-ody",
+  "version": "0.1.0",
+  "kind": "hero",
+  "name": "Namor",
+  "authors": [
+    "Odysseus"
+  ],
+  "description": "Imperius Rex!\nNamor grows stronger in the Deep, when his own deck runs low, and fetches Neptune's Trident at setup. Includes a Protection starter deck; its four Odysseus aspect cards are replaced by base-game cards until a pack can require another pack. 24 cards. English and Spanish.",
+  "tags": [
+    "Fantastic Four",
+    "Atlantis",
+    "Protection"
+  ],
+  "unlock": "open",
+  "cover": "cover.webp",
+  "pictures": { "hero": { "x.namor-ody.01a": "art/hero.webp" } },
+  "license": "Fan-made, non-commercial; see CREDITS.md",
+  "requires": {
+    "app": ">=0.54.0",
+    "packs": []
+  },
+  "languages": {
+    "base": "en",
+    "available": [
+      "en",
+      "es"
+    ],
+    "text": "en"
+  },
+  "permission": {
+    "status": "granted",
+    "by": "Odysseus",
+    "date": "2026-11-26",
+    "evidence": "Discord DM from Odysseus (Juri Krasko), 2026-11-26: \"Feel free to include whatever you like. I'm fine with any of the content being included and with any changes. 🙂 Looking forward to seeing the sim in action.\"",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "scope": "all his content, inclusion and any changes (Spanish translation and our errata included)"
+  },
+  "templateCredit": "Hitch",
+  "translators": {
+    "es": "Francisco Merchán"
+  }
+}

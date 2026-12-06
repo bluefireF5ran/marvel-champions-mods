@@ -1,0 +1,23 @@
+{
+  "id": "x.namor-ody.14b",
+  "name": "Atlantis in Peril",
+  "setCode": "namor-ody",
+  "cycleId": "namor-ody",
+  "collectorNumber": "14b",
+  "quantityInSet": 1,
+  "unique": false,
+  "encounterSetIds": [],
+  "boostIcons": 2,
+  "type": "obligation",
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Give to the Namor McKenzie player.\nYou may flip to alter-ego form. Choose:\n• Exhaust Namor McKenzie → remove Atlantis in Peril from the game.\n• Shuffle your discard pile into your deck. Deal an encounter card to you. Discard this obligation.",
+    "current": "Give to the Namor McKenzie player.\nYou may flip to alter-ego form. Choose:\n• Exhaust Namor McKenzie → remove Atlantis in Peril from the game.\n• Shuffle your discard pile into your deck. Deal an encounter card to you. Discard this obligation."
+  },
+  "abilities": [
+    {
+      "id": "x.namor-ody.14b.obligation"
+    }
+  ]
+}

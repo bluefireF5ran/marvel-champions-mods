@@ -1,0 +1,29 @@
+{
+  "id": "x.namor-ody.13",
+  "name": "Incited Conflict",
+  "setCode": "namor-ody",
+  "cycleId": "namor-ody",
+  "collectorNumber": "5",
+  "quantityInSet": 1,
+  "unique": false,
+  "encounterSetIds": [
+    "namor-ody-nemesis"
+  ],
+  "boostIcons": 1,
+  "starIcon": true,
+  "type": "treachery",
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: Either pay the resource cost of the ally you control with the highest remaining hit points or discard it. If no ally was discarded this way, this card gains surge.\n\n[star] Boost: Discard the top 3 cards of your deck.",
+    "current": "When Revealed: Either pay the resource cost of the ally you control with the highest remaining hit points or discard it. If no ally was discarded this way, this card gains surge.\n\n[star] Boost: Discard the top 3 cards of your deck."
+  },
+  "abilities": [
+    {
+      "id": "x.namor-ody.13.when-revealed"
+    },
+    {
+      "id": "x.namor-ody.13.boost"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "x.namor-ody.10",
+  "name": "Atlantis Attacks",
+  "setCode": "namor-ody",
+  "cycleId": "namor-ody",
+  "collectorNumber": "1",
+  "quantityInSet": 1,
+  "unique": false,
+  "encounterSetIds": [
+    "namor-ody-nemesis"
+  ],
+  "boostIcons": 3,
+  "type": "side_scheme",
+  "startingThreat": {
+    "base": 0,
+    "perPlayer": 2
+  },
+  "icons": [
+    "hazard"
+  ],
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: If the Namor McKenzie player has 15 or fewer remaining cards in their deck, place 3 additional threat here.",
+    "current": "When Revealed: If the Namor McKenzie player has 15 or fewer remaining cards in their deck, place 3 additional threat here."
+  },
+  "abilities": [
+    {
+      "id": "x.namor-ody.10.when-revealed"
+    }
+  ]
+}

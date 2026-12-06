@@ -1,0 +1,33 @@
+{
+  "id": "x.namor-ody.08",
+  "name": "Ankle Wings",
+  "setCode": "namor-ody",
+  "cycleId": "namor-ody",
+  "collectorNumber": "13",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "upgrade",
+  "aspect": "hero:x.namor-ody.01a",
+  "deckLimit": 2,
+  "cost": 2,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "traits": [
+    "SUPERPOWER"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "If you control another copy of Ankle Wings, your hero gains the Aerial trait.\nHero Resource: Exhaust Ankle Wings → generate a [energy] resource.",
+    "current": "If you control another copy of Ankle Wings, your hero gains the Aerial trait.\nHero Resource: Exhaust Ankle Wings → generate a [energy] resource."
+  },
+  "flavor": "\"Namor goes where he pleases.\"",
+  "abilities": [
+    {
+      "id": "x.namor-ody.08.ankle-wings-constant"
+    },
+    {
+      "id": "x.namor-ody.08.ankle-wings-resource"
+    }
+  ]
+}

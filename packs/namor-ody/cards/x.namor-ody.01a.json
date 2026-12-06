@@ -1,0 +1,62 @@
+{
+  "id": "x.namor-ody.01a",
+  "name": "Namor",
+  "setCode": "namor-ody",
+  "cycleId": "namor-ody",
+  "collectorNumber": "1A/1B",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "hero_identity",
+  "hp": 14,
+  "hero": {
+    "faceName": "Namor",
+    "traits": [
+      "ATLANTIS",
+      "DEFENDER"
+    ],
+    "atk": 2,
+    "thw": 2,
+    "def": 2,
+    "handSize": 4,
+    "keywords": [],
+    "text": {
+      "printed": "Deep: Namor gets +1 THW, +1 ATK and +1 DEF.\nArrogance — Forced Interrupt: When Namor is targeted by another friendly character's Action, discard 1 card from your hand.",
+      "current": "Deep: Namor gets +1 THW, +1 ATK and +1 DEF.\nArrogance — Forced Interrupt: When Namor is targeted by another friendly character's Action, discard 1 card from your hand."
+    },
+    "abilities": [
+      {
+        "id": "x.namor-ody.01a.namor-constant"
+      },
+      {
+        "id": "x.namor-ody.01a.arrogance",
+        "label": "Arrogance"
+      }
+    ]
+  },
+  "alterEgo": {
+    "faceName": "Namor McKenzie",
+    "traits": [
+      "ATLANTIS",
+      "KING"
+    ],
+    "rec": 4,
+    "handSize": 6,
+    "keywords": [],
+    "text": {
+      "printed": "Deep: Namor McKenzie gets +2 REC.\nSymbol of Royalty — Setup: Search your deck and discard pile for Neptune's Trident and add it to your hand. (Shuffle.)",
+      "current": "Deep: Namor McKenzie gets +2 REC.\nSymbol of Royalty — Setup: Search your deck and discard pile for Neptune's Trident and add it to your hand. (Shuffle.)"
+    },
+    "flavor": "\"I will create a better world.\"",
+    "abilities": [
+      {
+        "id": "x.namor-ody.01b.namor-mckenzie-constant"
+      },
+      {
+        "id": "x.namor-ody.01b.symbol-of-royalty",
+        "label": "Symbol of Royalty"
+      }
+    ]
+  },
+  "obligationCardId": "x.namor-ody.14b",
+  "nemesisEncounterSetId": "namor-ody-nemesis"
+}

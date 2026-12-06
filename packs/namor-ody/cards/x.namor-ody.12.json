@@ -1,0 +1,36 @@
+{
+  "id": "x.namor-ody.12",
+  "name": "Atlantean Traitor",
+  "setCode": "namor-ody",
+  "cycleId": "namor-ody",
+  "collectorNumber": "3",
+  "quantityInSet": 2,
+  "unique": false,
+  "encounterSetIds": [
+    "namor-ody-nemesis"
+  ],
+  "boostIcons": 1,
+  "starIcon": true,
+  "type": "minion",
+  "atk": 2,
+  "sch": 1,
+  "hp": 3,
+  "nemesisMinion": true,
+  "traits": [
+    "ATLANTIS"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: Discard the top 3 cards of your deck.\n\n[star] Boost: Discard the top 3 cards of your deck.",
+    "current": "When Revealed: Discard the top 3 cards of your deck.\n\n[star] Boost: Discard the top 3 cards of your deck."
+  },
+  "flavor": "\"Do you know who I am?!?\" —Namor",
+  "abilities": [
+    {
+      "id": "x.namor-ody.12.when-revealed"
+    },
+    {
+      "id": "x.namor-ody.12.boost"
+    }
+  ]
+}

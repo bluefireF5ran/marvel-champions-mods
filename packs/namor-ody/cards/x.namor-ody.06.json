@@ -1,0 +1,30 @@
+{
+  "id": "x.namor-ody.06",
+  "name": "Wrath of the Sea",
+  "setCode": "namor-ody",
+  "cycleId": "namor-ody",
+  "collectorNumber": "11",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.namor-ody.01a",
+  "deckLimit": 1,
+  "cost": 4,
+  "resourceIcons": {
+    "physical": 1
+  },
+  "traits": [
+    "SUPERPOWER"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hero Action: Deal 10 damage to an enemy. (Deep: You may divide damage dealt by this card among enemies as you choose.)",
+    "current": "Hero Action: Deal 10 damage to an enemy. (Deep: You may divide damage dealt by this card among enemies as you choose.)"
+  },
+  "flavor": "\"We will retake what is ours!\" —Namor McKenzie",
+  "abilities": [
+    {
+      "id": "x.namor-ody.06.wrath-of-the-sea-action"
+    }
+  ]
+}

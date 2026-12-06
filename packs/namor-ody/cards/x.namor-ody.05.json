@@ -1,0 +1,33 @@
+{
+  "id": "x.namor-ody.05",
+  "name": "Royal Authority",
+  "setCode": "namor-ody",
+  "cycleId": "namor-ody",
+  "collectorNumber": "9",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "event",
+  "aspect": "hero:x.namor-ody.01a",
+  "deckLimit": 2,
+  "cost": 2,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [
+    "THWART"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Deep: Remove 2 threat from a scheme.\nHero Action (thwart): Remove 3 threat from a scheme.",
+    "current": "Deep: Remove 2 threat from a scheme.\nHero Action (thwart): Remove 3 threat from a scheme."
+  },
+  "flavor": "\"You are trespassing on sacred ground. I will see you gone. One way or another.\" —Namor McKenzie",
+  "abilities": [
+    {
+      "id": "x.namor-ody.05.royal-authority-constant"
+    },
+    {
+      "id": "x.namor-ody.05.royal-authority-action"
+    }
+  ]
+}

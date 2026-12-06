@@ -1,0 +1,33 @@
+{
+  "id": "x.namor-ody.07",
+  "name": "Atlantis",
+  "setCode": "namor-ody",
+  "cycleId": "namor-ody",
+  "collectorNumber": "12",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "support",
+  "aspect": "hero:x.namor-ody.01a",
+  "deckLimit": 1,
+  "cost": 3,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [
+    "ATLANTIS",
+    "LOCATION"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Your hero gets +1 hand size (Deep: +2 hand size instead).\nAlter-Ego Action: Exhaust Atlantis → choose to either discard the top 4 cards from your deck or shuffle the bottom-most 4 cards from your discard pile into your deck.",
+    "current": "Your hero gets +1 hand size (Deep: +2 hand size instead).\nAlter-Ego Action: Exhaust Atlantis → choose to either discard the top 4 cards from your deck or shuffle the bottom-most 4 cards from your discard pile into your deck."
+  },
+  "abilities": [
+    {
+      "id": "x.namor-ody.07.atlantis-constant"
+    },
+    {
+      "id": "x.namor-ody.07.atlantis-action"
+    }
+  ]
+}
