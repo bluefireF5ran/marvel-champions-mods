@@ -18,6 +18,10 @@ that has no minion Twisted Allegiance is discarded when revealed and the set is 
 Needs the game at 0.53.0 or later (`requires.app`): overdefeated side schemes, the keyword check that leaves Rose's
 Greenhouse's own grant out, a pack scenario's set-aside modular set (0.51.0) and its recommended default (0.53.0).
 
+`art/villain.webp` is the villain's picture on Scenario select (`pack.json` `pictures.villain`, keyed by the villain's
+code `x.the-rose-bf.01`; without it the tile shows the stage I card). It is a panel of the Rose from Giant-Size Amazing
+Spider-Man: King's Ransom (2021) #1, chosen by the maintainer (pack 0.2.0), cropped to a portrait (708 x 900, WebP).
+
 ## How it was made
 
 `mc-pack import-marvelcdb the_rose_bf --out packs/the-rose-bf --id the-rose-bf` from the curated source

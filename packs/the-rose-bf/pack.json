@@ -1,6 +1,6 @@
 {
   "id": "the-rose-bf",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "kind": "scenario",
   "name": "The Rose",
   "authors": [
@@ -15,6 +15,7 @@
   "wave": "cycle11",
   "unlock": "open",
   "cover": "cover.webp",
+  "pictures": { "villain": { "x.the-rose-bf.01": "art/villain.webp" } },
   "license": "Fan-made, non-commercial; see CREDITS.md",
   "requires": {
     "app": ">=0.53.0",
