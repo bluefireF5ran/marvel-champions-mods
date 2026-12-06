@@ -1,0 +1,34 @@
+{
+  "id": "x.ff-mole-man-dh.19",
+  "name": "Critical Mass",
+  "setCode": "ff-mole-man-dh",
+  "cycleId": "ff-mole-man-dh",
+  "collectorNumber": "29",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "side_scheme",
+  "encounterSetIds": [
+    "ff-mole-man-dh-mole-man"
+  ],
+  "startingThreat": {
+    "base": 0,
+    "perPlayer": 4
+  },
+  "icons": [],
+  "boostIcons": 1,
+  "starIcon": true,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Forced Interrupt: When Mole Man activates, if each Subterranean Exit environment has 1 or more Moloid counters on it, give him 1 additional boost card.\n[star] Boost: Give Mole Man 1 additional boost card for this activation.",
+    "current": "Forced Interrupt: When Mole Man activates, if each Subterranean Exit environment has 1 or more Moloid counters on it, give him 1 additional boost card.\n[star] Boost: Give Mole Man 1 additional boost card for this activation."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-mole-man-dh.19.forced-interrupt"
+    },
+    {
+      "id": "x.ff-mole-man-dh.19.boost"
+    }
+  ]
+}

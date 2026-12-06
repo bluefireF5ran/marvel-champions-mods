@@ -1,0 +1,56 @@
+{
+  "id": "x.ff-mole-man-dh.06a",
+  "name": "Subterranean Exit",
+  "setCode": "ff-mole-man-dh",
+  "cycleId": "ff-mole-man-dh",
+  "collectorNumber": "6A/6B",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "environment",
+  "encounterSetIds": [
+    "ff-mole-man-dh-mole-man"
+  ],
+  "boostIcons": 0,
+  "traits": [
+    "LOCATION"
+  ],
+  "keywords": [
+    {
+      "name": "permanent"
+    },
+    {
+      "name": "setup"
+    }
+  ],
+  "text": {
+    "printed": "Permanent. Setup.\nForced Interrupt: When a fifth Moloid counter would be placed here, search the encounter deck and discard pile for Giganto and reveal it instead. Then, place 1[per_hero] threat on the main scheme.",
+    "current": "Permanent. Setup.\nForced Interrupt: When a fifth Moloid counter would be placed here, search the encounter deck and discard pile for Giganto and reveal it instead. Then, place 1[per_hero] threat on the main scheme."
+  },
+  "flavor": "Moloids congregate around those they find powerful. Control their numbers, or we'll have a bigger problem.",
+  "abilities": [
+    {
+      "id": "x.ff-mole-man-dh.06a.fifth-moloid-forced-interrupt"
+    }
+  ],
+  "flipSide": {
+    "name": "Vicious!",
+    "traits": [
+      "CONDITION"
+    ],
+    "keywords": [
+      {
+        "name": "permanent"
+      }
+    ],
+    "text": {
+      "printed": "Permanent.\nGiganto gets +3[per_hero] hit points and gains villainous.",
+      "current": "Permanent.\nGiganto gets +3[per_hero] hit points and gains villainous."
+    },
+    "abilities": [
+      {
+        "id": "x.ff-mole-man-dh.06b.vicious-constant"
+      }
+    ],
+    "flavor": "After tasting a temporary defeat, Giganto is unpredictable and deadset on vengeance!"
+  }
+}

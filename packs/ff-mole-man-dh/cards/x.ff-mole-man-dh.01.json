@@ -1,0 +1,90 @@
+{
+  "id": "x.ff-mole-man-dh.01",
+  "name": "Mole Man",
+  "setCode": "ff-mole-man-dh",
+  "cycleId": "ff-mole-man-dh",
+  "collectorNumber": "1/2/3",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "villain",
+  "encounterSetIds": [
+    "ff-mole-man-dh-mole-man"
+  ],
+  "sides": [
+    {
+      "side": "A",
+      "name": "Mole Man",
+      "stages": [
+        {
+          "stageNumber": 1,
+          "hp": {
+            "base": 0,
+            "perPlayer": 12
+          },
+          "atk": 0,
+          "sch": 2,
+          "text": {
+            "printed": "Radar Sense — Forced Interrupt: When you make an attack against Mole Man, dig 2 (discard the top 2 cards of the encounter deck). Reduce the damage that attack deals by 1 for each star icon ([star]) discarded this way.",
+            "current": "Radar Sense — Forced Interrupt: When you make an attack against Mole Man, dig 2 (discard the top 2 cards of the encounter deck). Reduce the damage that attack deals by 1 for each star icon ([star]) discarded this way."
+          },
+          "traits": [
+            "GENIUS",
+            "SUBTERRANEAN"
+          ],
+          "keywords": [],
+          "abilities": [
+            {
+              "id": "x.ff-mole-man-dh.01.radar-sense-i"
+            }
+          ]
+        },
+        {
+          "stageNumber": 2,
+          "hp": {
+            "base": 0,
+            "perPlayer": 14
+          },
+          "atk": 1,
+          "sch": 2,
+          "text": {
+            "printed": "Radar Sense — Forced Interrupt: When you make an attack against Mole Man, dig 3 (discard the top 3 cards of the encounter deck). Reduce the damage that attack deals by 1 for each star icon ([star]) discarded this way.",
+            "current": "Radar Sense — Forced Interrupt: When you make an attack against Mole Man, dig 3 (discard the top 3 cards of the encounter deck). Reduce the damage that attack deals by 1 for each star icon ([star]) discarded this way."
+          },
+          "traits": [
+            "GENIUS",
+            "SUBTERRANEAN"
+          ],
+          "keywords": [],
+          "abilities": [
+            {
+              "id": "x.ff-mole-man-dh.01.radar-sense-ii"
+            }
+          ]
+        },
+        {
+          "stageNumber": 3,
+          "hp": {
+            "base": 0,
+            "perPlayer": 16
+          },
+          "atk": 2,
+          "sch": 3,
+          "text": {
+            "printed": "Radar Sense — Forced Interrupt: When you make an attack against Mole Man, dig 4 (discard the top 4 cards of the encounter deck). Reduce the damage that attack deals by 1 for each star icon ([star]) discarded this way.",
+            "current": "Radar Sense — Forced Interrupt: When you make an attack against Mole Man, dig 4 (discard the top 4 cards of the encounter deck). Reduce the damage that attack deals by 1 for each star icon ([star]) discarded this way."
+          },
+          "traits": [
+            "GENIUS",
+            "SUBTERRANEAN"
+          ],
+          "keywords": [],
+          "abilities": [
+            {
+              "id": "x.ff-mole-man-dh.01.radar-sense-iii"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

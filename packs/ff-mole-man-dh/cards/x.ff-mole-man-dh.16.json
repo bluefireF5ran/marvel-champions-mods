@@ -1,0 +1,42 @@
+{
+  "id": "x.ff-mole-man-dh.16",
+  "name": "Moloid Sentry",
+  "setCode": "ff-mole-man-dh",
+  "cycleId": "ff-mole-man-dh",
+  "collectorNumber": "23-26",
+  "quantityInSet": 4,
+  "unique": false,
+  "type": "minion",
+  "encounterSetIds": [
+    "ff-mole-man-dh-mole-man"
+  ],
+  "atk": 2,
+  "sch": 1,
+  "hp": 4,
+  "boostIcons": 2,
+  "starIcon": true,
+  "traits": [
+    "SUBTERRANEAN"
+  ],
+  "keywords": [
+    {
+      "name": "guard"
+    },
+    {
+      "name": "patrol"
+    }
+  ],
+  "text": {
+    "printed": "Guard. Patrol.\nWhen Defeated: Dig 2.\n[star] Boost: Dig 2.",
+    "current": "Guard. Patrol.\nWhen Defeated: Dig 2.\n[star] Boost: Dig 2."
+  },
+  "flavor": "\"We are on the verge of victory, my Moloids! Stand fast!\" —Mole Man",
+  "abilities": [
+    {
+      "id": "x.ff-mole-man-dh.16.when-defeated"
+    },
+    {
+      "id": "x.ff-mole-man-dh.16.boost"
+    }
+  ]
+}

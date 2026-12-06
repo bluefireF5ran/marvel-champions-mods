@@ -1,0 +1,35 @@
+{
+  "id": "x.ff-mole-man-dh.18",
+  "name": "Tricephalous",
+  "setCode": "ff-mole-man-dh",
+  "cycleId": "ff-mole-man-dh",
+  "collectorNumber": "28",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "minion",
+  "encounterSetIds": [
+    "ff-mole-man-dh-mole-man"
+  ],
+  "atk": 3,
+  "sch": 2,
+  "hp": 6,
+  "boostIcons": 3,
+  "traits": [
+    "ELITE",
+    "SUBTERRANEAN"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Forced Response: After Tricephalous is attacked, place 1 head counter here (to a maximum of 3). Tricephalous cannot be defeated while it has fewer than 3 head counters on it.",
+    "current": "Forced Response: After Tricephalous is attacked, place 1 head counter here (to a maximum of 3). Tricephalous cannot be defeated while it has fewer than 3 head counters on it."
+  },
+  "flavor": "\"Go get them, my babies!\" —Mole Man",
+  "abilities": [
+    {
+      "id": "x.ff-mole-man-dh.18.forced-response"
+    },
+    {
+      "id": "x.ff-mole-man-dh.18.constant"
+    }
+  ]
+}

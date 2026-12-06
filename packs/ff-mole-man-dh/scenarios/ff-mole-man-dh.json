@@ -1,0 +1,30 @@
+{
+  "id": "ff-mole-man-dh-mole-man",
+  "name": "Mole Man",
+  "packCode": "ff-mole-man-dh",
+  "villainCardId": "x.ff-mole-man-dh.01",
+  "mainSchemeCardId": "x.ff-mole-man-dh.04a",
+  "encounterSetIds": [
+    "ff-mole-man-dh-mole-man"
+  ],
+  "recommendedModularSetIds": [
+    "state_of_emergency"
+  ],
+  "standardEncounterSetIds": [
+    "standard"
+  ],
+  "expertEncounterSetIds": [
+    "expert"
+  ],
+  "villainStages": {
+    "standard": [
+      1,
+      2
+    ],
+    "expert": [
+      2,
+      3
+    ]
+  },
+  "modularSetCount": 1
+}

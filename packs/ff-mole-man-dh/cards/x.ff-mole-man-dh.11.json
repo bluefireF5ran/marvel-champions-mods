@@ -1,0 +1,38 @@
+{
+  "id": "x.ff-mole-man-dh.11",
+  "name": "Mole Man's Stave",
+  "setCode": "ff-mole-man-dh",
+  "cycleId": "ff-mole-man-dh",
+  "collectorNumber": "11",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "attachment",
+  "encounterSetIds": [
+    "ff-mole-man-dh-mole-man"
+  ],
+  "attachesTo": {
+    "kind": "villain"
+  },
+  "statModifiers": {
+    "atk": 1
+  },
+  "boostIcons": 1,
+  "starIcon": true,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Attach to Mole Man.\nForced Response: After Mole Man attacks and damages your hero, dig 1.\nHero Action: Spend [energy][physical] resources → discard this attachment.\n[star] Boost: Dig 3.",
+    "current": "Attach to Mole Man.\nForced Response: After Mole Man attacks and damages your hero, dig 1.\nHero Action: Spend [energy][physical] resources → discard this attachment.\n[star] Boost: Dig 3."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-mole-man-dh.11.forced-response"
+    },
+    {
+      "id": "x.ff-mole-man-dh.11.hero-action"
+    },
+    {
+      "id": "x.ff-mole-man-dh.11.boost"
+    }
+  ]
+}

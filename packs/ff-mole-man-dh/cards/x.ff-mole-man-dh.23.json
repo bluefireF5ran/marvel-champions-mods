@@ -1,0 +1,25 @@
+{
+  "id": "x.ff-mole-man-dh.23",
+  "name": "More Moloids!",
+  "setCode": "ff-mole-man-dh",
+  "cycleId": "ff-mole-man-dh",
+  "collectorNumber": "34-35",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "treachery",
+  "encounterSetIds": [
+    "ff-mole-man-dh-mole-man"
+  ],
+  "boostIcons": 2,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: Place a total of 4 Moloid counters on copies of the Subterranean Exit environment divided as you choose. Then, place X[per_hero] threat on the main scheme, where X is the number of Subterranean Exit environments you placed a counter on this way.",
+    "current": "When Revealed: Place a total of 4 Moloid counters on copies of the Subterranean Exit environment divided as you choose. Then, place X[per_hero] threat on the main scheme, where X is the number of Subterranean Exit environments you placed a counter on this way."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-mole-man-dh.23.when-revealed"
+    }
+  ]
+}

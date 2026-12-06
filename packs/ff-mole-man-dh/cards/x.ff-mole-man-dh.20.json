@@ -1,0 +1,36 @@
+{
+  "id": "x.ff-mole-man-dh.20",
+  "name": "Overrun with Moloids!",
+  "setCode": "ff-mole-man-dh",
+  "cycleId": "ff-mole-man-dh",
+  "collectorNumber": "30",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "side_scheme",
+  "encounterSetIds": [
+    "ff-mole-man-dh-mole-man"
+  ],
+  "startingThreat": {
+    "base": 0,
+    "perPlayer": 0
+  },
+  "icons": [
+    "hazard"
+  ],
+  "boostIcons": 0,
+  "starIcon": true,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: Place 1[per_hero] additional threat here for each Subterranean Exit environment in play.\n[hazard]\n[star] Boost: Place 1 threat on the main scheme for each Subterranean Exit in play.",
+    "current": "When Revealed: Place 1[per_hero] additional threat here for each Subterranean Exit environment in play.\n[hazard]\n[star] Boost: Place 1 threat on the main scheme for each Subterranean Exit in play."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-mole-man-dh.20.when-revealed"
+    },
+    {
+      "id": "x.ff-mole-man-dh.20.boost"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "x.ff-mole-man-dh.13",
+  "name": "Giganto",
+  "setCode": "ff-mole-man-dh",
+  "cycleId": "ff-mole-man-dh",
+  "collectorNumber": "13-16",
+  "quantityInSet": 4,
+  "unique": true,
+  "type": "minion",
+  "encounterSetIds": [
+    "ff-mole-man-dh-mole-man"
+  ],
+  "atk": 2,
+  "sch": 1,
+  "hp": 1,
+  "boostIcons": 1,
+  "starIcon": true,
+  "traits": [
+    "ELITE",
+    "SUBTERRANEAN"
+  ],
+  "keywords": [
+    {
+      "name": "victory",
+      "value": 1
+    }
+  ],
+  "text": {
+    "printed": "Victory 1. This card cannot enter play unless it is revealed.\nWhen Revealed: Flip a Subterranean Exit environment with 4 Moloid counters on it (max once per phase). If you cannot, discard this card and dig 4.\n[star] Boost: Reveal this minion.",
+    "current": "Victory 1. This card cannot enter play unless it is revealed.\nWhen Revealed: Flip a Subterranean Exit environment with 4 Moloid counters on it (max once per phase). If you cannot, discard this card and dig 4.\n[star] Boost: Reveal this minion."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-mole-man-dh.13.constant"
+    },
+    {
+      "id": "x.ff-mole-man-dh.13.when-revealed"
+    },
+    {
+      "id": "x.ff-mole-man-dh.13.boost"
+    }
+  ]
+}

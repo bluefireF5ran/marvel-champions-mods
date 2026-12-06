@@ -1,0 +1,39 @@
+{
+  "id": "x.ff-mole-man-dh.15",
+  "name": "Moloid Gargantuan",
+  "setCode": "ff-mole-man-dh",
+  "cycleId": "ff-mole-man-dh",
+  "collectorNumber": "22",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "minion",
+  "encounterSetIds": [
+    "ff-mole-man-dh-mole-man"
+  ],
+  "atk": 2,
+  "sch": 0,
+  "hp": 5,
+  "boostIcons": 2,
+  "traits": [
+    "ELITE",
+    "SUBTERRANEAN"
+  ],
+  "keywords": [
+    {
+      "name": "retaliate",
+      "value": 1
+    },
+    {
+      "name": "toughness"
+    }
+  ],
+  "text": {
+    "printed": "Retaliate 1. Toughness.\nForced Response: After Moloid Gargantuan enters play, dig 1. If a Subterranean minion was discarded this way, Mole Man attacks you.",
+    "current": "Retaliate 1. Toughness.\nForced Response: After Moloid Gargantuan enters play, dig 1. If a Subterranean minion was discarded this way, Mole Man attacks you."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-mole-man-dh.15.forced-response"
+    }
+  ]
+}

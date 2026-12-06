@@ -1,0 +1,54 @@
+{
+  "id": "x.ff-mole-man-dh.04a",
+  "name": "Amassing the Moloids",
+  "setCode": "ff-mole-man-dh",
+  "cycleId": "ff-mole-man-dh",
+  "collectorNumber": "4A/4B",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "main_scheme",
+  "encounterSetIds": [
+    "ff-mole-man-dh-mole-man"
+  ],
+  "stages": [
+    {
+      "stageNumber": 1,
+      "startingThreat": {
+        "base": 2,
+        "perPlayer": 0
+      },
+      "targetThreat": {
+        "base": 0,
+        "perPlayer": 18
+      },
+      "acceleration": {
+        "base": 0,
+        "perPlayer": 1
+      },
+      "icons": [],
+      "text": {
+        "printed": "Forced Interrupt: When a Subterranean minion is discarded while resolving the dig keyword, place a Moloid counter on the Subterranean Exit environment with the fewest Moloid counters (first player decides ties.)\nIf this stage is completed, the players lose the game.",
+        "current": "Forced Interrupt: When a Subterranean minion is discarded while resolving the dig keyword, place a Moloid counter on the Subterranean Exit environment with the fewest Moloid counters (first player decides ties.)\nIf this stage is completed, the players lose the game."
+      },
+      "traits": [],
+      "keywords": [],
+      "abilities": [
+        {
+          "id": "x.ff-mole-man-dh.04b.dig-forced-interrupt"
+        }
+      ],
+      "completionLoses": true,
+      "aSide": {
+        "text": {
+          "printed": "Contents: Mole Man (I) and Mole Man (II). (Mole Man (II) and Mole Man (III) instead for Expert mode.) Mole Man and Standard encounter sets. One modular encounter set (recommended: State of Emergency).\nSetup: Advance to stage 1B.",
+          "current": "Contents: Mole Man (I) and Mole Man (II). (Mole Man (II) and Mole Man (III) instead for Expert mode.) Mole Man and Standard encounter sets. One modular encounter set (recommended: State of Emergency).\nSetup: Advance to stage 1B."
+        },
+        "abilities": [
+          {
+            "id": "x.ff-mole-man-dh.04a.setup"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "x.ff-mole-man-dh.07a",
+  "name": "Subterranean Exit",
+  "setCode": "ff-mole-man-dh",
+  "cycleId": "ff-mole-man-dh",
+  "collectorNumber": "7A/7B",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "environment",
+  "encounterSetIds": [
+    "ff-mole-man-dh-mole-man"
+  ],
+  "boostIcons": 0,
+  "traits": [
+    "LOCATION"
+  ],
+  "keywords": [
+    {
+      "name": "permanent"
+    },
+    {
+      "name": "setup"
+    }
+  ],
+  "text": {
+    "printed": "Permanent. Setup.\nForced Interrupt: When a fifth Moloid counter would be placed here, search the encounter deck and discard pile for Giganto and reveal it instead. Then, place 1[per_hero] threat on the main scheme.",
+    "current": "Permanent. Setup.\nForced Interrupt: When a fifth Moloid counter would be placed here, search the encounter deck and discard pile for Giganto and reveal it instead. Then, place 1[per_hero] threat on the main scheme."
+  },
+  "flavor": "Moloids congregate around those they find powerful. Control their numbers, or we'll have a bigger problem.",
+  "abilities": [
+    {
+      "id": "x.ff-mole-man-dh.07a.fifth-moloid-forced-interrupt"
+    }
+  ],
+  "flipSide": {
+    "name": "Quickened!",
+    "traits": [
+      "CONDITION"
+    ],
+    "keywords": [
+      {
+        "name": "permanent"
+      }
+    ],
+    "text": {
+      "printed": "Permanent.\nGiganto gets +3[per_hero] hit points and +1 SCH and gains quickstrike.",
+      "current": "Permanent.\nGiganto gets +3[per_hero] hit points and +1 SCH and gains quickstrike."
+    },
+    "abilities": [
+      {
+        "id": "x.ff-mole-man-dh.07b.quickened-constant"
+      }
+    ],
+    "flavor": "Displeased with his previous licking from a direct approach, Giganto decides on a stealthier approach, with a suddenness and surreptitiousness that is surprising for a behemoth of his stature!"
+  }
+}

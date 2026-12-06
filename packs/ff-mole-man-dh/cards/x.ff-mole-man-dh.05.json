@@ -1,0 +1,37 @@
+{
+  "id": "x.ff-mole-man-dh.05",
+  "name": "Monster Isle",
+  "setCode": "ff-mole-man-dh",
+  "cycleId": "ff-mole-man-dh",
+  "collectorNumber": "5",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "environment",
+  "encounterSetIds": [
+    "ff-mole-man-dh-mole-man"
+  ],
+  "boostIcons": 0,
+  "traits": [
+    "SETTING"
+  ],
+  "keywords": [
+    {
+      "name": "permanent"
+    },
+    {
+      "name": "setup"
+    }
+  ],
+  "text": {
+    "printed": "Permanent. Setup.\nHero Action: Exhaust your hero → move X Moloid counters from 1 copy of Subterranean Exit to other environments in play (including this one) divided as you choose, where X is equal to your ATK.\nIf there are 4 copies of Giganto in the victory display, the players win the game.",
+    "current": "Permanent. Setup.\nHero Action: Exhaust your hero → move X Moloid counters from 1 copy of Subterranean Exit to other environments in play (including this one) divided as you choose, where X is equal to your ATK.\nIf there are 4 copies of Giganto in the victory display, the players win the game."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-mole-man-dh.05.hero-action"
+    },
+    {
+      "id": "x.ff-mole-man-dh.05.alternate-win"
+    }
+  ]
+}

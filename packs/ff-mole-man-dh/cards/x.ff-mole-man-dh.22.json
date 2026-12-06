@@ -1,0 +1,30 @@
+{
+  "id": "x.ff-mole-man-dh.22",
+  "name": "Dark Dealings",
+  "setCode": "ff-mole-man-dh",
+  "cycleId": "ff-mole-man-dh",
+  "collectorNumber": "32-33",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "treachery",
+  "encounterSetIds": [
+    "ff-mole-man-dh-mole-man"
+  ],
+  "boostIcons": 1,
+  "traits": [],
+  "keywords": [
+    {
+      "name": "peril"
+    }
+  ],
+  "text": {
+    "printed": "Peril. (While you are resolving this card, other players cannot help you.)\nWhen Revealed: Choose one:\n• Dig 3. Dig 2. Dig 1.\n• Mole Man schemes.\n• Confuse your identity.",
+    "current": "Peril. (While you are resolving this card, other players cannot help you.)\nWhen Revealed: Choose one:\n• Dig 3. Dig 2. Dig 1.\n• Mole Man schemes.\n• Confuse your identity."
+  },
+  "flavor": "\"Welcome to MY world!\" —Mole Man",
+  "abilities": [
+    {
+      "id": "x.ff-mole-man-dh.22.when-revealed"
+    }
+  ]
+}

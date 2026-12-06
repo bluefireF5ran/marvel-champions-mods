@@ -1,0 +1,35 @@
+{
+  "id": "x.ff-mole-man-dh.17",
+  "name": "Subterranean Packbeast",
+  "setCode": "ff-mole-man-dh",
+  "cycleId": "ff-mole-man-dh",
+  "collectorNumber": "27",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "minion",
+  "encounterSetIds": [
+    "ff-mole-man-dh-mole-man"
+  ],
+  "atk": 2,
+  "sch": 1,
+  "hp": 7,
+  "statStars": [
+    "atk",
+    "sch"
+  ],
+  "boostIcons": 3,
+  "traits": [
+    "ELITE",
+    "SUBTERRANEAN"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "[star] When Revealed: Dig 3. Put each Moloid Digger minion discarded this way into play engaged with you. If no minions were put into play this way, Subterranean Packbeast gets +1 ATK and +1 SCH.",
+    "current": "[star] When Revealed: Dig 3. Put each Moloid Digger minion discarded this way into play engaged with you. If no minions were put into play this way, Subterranean Packbeast gets +1 ATK and +1 SCH."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-mole-man-dh.17.when-revealed"
+    }
+  ]
+}

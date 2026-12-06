@@ -1,0 +1,35 @@
+{
+  "id": "x.ff-mole-man-dh.10",
+  "name": "Cover of Darkness",
+  "setCode": "ff-mole-man-dh",
+  "cycleId": "ff-mole-man-dh",
+  "collectorNumber": "10",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "attachment",
+  "encounterSetIds": [
+    "ff-mole-man-dh-mole-man"
+  ],
+  "attachesTo": {
+    "kind": "villain"
+  },
+  "boostIcons": 1,
+  "starIcon": true,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Attach to Mole Man.\nForced Interrupt: When you would dig for any amount, increase that amount by 2.\nHero Response: After a copy of Giganto is added to the victory display, discard this card.\n[star] Boost: Dig 2.",
+    "current": "Attach to Mole Man.\nForced Interrupt: When you would dig for any amount, increase that amount by 2.\nHero Response: After a copy of Giganto is added to the victory display, discard this card.\n[star] Boost: Dig 2."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-mole-man-dh.10.dig-forced-interrupt"
+    },
+    {
+      "id": "x.ff-mole-man-dh.10.hero-response"
+    },
+    {
+      "id": "x.ff-mole-man-dh.10.boost"
+    }
+  ]
+}

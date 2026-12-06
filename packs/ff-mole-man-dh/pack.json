@@ -1,0 +1,69 @@
+{
+  "id": "ff-mole-man-dh",
+  "version": "0.1.0",
+  "kind": "scenario",
+  "name": "FF Campaign 2: Mole Man",
+  "authors": [
+    "DesignHacker"
+  ],
+  "description": "Fantastic Four campaign, scenario 2.\nMole Man digs through the encounter deck and fills the Subterranean Exits with Moloids until Giganto breaks out. Recommended modular: the official State of Emergency (The Hood). 35 cards, plus alternate art for the 8 core Standard and Expert encounter cards. English and Spanish.",
+  "tags": [
+    "Fantastic Four",
+    "Campaign"
+  ],
+  "unlock": "open",
+  "cover": "cover.webp",
+  "pictures": { "villain": { "x.ff-mole-man-dh.01": "art/villain.webp" }, "villain-wins": { "x.ff-mole-man-dh.01": "art/villain-wins.webp" }, "villain-loses": { "x.ff-mole-man-dh.01": "art/villain-loses.webp" } },
+  "pictureCredits": { "villain-wins": { "x.ff-mole-man-dh.01": "DesignHacker's Fantastic Four campaign booklet, p. 5" }, "villain-loses": { "x.ff-mole-man-dh.01": "Harvey Elder (Earth-616) and Moloids from Wolverine Vol 2 157 0001 (Marvel Comics)" } },
+  "license": "Fan-made, non-commercial; see CREDITS.md",
+  "requires": {
+    "app": ">=0.54.0",
+    "packs": []
+  },
+  "languages": {
+    "base": "en",
+    "available": [
+      "en",
+      "es"
+    ],
+    "text": "en"
+  },
+  "permission": {
+    "status": "granted",
+    "by": "DesignHacker",
+    "date": "2026-11-03",
+    "evidence": "Green light for all of DesignHacker's content, sealed sets included, recorded by the project owner on 2026-11-03; DesignHacker's Discord DM of 2026-11-04 (Night Thrasher, the first of his packs): \"No problem! Thank you for YOURS!\". His sealed sets change only through his own errata: our text changes are listed in _handoff/RULINGS_REVIEW.md.",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "scope": "inclusion and translation: the Spanish edition is ours (owner's green light, 2026-11-03)",
+    "note": "No message specific to the Fantastic Four cycle was exchanged; the grant covers all his content."
+  },
+  "templateCredit": "Hitch",
+  "translators": {
+    "es": "Francisco Merchán"
+  },
+  "altArt": {
+    "en": {
+      "01186": "alt-art/en/01186.webp",
+      "01187": "alt-art/en/01187.webp",
+      "01188": "alt-art/en/01188.webp",
+      "01189": "alt-art/en/01189.webp",
+      "01190": "alt-art/en/01190.webp",
+      "01191": "alt-art/en/01191.webp",
+      "01192": "alt-art/en/01192.webp",
+      "01193": "alt-art/en/01193.webp"
+    },
+    "es": {
+      "01186": "alt-art/es/01186.webp",
+      "01187": "alt-art/es/01187.webp",
+      "01188": "alt-art/es/01188.webp",
+      "01189": "alt-art/es/01189.webp",
+      "01190": "alt-art/es/01190.webp",
+      "01191": "alt-art/es/01191.webp",
+      "01192": "alt-art/es/01192.webp",
+      "01193": "alt-art/es/01193.webp"
+    }
+  }
+}
