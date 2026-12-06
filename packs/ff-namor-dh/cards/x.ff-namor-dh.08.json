@@ -1,0 +1,26 @@
+{
+  "id": "x.ff-namor-dh.08",
+  "name": "Royal Authority",
+  "setCode": "ff-namor-dh",
+  "cycleId": "ff-namor-dh",
+  "collectorNumber": "13-14",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "treachery",
+  "encounterSetIds": [
+    "ff-namor-dh-namor"
+  ],
+  "boostIcons": 1,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: Place 2 threat on the main scheme (on each scheme instead if Namor is Deep.)",
+    "current": "When Revealed: Place 2 threat on the main scheme (on each scheme instead if Namor is Deep.)"
+  },
+  "flavor": "\"I have one demand for your masters. And there will be no negotiation.\" —Namor",
+  "abilities": [
+    {
+      "id": "x.ff-namor-dh.08.when-revealed"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "id": "x.ff-namor-dh.01",
+  "name": "Namor",
+  "setCode": "ff-namor-dh",
+  "cycleId": "ff-namor-dh",
+  "collectorNumber": "1/2/3",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "villain",
+  "encounterSetIds": [
+    "ff-namor-dh-namor"
+  ],
+  "sides": [
+    {
+      "side": "A",
+      "name": "Namor",
+      "stages": [
+        {
+          "stageNumber": 1,
+          "hp": {
+            "base": 0,
+            "perPlayer": 12
+          },
+          "atk": 2,
+          "sch": 1,
+          "text": {
+            "printed": "Deep: Namor gets +1 SCH and +1 ATK.\nForced Interrupt: When a minion activates, discard the top card of the encounter deck unless Namor is Deep.",
+            "current": "Deep: Namor gets +1 SCH and +1 ATK.\nForced Interrupt: When a minion activates, discard the top card of the encounter deck unless Namor is Deep."
+          },
+          "traits": [
+            "ATLANTIS",
+            "KING"
+          ],
+          "keywords": [],
+          "abilities": [
+            {
+              "id": "x.ff-namor-dh.01.deep-constant-i"
+            },
+            {
+              "id": "x.ff-namor-dh.01.forced-interrupt-i"
+            }
+          ]
+        },
+        {
+          "stageNumber": 2,
+          "hp": {
+            "base": 0,
+            "perPlayer": 16
+          },
+          "atk": 2,
+          "sch": 2,
+          "text": {
+            "printed": "When Revealed: Summon the Neptune's Trident attachment and reveal it.\nDeep: Namor gets +1 SCH and +1 ATK.\nForced Interrupt: When a minion activates, discard the top card of the encounter deck unless Namor is Deep.",
+            "current": "When Revealed: Summon the Neptune's Trident attachment and reveal it.\nDeep: Namor gets +1 SCH and +1 ATK.\nForced Interrupt: When a minion activates, discard the top card of the encounter deck unless Namor is Deep."
+          },
+          "traits": [
+            "ATLANTIS",
+            "KING"
+          ],
+          "keywords": [],
+          "abilities": [
+            {
+              "id": "x.ff-namor-dh.01.when-revealed-ii"
+            },
+            {
+              "id": "x.ff-namor-dh.01.deep-constant-ii"
+            },
+            {
+              "id": "x.ff-namor-dh.01.forced-interrupt-ii"
+            }
+          ]
+        },
+        {
+          "stageNumber": 3,
+          "hp": {
+            "base": 0,
+            "perPlayer": 18
+          },
+          "atk": 2,
+          "sch": 2,
+          "text": {
+            "printed": "Deep: Namor gets +1 SCH and +2 ATK.\nForced Interrupt: When a minion activates, discard the top card of the encounter deck unless Namor is Deep.",
+            "current": "Deep: Namor gets +1 SCH and +2 ATK.\nForced Interrupt: When a minion activates, discard the top card of the encounter deck unless Namor is Deep."
+          },
+          "traits": [
+            "ATLANTIS",
+            "KING"
+          ],
+          "keywords": [],
+          "abilities": [
+            {
+              "id": "x.ff-namor-dh.01.deep-constant-iii"
+            },
+            {
+              "id": "x.ff-namor-dh.01.forced-interrupt-iii"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

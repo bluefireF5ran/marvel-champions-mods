@@ -1,0 +1,29 @@
+{
+  "id": "x.ff-namor-dh.05",
+  "name": "Atlantean Skin",
+  "setCode": "ff-namor-dh",
+  "cycleId": "ff-namor-dh",
+  "collectorNumber": "5-6",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "treachery",
+  "encounterSetIds": [
+    "ff-namor-dh-namor"
+  ],
+  "boostIcons": 1,
+  "starIcon": true,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Deep: Give Namor a tough status card.\nWhen Revealed: Heal 3 damage from Namor. If 3 damage was not healed this way, this card gains surge.\n[star] Boost: Heal 3 damage from Namor.",
+    "current": "Deep: Give Namor a tough status card.\nWhen Revealed: Heal 3 damage from Namor. If 3 damage was not healed this way, this card gains surge.\n[star] Boost: Heal 3 damage from Namor."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-namor-dh.05.when-revealed"
+    },
+    {
+      "id": "x.ff-namor-dh.05.boost"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "x.ff-namor-dh.04a",
+  "name": "The Briny Deep",
+  "setCode": "ff-namor-dh",
+  "cycleId": "ff-namor-dh",
+  "collectorNumber": "4A/4B",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "main_scheme",
+  "encounterSetIds": [
+    "ff-namor-dh-namor"
+  ],
+  "stages": [
+    {
+      "stageNumber": 1,
+      "startingThreat": {
+        "base": 0,
+        "perPlayer": 2
+      },
+      "targetThreat": {
+        "base": 0,
+        "perPlayer": 12
+      },
+      "acceleration": {
+        "base": 0,
+        "perPlayer": 1
+      },
+      "icons": [],
+      "text": {
+        "printed": "While there are 15 or fewer cards remaining in the encounter deck, Namor is Deep, and \"Deep\" abilities on Namor and encounter cards must be resolved.\nWhen this scheme is completed, the players lose the game.",
+        "current": "While there are 15 or fewer cards remaining in the encounter deck, Namor is Deep, and \"Deep\" abilities on Namor and encounter cards must be resolved.\nWhen this scheme is completed, the players lose the game."
+      },
+      "traits": [],
+      "keywords": [],
+      "abilities": [
+        {
+          "id": "x.ff-namor-dh.04b.deep-rule"
+        }
+      ],
+      "completionLoses": true,
+      "aSide": {
+        "text": {
+          "printed": "Contents: Namor (I) and Namor (II) (Namor (II) and Namor (III) instead for expert.) Namor, Atlantean Wilds, and Standard encounter sets. One modular encounter set (recommended: Experimental Weapons).\nSetup: Count from the bottom of the encounter deck and place the Deep reminder card above the fifteenth card (without looking). It has no in game effects, and is only to indicate when Namor is Deep. If the encounter deck is ever shuffled, re-place the Deep reminder card above the fifteenth card from the bottom again. Advance to 1B.",
+          "current": "Contents: Namor (I) and Namor (II) (Namor (II) and Namor (III) instead for expert.) Namor, Atlantean Wilds, and Standard encounter sets. One modular encounter set (recommended: Experimental Weapons).\nSetup: Count from the bottom of the encounter deck and place the Deep reminder card above the fifteenth card (without looking). It has no in game effects, and is only to indicate when Namor is Deep. If the encounter deck is ever shuffled, re-place the Deep reminder card above the fifteenth card from the bottom again. Advance to 1B."
+        },
+        "abilities": [
+          {
+            "id": "x.ff-namor-dh.04a.setup"
+          }
+        ]
+      }
+    }
+  ]
+}

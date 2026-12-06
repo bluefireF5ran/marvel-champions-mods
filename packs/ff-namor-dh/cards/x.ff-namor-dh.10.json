@@ -1,0 +1,34 @@
+{
+  "id": "x.ff-namor-dh.10",
+  "name": "Atlantis",
+  "setCode": "ff-namor-dh",
+  "cycleId": "ff-namor-dh",
+  "collectorNumber": "16",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "environment",
+  "encounterSetIds": [
+    "ff-namor-dh-namor"
+  ],
+  "boostIcons": 2,
+  "traits": [
+    "LOCATION"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Deep: This card gains [hazard].\nForced Interrupt: When Namor attacks, give him 1 additional boost card.\nHero Action: Each hero discards 2 cards from hand → discard this card.",
+    "current": "Deep: This card gains [hazard].\nForced Interrupt: When Namor attacks, give him 1 additional boost card.\nHero Action: Each hero discards 2 cards from hand → discard this card."
+  },
+  "flavor": "\"Atlantis has no friends from the surface.\" —Namor",
+  "abilities": [
+    {
+      "id": "x.ff-namor-dh.10.deep-constant"
+    },
+    {
+      "id": "x.ff-namor-dh.10.forced-interrupt"
+    },
+    {
+      "id": "x.ff-namor-dh.10.hero-action"
+    }
+  ]
+}

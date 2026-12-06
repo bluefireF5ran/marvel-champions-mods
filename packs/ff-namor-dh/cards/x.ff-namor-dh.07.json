@@ -1,0 +1,37 @@
+{
+  "id": "x.ff-namor-dh.07",
+  "name": "Imperius Rex!",
+  "setCode": "ff-namor-dh",
+  "cycleId": "ff-namor-dh",
+  "collectorNumber": "9-12",
+  "quantityInSet": 4,
+  "unique": false,
+  "type": "side_scheme",
+  "encounterSetIds": [
+    "ff-namor-dh-namor"
+  ],
+  "startingThreat": {
+    "base": 2,
+    "perPlayer": 0
+  },
+  "icons": [],
+  "boostIcons": 0,
+  "starIcon": true,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "[star] Deep: Hinder 1[per_hero].\nForced Interrupt: When Namor activates, give him 1 additional boost card. Then, unless Namor is Deep, discard the top 2 cards of the encounter deck.\n[star] Boost: Reveal this card.",
+    "current": "[star] Deep: Hinder 1[per_hero].\nForced Interrupt: When Namor activates, give him 1 additional boost card. Then, unless Namor is Deep, discard the top 2 cards of the encounter deck.\n[star] Boost: Reveal this card."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-namor-dh.07.deep-hinder"
+    },
+    {
+      "id": "x.ff-namor-dh.07.forced-interrupt"
+    },
+    {
+      "id": "x.ff-namor-dh.07.boost"
+    }
+  ]
+}

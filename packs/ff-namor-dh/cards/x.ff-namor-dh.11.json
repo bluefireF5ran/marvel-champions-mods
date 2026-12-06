@@ -1,0 +1,35 @@
+{
+  "id": "x.ff-namor-dh.11",
+  "name": "Ankle Wings",
+  "setCode": "ff-namor-dh",
+  "cycleId": "ff-namor-dh",
+  "collectorNumber": "17-18",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "attachment",
+  "encounterSetIds": [
+    "ff-namor-dh-namor"
+  ],
+  "attachesTo": {
+    "kind": "namedVillain",
+    "name": "Namor"
+  },
+  "schemeIcons": [
+    "acceleration"
+  ],
+  "boostIcons": 1,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Attach to Namor.\nDeep: This card gains [amplify].\n[acceleration]\nHero Action: Give Namor a facedown boost card and deal yourself 1 facedown encounter card → discard this card.",
+    "current": "Attach to Namor.\nDeep: This card gains [amplify].\n[acceleration]\nHero Action: Give Namor a facedown boost card and deal yourself 1 facedown encounter card → discard this card."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-namor-dh.11.deep-constant"
+    },
+    {
+      "id": "x.ff-namor-dh.11.hero-action"
+    }
+  ]
+}

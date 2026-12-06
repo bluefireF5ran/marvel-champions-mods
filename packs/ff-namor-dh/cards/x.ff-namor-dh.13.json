@@ -1,0 +1,42 @@
+{
+  "id": "x.ff-namor-dh.13",
+  "name": "War Sharks",
+  "setCode": "ff-namor-dh",
+  "cycleId": "ff-namor-dh",
+  "collectorNumber": "1-3",
+  "quantityInSet": 3,
+  "unique": false,
+  "type": "minion",
+  "encounterSetIds": [
+    "ff-namor-dh-atlantean-wilds"
+  ],
+  "atk": 2,
+  "sch": 1,
+  "hp": 4,
+  "statStars": [
+    "atk"
+  ],
+  "boostIcons": 1,
+  "traits": [
+    "ATLANTIS",
+    "CREATURE"
+  ],
+  "keywords": [
+    {
+      "name": "patrol"
+    }
+  ],
+  "text": {
+    "printed": "Patrol.\nWhile there are 15 or fewer cards remaining in the encounter deck, this card gains quickstrike.\n[star] War Sharks' attacks gain piercing.",
+    "current": "Patrol.\nWhile there are 15 or fewer cards remaining in the encounter deck, this card gains quickstrike.\n[star] War Sharks' attacks gain piercing."
+  },
+  "flavor": "\"War Sharks. Finish them.\" —Namor",
+  "abilities": [
+    {
+      "id": "x.ff-namor-dh.13.deep-constant"
+    },
+    {
+      "id": "x.ff-namor-dh.13.constant"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "ff-namor-dh-namor",
+  "name": "Namor",
+  "packCode": "ff-namor-dh",
+  "villainCardId": "x.ff-namor-dh.01",
+  "mainSchemeCardId": "x.ff-namor-dh.04a",
+  "encounterSetIds": [
+    "ff-namor-dh-namor",
+    "ff-namor-dh-atlantean-wilds"
+  ],
+  "recommendedModularSetIds": [
+    "exper_weapon"
+  ],
+  "standardEncounterSetIds": [
+    "standard"
+  ],
+  "expertEncounterSetIds": [
+    "expert"
+  ],
+  "villainStages": {
+    "standard": [
+      1,
+      2
+    ],
+    "expert": [
+      2,
+      3
+    ]
+  },
+  "modularSetCount": 1
+}

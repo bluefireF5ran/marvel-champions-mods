@@ -1,0 +1,41 @@
+{
+  "id": "x.ff-namor-dh.14",
+  "name": "Piranha Guards",
+  "setCode": "ff-namor-dh",
+  "cycleId": "ff-namor-dh",
+  "collectorNumber": "4-6",
+  "quantityInSet": 3,
+  "unique": false,
+  "type": "minion",
+  "encounterSetIds": [
+    "ff-namor-dh-atlantean-wilds"
+  ],
+  "atk": 1,
+  "sch": 1,
+  "hp": 2,
+  "statStars": [
+    "atk"
+  ],
+  "boostIcons": 0,
+  "traits": [
+    "ATLANTIS",
+    "CREATURE"
+  ],
+  "keywords": [
+    {
+      "name": "guard"
+    }
+  ],
+  "text": {
+    "printed": "Guard.\nWhile there are 15 or fewer cards remaining in the encounter deck, this card gains quickstrike.\n[star] Piranha Guards' attacks gain piercing.",
+    "current": "Guard.\nWhile there are 15 or fewer cards remaining in the encounter deck, this card gains quickstrike.\n[star] Piranha Guards' attacks gain piercing."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-namor-dh.14.deep-constant"
+    },
+    {
+      "id": "x.ff-namor-dh.14.constant"
+    }
+  ]
+}

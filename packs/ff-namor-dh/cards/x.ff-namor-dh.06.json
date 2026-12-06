@@ -1,0 +1,26 @@
+{
+  "id": "x.ff-namor-dh.06",
+  "name": "Furious Strike",
+  "setCode": "ff-namor-dh",
+  "cycleId": "ff-namor-dh",
+  "collectorNumber": "7-8",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "treachery",
+  "encounterSetIds": [
+    "ff-namor-dh-namor"
+  ],
+  "boostIcons": 2,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Deep: Surge.\nWhen Revealed: Choose to either take 2 indirect damage or discard 2 cards from your hand and 2 cards from the top of the encounter deck.",
+    "current": "Deep: Surge.\nWhen Revealed: Choose to either take 2 indirect damage or discard 2 cards from your hand and 2 cards from the top of the encounter deck."
+  },
+  "flavor": "\"You DARE show your face under the sea?\" —Namor",
+  "abilities": [
+    {
+      "id": "x.ff-namor-dh.06.when-revealed"
+    }
+  ]
+}

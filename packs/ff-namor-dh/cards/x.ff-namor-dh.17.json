@@ -1,0 +1,34 @@
+{
+  "id": "x.ff-namor-dh.17",
+  "name": "The Deep",
+  "setCode": "ff-namor-dh",
+  "cycleId": "ff-namor-dh",
+  "collectorNumber": "—",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "environment",
+  "encounterSetIds": [
+    "ff-namor-dh-namor"
+  ],
+  "boostIcons": 0,
+  "traits": [
+    "LOCATION"
+  ],
+  "keywords": [
+    {
+      "name": "setup"
+    },
+    {
+      "name": "permanent"
+    }
+  ],
+  "text": {
+    "printed": "Setup. Permanent.\nWhile there are 15 or fewer cards in the encounter deck, Namor is Deep and Deep abilities on Namor and on encounter cards are active.\n(Keep the Deep marker above the 15th card from the bottom of the encounter deck, also after a shuffle.)",
+    "current": "Setup. Permanent.\nWhile there are 15 or fewer cards in the encounter deck, Namor is Deep and Deep abilities on Namor and on encounter cards are active.\n(Keep the Deep marker above the 15th card from the bottom of the encounter deck, also after a shuffle.)"
+  },
+  "abilities": [
+    {
+      "id": "x.ff-namor-dh.17.deep-rule"
+    }
+  ]
+}

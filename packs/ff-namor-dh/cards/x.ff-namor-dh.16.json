@@ -1,0 +1,33 @@
+{
+  "id": "x.ff-namor-dh.16",
+  "name": "Giganto",
+  "setCode": "ff-namor-dh",
+  "cycleId": "ff-namor-dh",
+  "collectorNumber": "8",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "minion",
+  "encounterSetIds": [
+    "ff-namor-dh-atlantean-wilds"
+  ],
+  "atk": 3,
+  "sch": 1,
+  "hp": 9,
+  "boostIcons": 3,
+  "traits": [
+    "ATLANTIS",
+    "CREATURE",
+    "ELITE"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "While there are 15 or fewer cards remaining in the encounter deck, Giganto's attacks gain overkill.",
+    "current": "While there are 15 or fewer cards remaining in the encounter deck, Giganto's attacks gain overkill."
+  },
+  "flavor": "\"Behold, the great whale Giganto! A monstrous creature spawned by the very poison that you have so recklessly discarded into the waters of the world!\" —Namor",
+  "abilities": [
+    {
+      "id": "x.ff-namor-dh.16.deep-constant"
+    }
+  ]
+}

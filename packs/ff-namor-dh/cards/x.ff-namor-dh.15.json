@@ -1,0 +1,36 @@
+{
+  "id": "x.ff-namor-dh.15",
+  "name": "Octopus Warrior",
+  "setCode": "ff-namor-dh",
+  "cycleId": "ff-namor-dh",
+  "collectorNumber": "7",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "minion",
+  "encounterSetIds": [
+    "ff-namor-dh-atlantean-wilds"
+  ],
+  "atk": 2,
+  "sch": 2,
+  "hp": 8,
+  "boostIcons": 2,
+  "traits": [
+    "ATLANTIS",
+    "CREATURE",
+    "ELITE"
+  ],
+  "keywords": [
+    {
+      "name": "quickstrike"
+    }
+  ],
+  "text": {
+    "printed": "Quickstrike.\nForced Response: After Octopus Warrior defeats an ally, discard the top 8 cards of the encounter deck unless there are 15 or fewer cards remaining in the encounter deck.",
+    "current": "Quickstrike.\nForced Response: After Octopus Warrior defeats an ally, discard the top 8 cards of the encounter deck unless there are 15 or fewer cards remaining in the encounter deck."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-namor-dh.15.forced-response"
+    }
+  ]
+}

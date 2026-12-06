@@ -1,0 +1,25 @@
+{
+  "id": "x.ff-namor-dh.09",
+  "name": "Wrath of the Sea",
+  "setCode": "ff-namor-dh",
+  "cycleId": "ff-namor-dh",
+  "collectorNumber": "15",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "treachery",
+  "encounterSetIds": [
+    "ff-namor-dh-namor"
+  ],
+  "boostIcons": 3,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: Discarding 1 at a time, discard a total of 2 cards (4 cards instead if Namor is Deep) from the top of the encounter deck and your hand divided as you choose. Then, your hero takes X indirect damage, where X is equal to the number of boost icons on cards discarded this way.",
+    "current": "When Revealed: Discarding 1 at a time, discard a total of 2 cards (4 cards instead if Namor is Deep) from the top of the encounter deck and your hand divided as you choose. Then, your hero takes X indirect damage, where X is equal to the number of boost icons on cards discarded this way."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-namor-dh.09.when-revealed"
+    }
+  ]
+}
