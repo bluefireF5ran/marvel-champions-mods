@@ -1,0 +1,37 @@
+{
+  "id": "x.ff-annihilus-dh.10",
+  "name": "Evolved Cognition",
+  "setCode": "ff-annihilus-dh",
+  "cycleId": "ff-annihilus-dh",
+  "collectorNumber": "10",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "attachment",
+  "encounterSetIds": [
+    "ff-annihilus-dh-annihilus"
+  ],
+  "attachesTo": {
+    "kind": "namedVillain",
+    "name": "Annihilus"
+  },
+  "statModifiers": {
+    "sch": 1
+  },
+  "boostIcons": 3,
+  "traits": [
+    "CONDITION"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Attach to Annihilus.\nForced Response: After Annihilus schemes, resolve the Cosmic Control environment's \"Special\" ability.\nHero Response: After Annihilus takes 5 or more damage from an attack, discard this card.",
+    "current": "Attach to Annihilus.\nForced Response: After Annihilus schemes, resolve the Cosmic Control environment's \"Special\" ability.\nHero Response: After Annihilus takes 5 or more damage from an attack, discard this card."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-annihilus-dh.10.forced-response"
+    },
+    {
+      "id": "x.ff-annihilus-dh.10.hero-response"
+    }
+  ]
+}

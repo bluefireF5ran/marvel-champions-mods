@@ -1,0 +1,28 @@
+{
+  "id": "x.ff-annihilus-dh.27",
+  "name": "Compromised Baxter Building",
+  "setCode": "ff-annihilus-dh",
+  "cycleId": "ff-annihilus-dh",
+  "collectorNumber": "4",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "environment",
+  "encounterSetIds": [
+    "ff-annihilus-dh-baxter-building"
+  ],
+  "boostIcons": 0,
+  "traits": [
+    "SETTING"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Forced Response: After an attachment is revealed, choose one:\n• Place 1 threat on the main scheme.\n• Place 3 threat on the main scheme and discard this card.",
+    "current": "Forced Response: After an attachment is revealed, choose one:\n• Place 1 threat on the main scheme.\n• Place 3 threat on the main scheme and discard this card."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-annihilus-dh.27.forced-response"
+    }
+  ],
+  "flavor": "The Baxter Building, home to the Fantastic Four, is being infiltrated and pillaged by villainous forces!"
+}

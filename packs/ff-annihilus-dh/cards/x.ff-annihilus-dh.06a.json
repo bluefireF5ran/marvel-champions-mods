@@ -1,0 +1,60 @@
+{
+  "id": "x.ff-annihilus-dh.06a",
+  "name": "Insectoid Ambush!",
+  "setCode": "ff-annihilus-dh",
+  "cycleId": "ff-annihilus-dh",
+  "collectorNumber": "6A/6B",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "main_scheme",
+  "encounterSetIds": [
+    "ff-annihilus-dh-annihilus"
+  ],
+  "stages": [
+    {
+      "stageNumber": 1,
+      "startingThreat": {
+        "base": 0,
+        "perPlayer": 0
+      },
+      "targetThreat": {
+        "base": 0,
+        "perPlayer": 14
+      },
+      "acceleration": {
+        "base": 0,
+        "perPlayer": 0
+      },
+      "printedX": [
+        "acceleration"
+      ],
+      "icons": [],
+      "text": {
+        "printed": "[star] X is equal to the number of villain stages remaining (including the current stage).\nHero Interrupt: When a hero uses a basic power to thwart this scheme, they may use their ATK instead of their THW.\nIf this stage is completed, the players lose the game.",
+        "current": "[star] X is equal to the number of villain stages remaining (including the current stage).\nHero Interrupt: When a hero uses a basic power to thwart this scheme, they may use their ATK instead of their THW.\nIf this stage is completed, the players lose the game."
+      },
+      "traits": [],
+      "keywords": [],
+      "abilities": [
+        {
+          "id": "x.ff-annihilus-dh.06b.acceleration-x"
+        },
+        {
+          "id": "x.ff-annihilus-dh.06b.hero-interrupt"
+        }
+      ],
+      "completionLoses": true,
+      "aSide": {
+        "text": {
+          "printed": "Contents: Annihilus (II, III, IV). (Annihilus (I, II, III, IV, V) instead for expert mode.) Annihilus and Standard encounter sets. One modular encounter set (recommended: Baxter Building).\nSetup: Attach the Cosmic Control Rod attachment to Annihilus. Advance to stage 1B.",
+          "current": "Contents: Annihilus (II, III, IV). (Annihilus (I, II, III, IV, V) instead for expert mode.) Annihilus and Standard encounter sets. One modular encounter set (recommended: Baxter Building).\nSetup: Attach the Cosmic Control Rod attachment to Annihilus. Advance to stage 1B."
+        },
+        "abilities": [
+          {
+            "id": "x.ff-annihilus-dh.06a.setup"
+          }
+        ]
+      }
+    }
+  ]
+}

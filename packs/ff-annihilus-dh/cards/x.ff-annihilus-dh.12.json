@@ -1,0 +1,36 @@
+{
+  "id": "x.ff-annihilus-dh.12",
+  "name": "Blastaar",
+  "setCode": "ff-annihilus-dh",
+  "cycleId": "ff-annihilus-dh",
+  "collectorNumber": "12",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "minion",
+  "encounterSetIds": [
+    "ff-annihilus-dh-annihilus"
+  ],
+  "atk": 3,
+  "sch": 2,
+  "hp": 7,
+  "boostIcons": 2,
+  "starIcon": true,
+  "traits": [
+    "ELITE",
+    "NEGATIVE ZONE"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Forced Response: After Blastaar enters play, summon the Cosmic Control Rod attachment and attach it to him.\n[star] Boost: Reveal this card.",
+    "current": "Forced Response: After Blastaar enters play, summon the Cosmic Control Rod attachment and attach it to him.\n[star] Boost: Reveal this card."
+  },
+  "flavor": "\"No one gives me commands!\" —Blastaar",
+  "abilities": [
+    {
+      "id": "x.ff-annihilus-dh.12.forced-response"
+    },
+    {
+      "id": "x.ff-annihilus-dh.12.boost"
+    }
+  ]
+}

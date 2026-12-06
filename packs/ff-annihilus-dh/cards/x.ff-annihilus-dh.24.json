@@ -1,0 +1,33 @@
+{
+  "id": "x.ff-annihilus-dh.24",
+  "name": "Stolen Displacer Unit",
+  "setCode": "ff-annihilus-dh",
+  "cycleId": "ff-annihilus-dh",
+  "collectorNumber": "1",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "attachment",
+  "encounterSetIds": [
+    "ff-annihilus-dh-baxter-building"
+  ],
+  "attachesTo": {
+    "kind": "villain"
+  },
+  "boostIcons": 2,
+  "traits": [
+    "TECH"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Attach to the villain.\nForced Response: After attached villain activates, discard X cards from the top of the encounter deck, where X is the number of attachments in play.\nInterrupt: When an acceleration token is placed on the main scheme, discard this card.",
+    "current": "Attach to the villain.\nForced Response: After attached villain activates, discard X cards from the top of the encounter deck, where X is the number of attachments in play.\nInterrupt: When an acceleration token is placed on the main scheme, discard this card."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-annihilus-dh.24.forced-response"
+    },
+    {
+      "id": "x.ff-annihilus-dh.24.interrupt"
+    }
+  ]
+}

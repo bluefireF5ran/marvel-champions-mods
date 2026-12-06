@@ -1,0 +1,38 @@
+{
+  "id": "x.ff-annihilus-dh.15",
+  "name": "Ravenous",
+  "setCode": "ff-annihilus-dh",
+  "cycleId": "ff-annihilus-dh",
+  "collectorNumber": "18",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "minion",
+  "encounterSetIds": [
+    "ff-annihilus-dh-annihilus"
+  ],
+  "atk": "X",
+  "sch": 2,
+  "hp": 6,
+  "statStars": [
+    "atk"
+  ],
+  "boostIcons": 3,
+  "traits": [
+    "ELITE",
+    "NEGATIVE ZONE"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "[star] Ravenous' ATK is equal to Annihilus' stage number.\nWhen Revealed: Summon a Curr minion and put it into play engaged with you.",
+    "current": "[star] Ravenous' ATK is equal to Annihilus' stage number.\nWhen Revealed: Summon a Curr minion and put it into play engaged with you."
+  },
+  "flavor": "\"It will take greater effort than this to take me down.\"",
+  "abilities": [
+    {
+      "id": "x.ff-annihilus-dh.15.constant"
+    },
+    {
+      "id": "x.ff-annihilus-dh.15.when-revealed"
+    }
+  ]
+}

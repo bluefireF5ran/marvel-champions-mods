@@ -1,0 +1,35 @@
+{
+  "id": "x.ff-annihilus-dh.29",
+  "name": "Takin' & Breakin'",
+  "setCode": "ff-annihilus-dh",
+  "cycleId": "ff-annihilus-dh",
+  "collectorNumber": "7",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "side_scheme",
+  "encounterSetIds": [
+    "ff-annihilus-dh-baxter-building"
+  ],
+  "startingThreat": {
+    "base": 0,
+    "perPlayer": 3
+  },
+  "icons": [],
+  "boostIcons": 0,
+  "starIcon": true,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Forced Response: After step 1 of the villain phase, discard cards from the top of the encounter deck until an attachment is discarded and reveal that attachment.\n[star] Boost: Reveal this card.",
+    "current": "Forced Response: After step 1 of the villain phase, discard cards from the top of the encounter deck until an attachment is discarded and reveal that attachment.\n[star] Boost: Reveal this card."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-annihilus-dh.29.forced-response"
+    },
+    {
+      "id": "x.ff-annihilus-dh.29.boost"
+    }
+  ],
+  "flavor": "The villain is taking things from the Baxter Building and breaking out!"
+}

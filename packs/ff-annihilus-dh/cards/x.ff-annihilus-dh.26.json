@@ -1,0 +1,36 @@
+{
+  "id": "x.ff-annihilus-dh.26",
+  "name": "Stolen Unstable Molecules",
+  "setCode": "ff-annihilus-dh",
+  "cycleId": "ff-annihilus-dh",
+  "collectorNumber": "3",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "attachment",
+  "encounterSetIds": [
+    "ff-annihilus-dh-baxter-building"
+  ],
+  "attachesTo": {
+    "kind": "superlative",
+    "among": "enemy",
+    "order": "highest",
+    "measure": "sch"
+  },
+  "boostIcons": 2,
+  "traits": [
+    "TECH"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Attach to the enemy with the highest SCH.\nReduce the amount of damage attached character takes from each attack by 2.\nHero Action: Give your hero a tough status card. Then, stun and confuse your hero → discard this card.",
+    "current": "Attach to the enemy with the highest SCH.\nReduce the amount of damage attached character takes from each attack by 2.\nHero Action: Give your hero a tough status card. Then, stun and confuse your hero → discard this card."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-annihilus-dh.26.constant"
+    },
+    {
+      "id": "x.ff-annihilus-dh.26.hero-action"
+    }
+  ]
+}

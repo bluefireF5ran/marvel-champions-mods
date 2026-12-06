@@ -1,0 +1,40 @@
+{
+  "id": "x.ff-annihilus-dh.28",
+  "name": "Hacked Security Drone",
+  "setCode": "ff-annihilus-dh",
+  "cycleId": "ff-annihilus-dh",
+  "collectorNumber": "5-6",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "minion",
+  "encounterSetIds": [
+    "ff-annihilus-dh-baxter-building"
+  ],
+  "atk": 4,
+  "sch": null,
+  "hp": 4,
+  "statStars": [
+    "atk"
+  ],
+  "boostIcons": 1,
+  "traits": [
+    "BAXTER BUILDING",
+    "ROBOT"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Hacked Security Drone cannot defend.\nWhen Revealed: Name 2 card types, then discard the top 4 cards of your deck. If each of the named types are discarded this way, put Hacked Security Drone into play as an ally under your control.\n[star] Forced Response: After Hacked Security Drone attacks, discard it.",
+    "current": "Hacked Security Drone cannot defend.\nWhen Revealed: Name 2 card types, then discard the top 4 cards of your deck. If each of the named types are discarded this way, put Hacked Security Drone into play as an ally under your control.\n[star] Forced Response: After Hacked Security Drone attacks, discard it."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-annihilus-dh.28.constant"
+    },
+    {
+      "id": "x.ff-annihilus-dh.28.when-revealed"
+    },
+    {
+      "id": "x.ff-annihilus-dh.28.forced-response"
+    }
+  ]
+}

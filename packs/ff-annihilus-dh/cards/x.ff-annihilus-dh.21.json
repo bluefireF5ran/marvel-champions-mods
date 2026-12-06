@@ -1,0 +1,29 @@
+{
+  "id": "x.ff-annihilus-dh.21",
+  "name": "Muster Forces",
+  "setCode": "ff-annihilus-dh",
+  "cycleId": "ff-annihilus-dh",
+  "collectorNumber": "27-28",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "treachery",
+  "encounterSetIds": [
+    "ff-annihilus-dh-annihilus"
+  ],
+  "boostIcons": 1,
+  "starIcon": true,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: Resolve the Cosmic Control environment's \"Special\" ability. Then, place 1 threat on the main scheme for each facedown encounter card in play.\n[star] Boost: Resolve the Cosmic Control environment's \"Special\" ability.",
+    "current": "When Revealed: Resolve the Cosmic Control environment's \"Special\" ability. Then, place 1 threat on the main scheme for each facedown encounter card in play.\n[star] Boost: Resolve the Cosmic Control environment's \"Special\" ability."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-annihilus-dh.21.when-revealed"
+    },
+    {
+      "id": "x.ff-annihilus-dh.21.boost"
+    }
+  ]
+}

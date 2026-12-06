@@ -1,0 +1,40 @@
+{
+  "id": "x.ff-annihilus-dh.13",
+  "name": "Curr",
+  "setCode": "ff-annihilus-dh",
+  "cycleId": "ff-annihilus-dh",
+  "collectorNumber": "13-16",
+  "quantityInSet": 4,
+  "unique": false,
+  "type": "minion",
+  "encounterSetIds": [
+    "ff-annihilus-dh-annihilus"
+  ],
+  "atk": 1,
+  "sch": 0,
+  "hp": 1,
+  "boostIcons": 1,
+  "starIcon": true,
+  "traits": [
+    "NEGATIVE ZONE"
+  ],
+  "keywords": [
+    {
+      "name": "incite",
+      "value": 1
+    },
+    {
+      "name": "toughness"
+    }
+  ],
+  "text": {
+    "printed": "Incite 1. Toughness.\n[star] Boost: Give Annihilus a tough status card.",
+    "current": "Incite 1. Toughness.\n[star] Boost: Give Annihilus a tough status card."
+  },
+  "flavor": "Conduits of the Opposing Force, Currs attach to Seekers with glowing umbilical cords.",
+  "abilities": [
+    {
+      "id": "x.ff-annihilus-dh.13.boost"
+    }
+  ]
+}

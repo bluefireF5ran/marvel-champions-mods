@@ -1,0 +1,34 @@
+{
+  "id": "x.ff-annihilus-dh.11",
+  "name": "Admiral Salo",
+  "setCode": "ff-annihilus-dh",
+  "cycleId": "ff-annihilus-dh",
+  "collectorNumber": "11",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "minion",
+  "encounterSetIds": [
+    "ff-annihilus-dh-annihilus"
+  ],
+  "atk": 1,
+  "sch": 4,
+  "hp": 1,
+  "statStars": [
+    "hp"
+  ],
+  "boostIcons": 2,
+  "traits": [
+    "NEGATIVE ZONE"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "[star] Admiral Salo's starting hit points are equal to Annihilus' stage number.",
+    "current": "[star] Admiral Salo's starting hit points are equal to Annihilus' stage number."
+  },
+  "flavor": "Admiral of the Harvester of Sorrows, Salo is responsible for the genocide of more than two entire star systems.",
+  "abilities": [
+    {
+      "id": "x.ff-annihilus-dh.11.constant"
+    }
+  ]
+}

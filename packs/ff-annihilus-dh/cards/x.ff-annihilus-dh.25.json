@@ -1,0 +1,31 @@
+{
+  "id": "x.ff-annihilus-dh.25",
+  "name": "Stolen Proto Spectrolyzer",
+  "setCode": "ff-annihilus-dh",
+  "cycleId": "ff-annihilus-dh",
+  "collectorNumber": "2",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "attachment",
+  "encounterSetIds": [
+    "ff-annihilus-dh-baxter-building"
+  ],
+  "attachesTo": {
+    "kind": "villain"
+  },
+  "boostIcons": 3,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "Attach to the villain.\nForced Interrupt: When the villain activates, give it 1 additional boost card. Then, look at each of the villain's facedown boost cards and discard the card with the fewest boost icons.\nHero Interrupt: When attached villain would take 4 or more damage from a single attack, discard this card instead.",
+    "current": "Attach to the villain.\nForced Interrupt: When the villain activates, give it 1 additional boost card. Then, look at each of the villain's facedown boost cards and discard the card with the fewest boost icons.\nHero Interrupt: When attached villain would take 4 or more damage from a single attack, discard this card instead."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-annihilus-dh.25.forced-interrupt"
+    },
+    {
+      "id": "x.ff-annihilus-dh.25.hero-interrupt"
+    }
+  ]
+}

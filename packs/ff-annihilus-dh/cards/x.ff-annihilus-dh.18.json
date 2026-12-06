@@ -1,0 +1,37 @@
+{
+  "id": "x.ff-annihilus-dh.18",
+  "name": "Evolved Tactics",
+  "setCode": "ff-annihilus-dh",
+  "cycleId": "ff-annihilus-dh",
+  "collectorNumber": "22",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "side_scheme",
+  "encounterSetIds": [
+    "ff-annihilus-dh-annihilus"
+  ],
+  "startingThreat": {
+    "base": 1,
+    "perPlayer": 0
+  },
+  "icons": [],
+  "boostIcons": 0,
+  "starIcon": true,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "While the Cosmic Control Rod is attached to Annihilus, he gets +1 SCH.\nWhen Revealed: Place X[per_hero] additional threat here, where X is Annihilus' stage number.\n[star] Boost: This card gains boost icons equal to Annihilus' stage number.",
+    "current": "While the Cosmic Control Rod is attached to Annihilus, he gets +1 SCH.\nWhen Revealed: Place X[per_hero] additional threat here, where X is Annihilus' stage number.\n[star] Boost: This card gains boost icons equal to Annihilus' stage number."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-annihilus-dh.18.constant"
+    },
+    {
+      "id": "x.ff-annihilus-dh.18.when-revealed"
+    },
+    {
+      "id": "x.ff-annihilus-dh.18.boost"
+    }
+  ]
+}

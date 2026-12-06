@@ -1,0 +1,26 @@
+{
+  "id": "x.ff-annihilus-dh.20",
+  "name": "Desperate Regeneration",
+  "setCode": "ff-annihilus-dh",
+  "cycleId": "ff-annihilus-dh",
+  "collectorNumber": "24-26",
+  "quantityInSet": 3,
+  "unique": false,
+  "type": "treachery",
+  "encounterSetIds": [
+    "ff-annihilus-dh-annihilus"
+  ],
+  "boostIcons": 2,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: Heal X damage from Annihilus, where X is his stage number. If 2 or less damage was healed this way, resolve the Cosmic Control environment's \"Special\" ability.",
+    "current": "When Revealed: Heal X damage from Annihilus, where X is his stage number. If 2 or less damage was healed this way, resolve the Cosmic Control environment's \"Special\" ability."
+  },
+  "flavor": "\"I cannot die! Nothing ssstopss Annihilusss!\" —Annihilus",
+  "abilities": [
+    {
+      "id": "x.ff-annihilus-dh.20.when-revealed"
+    }
+  ]
+}

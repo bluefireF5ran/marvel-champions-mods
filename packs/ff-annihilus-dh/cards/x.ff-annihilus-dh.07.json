@@ -1,0 +1,36 @@
+{
+  "id": "x.ff-annihilus-dh.07",
+  "name": "Cosmic Control Rod",
+  "setCode": "ff-annihilus-dh",
+  "cycleId": "ff-annihilus-dh",
+  "collectorNumber": "7",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "attachment",
+  "encounterSetIds": [
+    "ff-annihilus-dh-annihilus"
+  ],
+  "statModifiers": {
+    "atk": 1
+  },
+  "boostIcons": 1,
+  "traits": [
+    "ARTIFACT",
+    "TECH",
+    "WEAPON"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Attached enemy gains stalwart.\nForced Interrupt: When any amount of damage would be dealt to the attached enemy, place it here instead. Then, if there is at least 2 damage here, set this card aside, out of play.",
+    "current": "Attached enemy gains stalwart.\nForced Interrupt: When any amount of damage would be dealt to the attached enemy, place it here instead. Then, if there is at least 2 damage here, set this card aside, out of play."
+  },
+  "flavor": "The key to Annihilus' immortality and power.",
+  "abilities": [
+    {
+      "id": "x.ff-annihilus-dh.07.stalwart-constant"
+    },
+    {
+      "id": "x.ff-annihilus-dh.07.forced-interrupt"
+    }
+  ]
+}

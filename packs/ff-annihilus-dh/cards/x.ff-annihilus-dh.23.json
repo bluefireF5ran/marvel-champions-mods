@@ -1,0 +1,35 @@
+{
+  "id": "x.ff-annihilus-dh.23",
+  "name": "The Omega Room",
+  "setCode": "ff-annihilus-dh",
+  "cycleId": "ff-annihilus-dh",
+  "collectorNumber": "32",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "environment",
+  "encounterSetIds": [
+    "ff-annihilus-dh-annihilus"
+  ],
+  "boostIcons": 0,
+  "traits": [
+    "LOCATION"
+  ],
+  "keywords": [
+    {
+      "name": "permanent"
+    },
+    {
+      "name": "setup"
+    }
+  ],
+  "text": {
+    "printed": "Permanent. Setup.\nInterrupt: When Annihilus initiates an activation against you, choose any number of facedown encounter cards in front of you to keep or give to him as facedown boost cards.",
+    "current": "Permanent. Setup.\nInterrupt: When Annihilus initiates an activation against you, choose any number of facedown encounter cards in front of you to keep or give to him as facedown boost cards."
+  },
+  "flavor": "\"We upgraded our panic floor.\" —Reed Richards",
+  "abilities": [
+    {
+      "id": "x.ff-annihilus-dh.23.interrupt"
+    }
+  ]
+}

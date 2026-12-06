@@ -1,0 +1,30 @@
+{
+  "id": "ff-annihilus-dh-annihilus",
+  "name": "Annihilus",
+  "packCode": "ff-annihilus-dh",
+  "villainCardId": "x.ff-annihilus-dh.01",
+  "mainSchemeCardId": "x.ff-annihilus-dh.06a",
+  "encounterSetIds": [
+    "ff-annihilus-dh-annihilus"
+  ],
+  "recommendedModularSetIds": [
+    "ff-annihilus-dh-baxter-building"
+  ],
+  "standardEncounterSetIds": [
+    "standard"
+  ],
+  "expertEncounterSetIds": [
+    "expert"
+  ],
+  "villainStages": {
+    "standard": [
+      2,
+      4
+    ],
+    "expert": [
+      1,
+      5
+    ]
+  },
+  "modularSetCount": 1
+}

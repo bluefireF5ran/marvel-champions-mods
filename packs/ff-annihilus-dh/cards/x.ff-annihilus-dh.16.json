@@ -1,0 +1,34 @@
+{
+  "id": "x.ff-annihilus-dh.16",
+  "name": "Seeker",
+  "setCode": "ff-annihilus-dh",
+  "cycleId": "ff-annihilus-dh",
+  "collectorNumber": "19-20",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "minion",
+  "encounterSetIds": [
+    "ff-annihilus-dh-annihilus"
+  ],
+  "atk": 2,
+  "sch": 1,
+  "hp": 4,
+  "boostIcons": 2,
+  "traits": [
+    "NEGATIVE ZONE"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Seeker cannot be defeated while a Curr minion is in play.\nWhen Revealed: Summon a Curr minion and put it into play engaged with you.",
+    "current": "Seeker cannot be defeated while a Curr minion is in play.\nWhen Revealed: Summon a Curr minion and put it into play engaged with you."
+  },
+  "flavor": "\"I don't suppose you'll just surrender.\" —Ravenous",
+  "abilities": [
+    {
+      "id": "x.ff-annihilus-dh.16.constant"
+    },
+    {
+      "id": "x.ff-annihilus-dh.16.when-revealed"
+    }
+  ]
+}

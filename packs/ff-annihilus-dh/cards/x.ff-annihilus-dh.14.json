@@ -1,0 +1,43 @@
+{
+  "id": "x.ff-annihilus-dh.14",
+  "name": "Eradica",
+  "setCode": "ff-annihilus-dh",
+  "cycleId": "ff-annihilus-dh",
+  "collectorNumber": "17",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "minion",
+  "encounterSetIds": [
+    "ff-annihilus-dh-annihilus"
+  ],
+  "atk": 0,
+  "sch": 2,
+  "hp": 3,
+  "boostIcons": 0,
+  "starIcon": true,
+  "traits": [
+    "NEGATIVE ZONE",
+    "QUEEN"
+  ],
+  "keywords": [
+    {
+      "name": "guard"
+    },
+    {
+      "name": "patrol"
+    }
+  ],
+  "text": {
+    "printed": "Guard. Patrol.\nWhen Defeated: Resolve the Cosmic Control environment's \"Special\" ability.\n[star] Boost: Reveal this card.",
+    "current": "Guard. Patrol.\nWhen Defeated: Resolve the Cosmic Control environment's \"Special\" ability.\n[star] Boost: Reveal this card."
+  },
+  "flavor": "Self-proclaimed most-beloved queen of Annihilus.",
+  "abilities": [
+    {
+      "id": "x.ff-annihilus-dh.14.when-defeated"
+    },
+    {
+      "id": "x.ff-annihilus-dh.14.boost"
+    }
+  ]
+}

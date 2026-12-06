@@ -1,0 +1,35 @@
+{
+  "id": "x.ff-annihilus-dh.08",
+  "name": "Cosmic Control",
+  "setCode": "ff-annihilus-dh",
+  "cycleId": "ff-annihilus-dh",
+  "collectorNumber": "8",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "environment",
+  "encounterSetIds": [
+    "ff-annihilus-dh-annihilus"
+  ],
+  "boostIcons": 0,
+  "traits": [
+    "CONDITION"
+  ],
+  "keywords": [
+    {
+      "name": "permanent"
+    },
+    {
+      "name": "setup"
+    }
+  ],
+  "text": {
+    "printed": "Permanent. Setup.\nSpecial: Summon The Cosmic Control Rod attachment and attach it to Annihilus. If it is already attached to him, deal each player in hero form a facedown encounter card.",
+    "current": "Permanent. Setup.\nSpecial: Summon The Cosmic Control Rod attachment and attach it to Annihilus. If it is already attached to him, deal each player in hero form a facedown encounter card."
+  },
+  "flavor": "\"Sssssssummon the horde.\" —Annihilus",
+  "abilities": [
+    {
+      "id": "x.ff-annihilus-dh.08.special"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "x.ff-annihilus-dh.22",
+  "name": "Opposing Force",
+  "setCode": "ff-annihilus-dh",
+  "cycleId": "ff-annihilus-dh",
+  "collectorNumber": "29-31",
+  "quantityInSet": 3,
+  "unique": false,
+  "type": "treachery",
+  "encounterSetIds": [
+    "ff-annihilus-dh-annihilus"
+  ],
+  "boostIcons": 2,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: Choose X of the following, where X is Annihilus' stage number (you may choose the same option more than once):\n• Take 2 indirect damage.\n• Place 1[per_hero] threat on the main scheme.\n• Spend 1 resource.",
+    "current": "When Revealed: Choose X of the following, where X is Annihilus' stage number (you may choose the same option more than once):\n• Take 2 indirect damage.\n• Place 1[per_hero] threat on the main scheme.\n• Spend 1 resource."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-annihilus-dh.22.when-revealed"
+    }
+  ]
+}

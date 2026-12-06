@@ -1,0 +1,39 @@
+{
+  "id": "x.ff-annihilus-dh.09",
+  "name": "Evolved Carapace",
+  "setCode": "ff-annihilus-dh",
+  "cycleId": "ff-annihilus-dh",
+  "collectorNumber": "9",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "attachment",
+  "encounterSetIds": [
+    "ff-annihilus-dh-annihilus"
+  ],
+  "attachesTo": {
+    "kind": "namedVillain",
+    "name": "Annihilus"
+  },
+  "statModifiers": {
+    "atk": 1,
+    "hp": 8
+  },
+  "boostIcons": 3,
+  "traits": [
+    "ARMOR"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Attach to Annihilus.\nAnnihilus gets +8 hit points and gains steady.\nHero Response: After Annihilus is stunned or confused, discard this card.",
+    "current": "Attach to Annihilus.\nAnnihilus gets +8 hit points and gains steady.\nHero Response: After Annihilus is stunned or confused, discard this card."
+  },
+  "flavor": "\"Yessss. Thisss will do.\" —Annihilus",
+  "abilities": [
+    {
+      "id": "x.ff-annihilus-dh.09.constant"
+    },
+    {
+      "id": "x.ff-annihilus-dh.09.hero-response"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "id": "x.ff-annihilus-dh.01",
+  "name": "Annihilus",
+  "setCode": "ff-annihilus-dh",
+  "cycleId": "ff-annihilus-dh",
+  "collectorNumber": "1/2/3/4/5",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "villain",
+  "encounterSetIds": [
+    "ff-annihilus-dh-annihilus"
+  ],
+  "sides": [
+    {
+      "side": "A",
+      "name": "Annihilus",
+      "stages": [
+        {
+          "stageNumber": 1,
+          "hp": {
+            "base": 0,
+            "perPlayer": 4
+          },
+          "atk": 0,
+          "sch": 2,
+          "text": {
+            "printed": "When Revealed: Resolve the Cosmic Control environment's \"Special\" ability.\nForced Interrupt: When the player phase begins, if Annihilus has the Cosmic Control Rod attached, place 2[per_hero] threat on the main scheme.",
+            "current": "When Revealed: Resolve the Cosmic Control environment's \"Special\" ability.\nForced Interrupt: When the player phase begins, if Annihilus has the Cosmic Control Rod attached, place 2[per_hero] threat on the main scheme."
+          },
+          "traits": [
+            "INSECTOID",
+            "NEGATIVE ZONE"
+          ],
+          "keywords": [],
+          "abilities": [
+            {
+              "id": "x.ff-annihilus-dh.01.special-when-revealed-i"
+            },
+            {
+              "id": "x.ff-annihilus-dh.01.forced-interrupt-i"
+            }
+          ]
+        },
+        {
+          "stageNumber": 2,
+          "hp": {
+            "base": 0,
+            "perPlayer": 8
+          },
+          "atk": 1,
+          "sch": 2,
+          "text": {
+            "printed": "When Revealed: Deal 1 damage to each friendly character. Then, resolve the Cosmic Control environment's \"Special\" ability.\nWhen Defeated: Deal each player a facedown encounter card.",
+            "current": "When Revealed: Deal 1 damage to each friendly character. Then, resolve the Cosmic Control environment's \"Special\" ability.\nWhen Defeated: Deal each player a facedown encounter card."
+          },
+          "traits": [
+            "INSECTOID",
+            "NEGATIVE ZONE"
+          ],
+          "keywords": [],
+          "abilities": [
+            {
+              "id": "x.ff-annihilus-dh.01.when-revealed-ii"
+            },
+            {
+              "id": "x.ff-annihilus-dh.01.when-defeated-ii"
+            }
+          ]
+        },
+        {
+          "stageNumber": 3,
+          "hp": {
+            "base": 0,
+            "perPlayer": 11
+          },
+          "atk": 1,
+          "sch": 2,
+          "text": {
+            "printed": "When Revealed: Resolve the Cosmic Control environment's \"Special\" ability.\n[star] Forced Response: After Annihilus deals any amount of damage to a hero, he heals for that amount.",
+            "current": "When Revealed: Resolve the Cosmic Control environment's \"Special\" ability.\n[star] Forced Response: After Annihilus deals any amount of damage to a hero, he heals for that amount."
+          },
+          "traits": [
+            "INSECTOID",
+            "NEGATIVE ZONE"
+          ],
+          "keywords": [],
+          "abilities": [
+            {
+              "id": "x.ff-annihilus-dh.01.special-when-revealed-iii"
+            },
+            {
+              "id": "x.ff-annihilus-dh.01.forced-response-iii"
+            }
+          ],
+          "statStars": [
+            "atk"
+          ]
+        },
+        {
+          "stageNumber": 4,
+          "hp": {
+            "base": 0,
+            "perPlayer": 14
+          },
+          "atk": 2,
+          "sch": 2,
+          "text": {
+            "printed": "Retaliate 1.\nWhen Revealed: Resolve the Cosmic Control environment's \"Special\" ability.",
+            "current": "Retaliate 1.\nWhen Revealed: Resolve the Cosmic Control environment's \"Special\" ability."
+          },
+          "traits": [
+            "INSECTOID",
+            "NEGATIVE ZONE"
+          ],
+          "keywords": [
+            {
+              "name": "retaliate",
+              "value": 1
+            }
+          ],
+          "abilities": [
+            {
+              "id": "x.ff-annihilus-dh.01.special-when-revealed-iv"
+            }
+          ]
+        },
+        {
+          "stageNumber": 5,
+          "hp": {
+            "base": 0,
+            "perPlayer": 6
+          },
+          "atk": 3,
+          "sch": 3,
+          "text": {
+            "printed": "When Revealed: Resolve the Cosmic Control environment's \"Special\" ability.\nForced Response: After you deal damage to Annihilus, choose to either place 1 threat on the main scheme or take 2 damage.",
+            "current": "When Revealed: Resolve the Cosmic Control environment's \"Special\" ability.\nForced Response: After you deal damage to Annihilus, choose to either place 1 threat on the main scheme or take 2 damage."
+          },
+          "traits": [
+            "INSECTOID",
+            "NEGATIVE ZONE"
+          ],
+          "keywords": [],
+          "abilities": [
+            {
+              "id": "x.ff-annihilus-dh.01.special-when-revealed-v"
+            },
+            {
+              "id": "x.ff-annihilus-dh.01.forced-response-v"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

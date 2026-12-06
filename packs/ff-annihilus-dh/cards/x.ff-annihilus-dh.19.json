@@ -1,0 +1,35 @@
+{
+  "id": "x.ff-annihilus-dh.19",
+  "name": "Self-Preservation",
+  "setCode": "ff-annihilus-dh",
+  "cycleId": "ff-annihilus-dh",
+  "collectorNumber": "23",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "side_scheme",
+  "encounterSetIds": [
+    "ff-annihilus-dh-annihilus"
+  ],
+  "startingThreat": {
+    "base": 0,
+    "perPlayer": 3
+  },
+  "icons": [
+    "hazard"
+  ],
+  "boostIcons": 3,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: Resolve the Cosmic Control environment's \"Special\" ability.\nWhen Defeated: Resolve the Cosmic Control environment's \"Special\" ability.\n[hazard]",
+    "current": "When Revealed: Resolve the Cosmic Control environment's \"Special\" ability.\nWhen Defeated: Resolve the Cosmic Control environment's \"Special\" ability.\n[hazard]"
+  },
+  "abilities": [
+    {
+      "id": "x.ff-annihilus-dh.19.when-revealed"
+    },
+    {
+      "id": "x.ff-annihilus-dh.19.when-defeated"
+    }
+  ]
+}
