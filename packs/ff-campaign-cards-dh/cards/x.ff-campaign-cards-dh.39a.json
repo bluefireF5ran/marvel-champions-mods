@@ -1,0 +1,31 @@
+{
+  "id": "x.ff-campaign-cards-dh.39a",
+  "name": "Fix H.E.R.B.I.E.",
+  "setCode": "ff-campaign-cards-dh",
+  "cycleId": "ff-campaign-cards-dh",
+  "collectorNumber": "39A",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "obligation",
+  "encounterSetIds": [],
+  "boostIcons": 0,
+  "schemeIcons": [
+    "hazard"
+  ],
+  "traits": [],
+  "keywords": [],
+  "otherFaceId": "x.ff-campaign-cards-dh.39b",
+  "text": {
+    "printed": "Action: Attach a card from your hand here.\nForced Interrupt: When there are at least 1[per_hero] upgrade and 1[per_hero] ally cards attached here with a combined resource cost of 4[per_hero] or more, flip this card.",
+    "current": "Action: Attach a card from your hand here.\nForced Interrupt: When there are at least 1[per_hero] upgrade and 1[per_hero] ally cards attached here with a combined resource cost of 4[per_hero] or more, flip this card."
+  },
+  "flavor": "\"Our robo-pal's spazzing out. Let's grab help.\" —Ben",
+  "abilities": [
+    {
+      "id": "x.ff-campaign-cards-dh.39a.fix-herbie-action"
+    },
+    {
+      "id": "x.ff-campaign-cards-dh.39a.fix-herbie-forced-interrupt"
+    }
+  ]
+}

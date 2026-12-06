@@ -1,0 +1,37 @@
+{
+  "id": "x.ff-campaign-cards-dh.31",
+  "name": "Mik",
+  "setCode": "ff-campaign-cards-dh",
+  "cycleId": "ff-campaign-cards-dh",
+  "collectorNumber": "20",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "support",
+  "aspect": "justice",
+  "deckLimit": 1,
+  "cost": 0,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [
+    "MOLOID"
+  ],
+  "keywords": [
+    {
+      "name": "setup"
+    }
+  ],
+  "text": {
+    "printed": "Setup.\nResource: Discard Mik → generate a [wild] resource (generate [mental] [wild] resources instead if paying for a Justice (yellow) or Determination (purple) card.)",
+    "current": "Setup.\nResource: Discard Mik → generate a [wild] resource (generate [mental] [wild] resources instead if paying for a Justice (yellow) or Determination (purple) card.)"
+  },
+  "flavor": "\"Our compass is curiosity. Destination: infinite.\"",
+  "abilities": [
+    {
+      "id": "x.ff-campaign-cards-dh.31.mik-resource"
+    },
+    {
+      "id": "x.ff-campaign-cards-dh.31.mik-resource-justice"
+    }
+  ]
+}

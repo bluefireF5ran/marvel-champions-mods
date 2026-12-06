@@ -1,0 +1,31 @@
+{
+  "id": "x.ff-campaign-cards-dh.37a",
+  "name": "Find Invisible Components",
+  "setCode": "ff-campaign-cards-dh",
+  "cycleId": "ff-campaign-cards-dh",
+  "collectorNumber": "37A",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "obligation",
+  "encounterSetIds": [],
+  "boostIcons": 0,
+  "schemeIcons": [
+    "acceleration"
+  ],
+  "traits": [],
+  "keywords": [],
+  "otherFaceId": "x.ff-campaign-cards-dh.37b",
+  "text": {
+    "printed": "Alter-Ego Response: After you spend X [mental] resources on an upgrade, place X item counters here.\nForced Response: After 5[per_hero] item counters have been placed here, flip this card.",
+    "current": "Alter-Ego Response: After you spend X [mental] resources on an upgrade, place X item counters here.\nForced Response: After 5[per_hero] item counters have been placed here, flip this card."
+  },
+  "flavor": "\"Super-Skrull hid our gear, but I can restore it.\" —Sue",
+  "abilities": [
+    {
+      "id": "x.ff-campaign-cards-dh.37a.find-invisible-components-response"
+    },
+    {
+      "id": "x.ff-campaign-cards-dh.37a.find-invisible-components-forced-response"
+    }
+  ]
+}

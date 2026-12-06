@@ -1,0 +1,33 @@
+{
+  "id": "x.ff-campaign-cards-dh.36b",
+  "name": "Omega Room",
+  "setCode": "ff-campaign-cards-dh",
+  "cycleId": "ff-campaign-cards-dh",
+  "collectorNumber": "36B",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "support",
+  "aspect": "basic",
+  "deckLimit": 1,
+  "cost": 0,
+  "specialCost": "dash",
+  "resourceIcons": {},
+  "traits": [
+    "LOCATION"
+  ],
+  "keywords": [
+    {
+      "name": "permanent"
+    }
+  ],
+  "otherFaceId": "x.ff-campaign-cards-dh.36a",
+  "text": {
+    "printed": "Permanent.\nInterrupt: When the villain activates against you while you have a facedown encounter card in front of you, exhaust Omega Room → give a facedown encounter card to the villain as a facedown boost card for this activation. Ready your identity.",
+    "current": "Permanent.\nInterrupt: When the villain activates against you while you have a facedown encounter card in front of you, exhaust Omega Room → give a facedown encounter card to the villain as a facedown boost card for this activation. Ready your identity."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-campaign-cards-dh.36b.omega-room-interrupt"
+    }
+  ]
+}

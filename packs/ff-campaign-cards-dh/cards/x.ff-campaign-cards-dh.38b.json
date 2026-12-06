@@ -1,0 +1,34 @@
+{
+  "id": "x.ff-campaign-cards-dh.38b",
+  "name": "Enhanced Security",
+  "setCode": "ff-campaign-cards-dh",
+  "cycleId": "ff-campaign-cards-dh",
+  "collectorNumber": "38B",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "upgrade",
+  "aspect": "basic",
+  "deckLimit": 1,
+  "cost": 0,
+  "specialCost": "dash",
+  "resourceIcons": {},
+  "traits": [
+    "TECH"
+  ],
+  "keywords": [
+    {
+      "name": "permanent"
+    }
+  ],
+  "otherFaceId": "x.ff-campaign-cards-dh.38a",
+  "text": {
+    "printed": "Permanent.\nFirst Player Action: Exhaust Enhanced Security → Choose a player to engage a minion. Each minion engaged with that player gets -1 SCH until the end of the round.",
+    "current": "Permanent.\nFirst Player Action: Exhaust Enhanced Security → Choose a player to engage a minion. Each minion engaged with that player gets -1 SCH until the end of the round."
+  },
+  "flavor": "\"Now we've got their number!\" —Reed",
+  "abilities": [
+    {
+      "id": "x.ff-campaign-cards-dh.38b.enhanced-security-action"
+    }
+  ]
+}

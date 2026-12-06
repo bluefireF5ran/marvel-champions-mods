@@ -1,0 +1,38 @@
+{
+  "id": "x.ff-campaign-cards-dh.40",
+  "name": "Franklin Richards",
+  "setCode": "ff-campaign-cards-dh",
+  "cycleId": "ff-campaign-cards-dh",
+  "collectorNumber": "40",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "ally",
+  "aspect": "basic",
+  "deckLimit": 1,
+  "cost": 0,
+  "resourceIcons": {},
+  "atk": 2,
+  "thw": 2,
+  "hp": 3,
+  "consequentialDamage": {
+    "attack": 1,
+    "thwart": 1
+  },
+  "traits": [
+    "FANTASTIC FOUR"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Franklin Richards cannot defend.\nResource: Discard Franklin Richards → generate [mental] [wild] resources.",
+    "current": "Franklin Richards cannot defend.\nResource: Discard Franklin Richards → generate [mental] [wild] resources."
+  },
+  "flavor": "\"I told 'ya they'd be back! My mom and dad always find a way!\"",
+  "abilities": [
+    {
+      "id": "x.ff-campaign-cards-dh.40.franklin-richards-constant"
+    },
+    {
+      "id": "x.ff-campaign-cards-dh.40.franklin-richards-resource"
+    }
+  ]
+}

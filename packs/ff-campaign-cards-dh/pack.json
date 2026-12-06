@@ -1,0 +1,46 @@
+{
+  "id": "ff-campaign-cards-dh",
+  "version": "0.1.0",
+  "kind": "player-cards",
+  "name": "FF Campaign: campaign cards",
+  "authors": [
+    "DesignHacker"
+  ],
+  "description": "The Fantastic Four campaign's own cards, which the campaign hands to the players.\nThe four Moloid supports (Korr, Mik, Tong, Turg), the Namor ally, the Cosmic Control Rod upgrade, the four double-sided Super-Skrull obligations (Extinguish Fires / Omega Room, Find Invisible Components / Enhanced Equipment, Repair Security System / Enhanced Security, Fix H.E.R.B.I.E. / H.E.R.B.I.E. Mk. II) and the Franklin Richards ally (cards 30-40 of DesignHacker's FF campaign set). The FF basic and aspect cards (1-29) are in ff-player-cards-dh. 11 cards, 15 faces. English and Spanish.",
+  "tags": [
+    "Fantastic Four",
+    "Campaign",
+    "Player cards"
+  ],
+  "unlock": "open",
+  "cover": "cover.webp",
+  "license": "Fan-made, non-commercial; see CREDITS.md",
+  "requires": {
+    "app": ">=0.54.0",
+    "packs": []
+  },
+  "languages": {
+    "base": "en",
+    "available": [
+      "en",
+      "es"
+    ],
+    "text": "en"
+  },
+  "permission": {
+    "status": "granted",
+    "by": "DesignHacker",
+    "date": "2026-11-03",
+    "evidence": "Green light for all of DesignHacker's content, sealed sets included, recorded by the project owner on 2026-11-03; DesignHacker's Discord DM of 2026-11-04 (Night Thrasher, the first of his packs): \"No problem! Thank you for YOURS!\". His sealed sets change only through his own errata: our text changes are listed in _handoff/RULINGS_REVIEW.md.",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "scope": "inclusion and translation: the Spanish edition is ours (owner's green light, 2026-11-03)",
+    "note": "No message specific to the Fantastic Four cycle was exchanged; the grant covers all his content."
+  },
+  "templateCredit": "Hitch",
+  "translators": {
+    "es": "Francisco Merchán"
+  }
+}

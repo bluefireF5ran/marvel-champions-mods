@@ -1,0 +1,33 @@
+{
+  "id": "x.ff-campaign-cards-dh.35",
+  "name": "Cosmic Control Rod",
+  "setCode": "ff-campaign-cards-dh",
+  "cycleId": "ff-campaign-cards-dh",
+  "collectorNumber": "35",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "upgrade",
+  "aspect": "basic",
+  "deckLimit": 1,
+  "cost": 0,
+  "specialCost": "dash",
+  "resourceIcons": {},
+  "traits": [],
+  "keywords": [
+    {
+      "name": "permanent"
+    },
+    {
+      "name": "setup"
+    }
+  ],
+  "text": {
+    "printed": "Permanent. Setup.\nFirst Player Action: Exhaust Cosmic Control Rod → choose one:\n• Remove 1 card in your discard pile from the game.\n• Your hero gets +1 THW and +1 ATK until the end of the round.\n• Draw 1 card.",
+    "current": "Permanent. Setup.\nFirst Player Action: Exhaust Cosmic Control Rod → choose one:\n• Remove 1 card in your discard pile from the game.\n• Your hero gets +1 THW and +1 ATK until the end of the round.\n• Draw 1 card."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-campaign-cards-dh.35.cosmic-control-rod-action"
+    }
+  ]
+}

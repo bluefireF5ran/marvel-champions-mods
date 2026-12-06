@@ -1,0 +1,37 @@
+{
+  "id": "x.ff-campaign-cards-dh.33",
+  "name": "Turg",
+  "setCode": "ff-campaign-cards-dh",
+  "cycleId": "ff-campaign-cards-dh",
+  "collectorNumber": "22",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "support",
+  "aspect": "leadership",
+  "deckLimit": 1,
+  "cost": 0,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [
+    "MOLOID"
+  ],
+  "keywords": [
+    {
+      "name": "setup"
+    }
+  ],
+  "text": {
+    "printed": "Setup.\nResource: Discard Turg → generate a [wild] resource (generate [mental] [wild] resources instead if paying for a Leadership (blue) or Determination (purple) card.)",
+    "current": "Setup.\nResource: Discard Turg → generate a [wild] resource (generate [mental] [wild] resources instead if paying for a Leadership (blue) or Determination (purple) card.)"
+  },
+  "flavor": "\"Together, we will be succeeding!\"",
+  "abilities": [
+    {
+      "id": "x.ff-campaign-cards-dh.33.turg-resource"
+    },
+    {
+      "id": "x.ff-campaign-cards-dh.33.turg-resource-leadership"
+    }
+  ]
+}

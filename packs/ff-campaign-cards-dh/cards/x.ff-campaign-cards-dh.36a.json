@@ -1,0 +1,43 @@
+{
+  "id": "x.ff-campaign-cards-dh.36a",
+  "name": "Extinguish Fires",
+  "setCode": "ff-campaign-cards-dh",
+  "cycleId": "ff-campaign-cards-dh",
+  "collectorNumber": "36A",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "obligation",
+  "encounterSetIds": [],
+  "boostIcons": 0,
+  "schemeIcons": [
+    "crisis"
+  ],
+  "traits": [],
+  "keywords": [
+    {
+      "name": "hinder",
+      "value": 0,
+      "perPlayer": 4
+    },
+    {
+      "name": "permanent"
+    }
+  ],
+  "otherFaceId": "x.ff-campaign-cards-dh.36b",
+  "text": {
+    "printed": "Hinder 4[per_hero]. Permanent.\nAction: Exhaust your identity → remove threat from here equal to your REC.\nWhen Defeated: Flip this card.",
+    "current": "Hinder 4[per_hero]. Permanent.\nAction: Exhaust your identity → remove threat from here equal to your REC.\nWhen Defeated: Flip this card."
+  },
+  "flavor": "\"There's too many for me to handle alone!\" —Johnny",
+  "abilities": [
+    {
+      "id": "x.ff-campaign-cards-dh.36a.extinguish-fires-action"
+    },
+    {
+      "id": "x.ff-campaign-cards-dh.36a.extinguish-fires-constant"
+    },
+    {
+      "id": "x.ff-campaign-cards-dh.36a.extinguish-fires-when-defeated"
+    }
+  ]
+}

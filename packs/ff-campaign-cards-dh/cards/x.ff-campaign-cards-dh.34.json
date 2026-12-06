@@ -1,0 +1,47 @@
+{
+  "id": "x.ff-campaign-cards-dh.34",
+  "name": "Namor",
+  "setCode": "ff-campaign-cards-dh",
+  "cycleId": "ff-campaign-cards-dh",
+  "collectorNumber": "34",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "ally",
+  "aspect": "basic",
+  "deckLimit": 1,
+  "cost": 1,
+  "resourceIcons": {
+    "physical": 1,
+    "mental": 1
+  },
+  "atk": 4,
+  "thw": 3,
+  "hp": 1,
+  "statStars": [
+    "atk"
+  ],
+  "consequentialDamage": {
+    "attack": 2,
+    "thwart": 2
+  },
+  "traits": [
+    "ATLANTIS",
+    "DEFENDER"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "[star] Namor's ATK cannot exceed 4.\nHero Response: After Namor defeats an enemy, draw 1 card for each point of excess damage dealt.\nWhen Defeated: Shuffle Namor into the next player's deck.",
+    "current": "[star] Namor's ATK cannot exceed 4.\nHero Response: After Namor defeats an enemy, draw 1 card for each point of excess damage dealt.\nWhen Defeated: Shuffle Namor into the next player's deck."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-campaign-cards-dh.34.namor-constant"
+    },
+    {
+      "id": "x.ff-campaign-cards-dh.34.namor-response"
+    },
+    {
+      "id": "x.ff-campaign-cards-dh.34.namor-when-defeated"
+    }
+  ]
+}

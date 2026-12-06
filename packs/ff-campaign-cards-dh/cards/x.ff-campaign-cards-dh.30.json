@@ -1,0 +1,37 @@
+{
+  "id": "x.ff-campaign-cards-dh.30",
+  "name": "Korr",
+  "setCode": "ff-campaign-cards-dh",
+  "cycleId": "ff-campaign-cards-dh",
+  "collectorNumber": "19",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "support",
+  "aspect": "aggression",
+  "deckLimit": 1,
+  "cost": 0,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [
+    "MOLOID"
+  ],
+  "keywords": [
+    {
+      "name": "setup"
+    }
+  ],
+  "text": {
+    "printed": "Setup.\nResource: Discard Korr → generate a [wild] resource (generate [physical] [wild] resources instead if paying for an Aggression (red) or Determination (purple) card.)",
+    "current": "Setup.\nResource: Discard Korr → generate a [wild] resource (generate [physical] [wild] resources instead if paying for an Aggression (red) or Determination (purple) card.)"
+  },
+  "flavor": "\"We do something drastic now!\"",
+  "abilities": [
+    {
+      "id": "x.ff-campaign-cards-dh.30.korr-resource"
+    },
+    {
+      "id": "x.ff-campaign-cards-dh.30.korr-resource-aggression"
+    }
+  ]
+}

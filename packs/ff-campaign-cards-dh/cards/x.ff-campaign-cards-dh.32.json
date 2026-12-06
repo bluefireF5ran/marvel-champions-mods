@@ -1,0 +1,37 @@
+{
+  "id": "x.ff-campaign-cards-dh.32",
+  "name": "Tong",
+  "setCode": "ff-campaign-cards-dh",
+  "cycleId": "ff-campaign-cards-dh",
+  "collectorNumber": "21",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "support",
+  "aspect": "protection",
+  "deckLimit": 1,
+  "cost": 0,
+  "resourceIcons": {
+    "mental": 1
+  },
+  "traits": [
+    "MOLOID"
+  ],
+  "keywords": [
+    {
+      "name": "setup"
+    }
+  ],
+  "text": {
+    "printed": "Setup.\nResource: Discard Tong → generate a [wild] resource (generate [energy] [wild] resources instead if paying for a Protection (green) or Determination (purple) card.)",
+    "current": "Setup.\nResource: Discard Tong → generate a [wild] resource (generate [energy] [wild] resources instead if paying for a Protection (green) or Determination (purple) card.)"
+  },
+  "flavor": "\"Who I am... is new. Brothers, you have a sister.\"",
+  "abilities": [
+    {
+      "id": "x.ff-campaign-cards-dh.32.tong-resource"
+    },
+    {
+      "id": "x.ff-campaign-cards-dh.32.tong-resource-protection"
+    }
+  ]
+}

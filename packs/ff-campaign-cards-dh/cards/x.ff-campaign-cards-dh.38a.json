@@ -1,0 +1,31 @@
+{
+  "id": "x.ff-campaign-cards-dh.38a",
+  "name": "Repair Security System",
+  "setCode": "ff-campaign-cards-dh",
+  "cycleId": "ff-campaign-cards-dh",
+  "collectorNumber": "38A",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "obligation",
+  "encounterSetIds": [],
+  "boostIcons": 0,
+  "traits": [],
+  "keywords": [],
+  "otherFaceId": "x.ff-campaign-cards-dh.38b",
+  "text": {
+    "printed": "Each enemy gains quickstrike.\nAction: Attach a card from your hand here.\nForced Interrupt: When there are 1[per_hero] hero-specific, 1 aspect, and 1 basic card attached here, flip this card.",
+    "current": "Each enemy gains quickstrike.\nAction: Attach a card from your hand here.\nForced Interrupt: When there are 1[per_hero] hero-specific, 1 aspect, and 1 basic card attached here, flip this card."
+  },
+  "flavor": "\"Super-Skrull used his extended reach to tear down our ceiling security. We need it online asap!\" —Reed",
+  "abilities": [
+    {
+      "id": "x.ff-campaign-cards-dh.38a.repair-security-system-constant"
+    },
+    {
+      "id": "x.ff-campaign-cards-dh.38a.repair-security-system-action"
+    },
+    {
+      "id": "x.ff-campaign-cards-dh.38a.repair-security-system-forced-interrupt"
+    }
+  ]
+}

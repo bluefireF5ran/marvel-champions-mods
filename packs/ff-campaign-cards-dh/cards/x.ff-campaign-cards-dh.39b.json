@@ -1,0 +1,34 @@
+{
+  "id": "x.ff-campaign-cards-dh.39b",
+  "name": "H.E.R.B.I.E. Mk. II",
+  "setCode": "ff-campaign-cards-dh",
+  "cycleId": "ff-campaign-cards-dh",
+  "collectorNumber": "39B",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "support",
+  "aspect": "basic",
+  "deckLimit": 1,
+  "cost": 0,
+  "specialCost": "dash",
+  "resourceIcons": {},
+  "traits": [
+    "ROBOT"
+  ],
+  "keywords": [
+    {
+      "name": "permanent"
+    }
+  ],
+  "otherFaceId": "x.ff-campaign-cards-dh.39a",
+  "text": {
+    "printed": "Permanent.\nFirst Player Action: Exhaust H.E.R.B.I.E. Mk. II → choose a player. That player may discard X cards from their hand, then draw X cards.",
+    "current": "Permanent.\nFirst Player Action: Exhaust H.E.R.B.I.E. Mk. II → choose a player. That player may discard X cards from their hand, then draw X cards."
+  },
+  "flavor": "\"Thank you for your assistance!\" —H.E.R.B.I.E.",
+  "abilities": [
+    {
+      "id": "x.ff-campaign-cards-dh.39b.herbie-mk-ii-action"
+    }
+  ]
+}
