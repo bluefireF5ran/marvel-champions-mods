@@ -1,0 +1,31 @@
+{
+  "id": "x.ff-doctor-doom-dh.20",
+  "name": "Hydra Base",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "32",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "environment",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-doctor-doom"
+  ],
+  "boostIcons": 0,
+  "traits": [
+    "LOCATION",
+    "PORTAL"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: Advance to the set-aside scheme Unleash Hydra A.\nForced Response: After you defeat a Hydra minion, discard 5 cards from the top of the encounter deck. If any Hydra minions were discarded this way, put the first minion discarded into play engaged with you.",
+    "current": "When Revealed: Advance to the set-aside scheme Unleash Hydra A.\nForced Response: After you defeat a Hydra minion, discard 5 cards from the top of the encounter deck. If any Hydra minions were discarded this way, put the first minion discarded into play engaged with you."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.20.when-revealed"
+    },
+    {
+      "id": "x.ff-doctor-doom-dh.20.forced-response"
+    }
+  ]
+}

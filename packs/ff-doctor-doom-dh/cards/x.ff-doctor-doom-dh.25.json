@@ -1,0 +1,28 @@
+{
+  "id": "x.ff-doctor-doom-dh.25",
+  "name": "Demoralized",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "26",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "environment",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-doctor-doom"
+  ],
+  "boostIcons": 0,
+  "traits": [
+    "CONDITION"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Increase the resource cost of Thwart events by 1.",
+    "current": "Increase the resource cost of Thwart events by 1."
+  },
+  "flavor": "\"HAHAHAHAHAHA!.\" —Doctor Doom",
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.25.constant"
+    }
+  ]
+}

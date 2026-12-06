@@ -1,0 +1,70 @@
+{
+  "id": "ff-doctor-doom-dh",
+  "version": "0.1.0",
+  "kind": "scenario",
+  "name": "FF Campaign 5: Doctor Doom (+ Doom Mode and 4 modulars)",
+  "authors": [
+    "DesignHacker"
+  ],
+  "description": "Fantastic Four campaign, finale.\nDoctor Doom opens Mystic Portals: each Portal advances the main scheme to a scheme of its own, which shuffles in its modular set, and the players lose when four Portals are in play. With Doom Mode (Doctor Doom III and IV in expert) and four encounter sets of its own: Doombot Factory, Nuclear Threat, Possession (its Franklin Richards ally comes with a later pack) and Vibranium Heist. 67 cards, plus alternate art for the 8 core Standard and Expert encounter cards. English and Spanish.",
+  "tags": [
+    "Fantastic Four",
+    "Campaign",
+    "Doom"
+  ],
+  "unlock": "open",
+  "cover": "cover.webp",
+  "pictures": { "villain": { "x.ff-doctor-doom-dh.01": "art/villain.webp" }, "villain-wins": { "x.ff-doctor-doom-dh.01": "art/villain-wins.webp" }, "villain-loses": { "x.ff-doctor-doom-dh.01": "art/villain-loses.webp" } },
+  "pictureCredits": { "villain-wins": { "x.ff-doctor-doom-dh.01": "One World Under Doom Vol 1 1 Exclusive Giang Virgin Variant (Marvel Comics)" }, "villain-loses": { "x.ff-doctor-doom-dh.01": "DesignHacker's Fantastic Four campaign booklet, p. 12" } },
+  "license": "Fan-made, non-commercial; see CREDITS.md",
+  "requires": {
+    "app": ">=0.54.0",
+    "packs": ["ff-campaign-cards-dh"]
+  },
+  "languages": {
+    "base": "en",
+    "available": [
+      "en",
+      "es"
+    ],
+    "text": "en"
+  },
+  "permission": {
+    "status": "granted",
+    "by": "DesignHacker",
+    "date": "2026-11-03",
+    "evidence": "Green light for all of DesignHacker's content, sealed sets included, recorded by the project owner on 2026-11-03; DesignHacker's Discord DM of 2026-11-04 (Night Thrasher, the first of his packs): \"No problem! Thank you for YOURS!\". His sealed sets change only through his own errata: our text changes are listed in _handoff/RULINGS_REVIEW.md.",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "scope": "inclusion and translation: the Spanish edition is ours (owner's green light, 2026-11-03)",
+    "note": "No message specific to the Fantastic Four cycle was exchanged; the grant covers all his content."
+  },
+  "templateCredit": "Hitch",
+  "translators": {
+    "es": "Francisco Merchán"
+  },
+  "altArt": {
+    "en": {
+      "01186": "alt-art/en/01186.webp",
+      "01187": "alt-art/en/01187.webp",
+      "01188": "alt-art/en/01188.webp",
+      "01189": "alt-art/en/01189.webp",
+      "01190": "alt-art/en/01190.webp",
+      "01191": "alt-art/en/01191.webp",
+      "01192": "alt-art/en/01192.webp",
+      "01193": "alt-art/en/01193.webp"
+    },
+    "es": {
+      "01186": "alt-art/es/01186.webp",
+      "01187": "alt-art/es/01187.webp",
+      "01188": "alt-art/es/01188.webp",
+      "01189": "alt-art/es/01189.webp",
+      "01190": "alt-art/es/01190.webp",
+      "01191": "alt-art/es/01191.webp",
+      "01192": "alt-art/es/01192.webp",
+      "01193": "alt-art/es/01193.webp"
+    }
+  }
+}

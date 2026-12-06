@@ -1,0 +1,34 @@
+{
+  "id": "x.ff-doctor-doom-dh.48",
+  "name": "Haazareth Three",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "7",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "minion",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-possession"
+  ],
+  "atk": 2,
+  "sch": 2,
+  "hp": 6,
+  "boostIcons": 3,
+  "traits": [
+    "DEMON",
+    "ELITE"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Forced Interrupt: When Haazareth Three would be defeated, heal all damage from them and place a defeat counter here instead.\nWhen there are 3 defeat counters here, remove Haazareth Three from the game.",
+    "current": "Forced Interrupt: When Haazareth Three would be defeated, heal all damage from them and place a defeat counter here instead.\nWhen there are 3 defeat counters here, remove Haazareth Three from the game."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.48.forced-interrupt"
+    },
+    {
+      "id": "x.ff-doctor-doom-dh.48.constant"
+    }
+  ]
+}

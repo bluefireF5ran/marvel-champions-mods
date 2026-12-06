@@ -1,0 +1,30 @@
+{
+  "id": "x.ff-doctor-doom-dh.50a",
+  "name": "Vibranium Stores",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "2A",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "environment",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-vibranium-heist"
+  ],
+  "boostIcons": 0,
+  "traits": [
+    "LOCATION",
+    "VIBRANIUM"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Setup: Set this card aside.\nFirst Player Resource: Generate a [wild] resource. (Limit once per round.)",
+    "current": "Setup: Set this card aside.\nFirst Player Resource: Generate a [wild] resource. (Limit once per round.)"
+  },
+  "flavor": "\"This is the most valuable resource in our galaxy. We must protect it.\" —Black Panther",
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.50a.first-player-resource"
+    }
+  ],
+  "otherFaceId": "x.ff-doctor-doom-dh.50b"
+}

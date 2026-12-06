@@ -1,0 +1,32 @@
+{
+  "id": "x.ff-doctor-doom-dh.23",
+  "name": "Limitless Library",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "38",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "environment",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-doctor-doom"
+  ],
+  "boostIcons": 0,
+  "traits": [
+    "LOCATION",
+    "PORTAL"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: Advance to the set-aside scheme Limitless Arsenal A.\nForced Interrupt: When an attachment is attached to an enemy, give them a tough status card.",
+    "current": "When Revealed: Advance to the set-aside scheme Limitless Arsenal A.\nForced Interrupt: When an attachment is attached to an enemy, give them a tough status card."
+  },
+  "flavor": "\"Welcome to the Crossroads of Infinity.\" —Doom",
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.23.when-revealed"
+    },
+    {
+      "id": "x.ff-doctor-doom-dh.23.forced-interrupt"
+    }
+  ]
+}

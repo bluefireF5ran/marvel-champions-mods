@@ -1,0 +1,31 @@
+{
+  "id": "x.ff-doctor-doom-dh.38",
+  "name": "Moscow",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "1",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "environment",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-nuclear-threat"
+  ],
+  "boostIcons": 3,
+  "traits": [
+    "CITY"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: Summon the Disarm: Moscow attachment and put it into play.\n[crisis]",
+    "current": "When Revealed: Summon the Disarm: Moscow attachment and put it into play.\n[crisis]"
+  },
+  "flavor": "\"Warheads are armed, Master.\" —Doombot",
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.38.when-revealed"
+    }
+  ],
+  "schemeIcons": [
+    "crisis"
+  ]
+}

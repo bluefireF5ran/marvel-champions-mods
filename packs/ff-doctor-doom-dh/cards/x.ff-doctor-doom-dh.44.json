@@ -1,0 +1,26 @@
+{
+  "id": "x.ff-doctor-doom-dh.44",
+  "name": "Global Attack",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "7-8",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "treachery",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-nuclear-threat"
+  ],
+  "boostIcons": 2,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: Discard the top card of the encounter deck until an environment or attachment is discarded and reveal it.",
+    "current": "When Revealed: Discard the top card of the encounter deck until an environment or attachment is discarded and reveal it."
+  },
+  "flavor": "\"I trust this lesson will not be lost on the other world leaders.\" —Doctor Doom",
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.44.when-revealed"
+    }
+  ]
+}

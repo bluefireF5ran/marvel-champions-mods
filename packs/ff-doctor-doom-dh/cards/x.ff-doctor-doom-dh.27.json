@@ -1,0 +1,40 @@
+{
+  "id": "x.ff-doctor-doom-dh.27",
+  "name": "Reflection Spell",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "7",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "side_scheme",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-doctor-doom"
+  ],
+  "startingThreat": {
+    "base": 2,
+    "perPlayer": 0
+  },
+  "icons": [],
+  "boostIcons": 0,
+  "starIcon": true,
+  "traits": [],
+  "keywords": [
+    {
+      "name": "hinder",
+      "value": 0,
+      "perPlayer": 2
+    }
+  ],
+  "text": {
+    "printed": "Hinder 2[per_hero].\nForced Interrupt: When a tough status card would be given to Doctor Doom while he already has a tough status card, deal 1 damage to each friendly character in play instead.\n[star] Boost: Reveal this card.",
+    "current": "Hinder 2[per_hero].\nForced Interrupt: When a tough status card would be given to Doctor Doom while he already has a tough status card, deal 1 damage to each friendly character in play instead.\n[star] Boost: Reveal this card."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.27.forced-interrupt"
+    },
+    {
+      "id": "x.ff-doctor-doom-dh.27.boost"
+    }
+  ]
+}

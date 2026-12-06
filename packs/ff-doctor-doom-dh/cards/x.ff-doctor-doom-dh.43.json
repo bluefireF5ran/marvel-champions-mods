@@ -1,0 +1,42 @@
+{
+  "id": "x.ff-doctor-doom-dh.43",
+  "name": "Disarm: Washington",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "6",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "attachment",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-nuclear-threat"
+  ],
+  "attachesTo": {
+    "kind": "namedCard",
+    "name": "Washington"
+  },
+  "boostIcons": 0,
+  "traits": [
+    "DISARM CODE"
+  ],
+  "keywords": [
+    {
+      "name": "victory",
+      "value": 1
+    }
+  ],
+  "text": {
+    "printed": "Attach to Washington. Victory 1.\nWhen Revealed: Summon the Washington environment and put it into play.\nAction: Attach a card from your hand here.\nForced Interrupt: When 4 cards are attached here with printed costs of 2,2,3, and 3, remove Washington from the game.",
+    "current": "Attach to Washington. Victory 1.\nWhen Revealed: Summon the Washington environment and put it into play.\nAction: Attach a card from your hand here.\nForced Interrupt: When 4 cards are attached here with printed costs of 2,2,3, and 3, remove Washington from the game."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.43.when-revealed"
+    },
+    {
+      "id": "x.ff-doctor-doom-dh.43.action"
+    },
+    {
+      "id": "x.ff-doctor-doom-dh.43.forced-interrupt"
+    }
+  ]
+}

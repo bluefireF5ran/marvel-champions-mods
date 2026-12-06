@@ -1,0 +1,32 @@
+{
+  "id": "x.ff-doctor-doom-dh.22",
+  "name": "Big House",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "36",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "environment",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-doctor-doom"
+  ],
+  "boostIcons": 0,
+  "traits": [
+    "LOCATION",
+    "PORTAL"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Minions with the Masters of Evil or Brute trait gain retaliate 1.\nWhen Revealed: Advance to the set-aside scheme Big House Breakout! A.",
+    "current": "Minions with the Masters of Evil or Brute trait gain retaliate 1.\nWhen Revealed: Advance to the set-aside scheme Big House Breakout! A."
+  },
+  "flavor": "\"An entire prison, shrunk down to miniature size, inmates and all! Who's the cutest little Wrecking Crew? You are!\" —She-Hulk",
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.22.constant"
+    },
+    {
+      "id": "x.ff-doctor-doom-dh.22.when-revealed"
+    }
+  ]
+}

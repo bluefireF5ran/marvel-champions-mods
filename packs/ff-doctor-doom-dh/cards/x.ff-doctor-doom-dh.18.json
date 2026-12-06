@@ -1,0 +1,32 @@
+{
+  "id": "x.ff-doctor-doom-dh.18",
+  "name": "Nuclear Facility",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "28",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "environment",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-doctor-doom"
+  ],
+  "boostIcons": 0,
+  "traits": [
+    "LOCATION",
+    "PORTAL"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "This card gains 1 acceleration icon ([acceleration]) for each City environment in play.\nWhen Revealed: Advance to the set-aside scheme Nuclear Launch A.",
+    "current": "This card gains 1 acceleration icon ([acceleration]) for each City environment in play.\nWhen Revealed: Advance to the set-aside scheme Nuclear Launch A."
+  },
+  "flavor": "\"...Holy geez.\" —Ben Grimm",
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.18.constant"
+    },
+    {
+      "id": "x.ff-doctor-doom-dh.18.when-revealed"
+    }
+  ]
+}

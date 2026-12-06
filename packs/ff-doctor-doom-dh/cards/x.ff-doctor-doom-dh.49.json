@@ -1,0 +1,31 @@
+{
+  "id": "x.ff-doctor-doom-dh.49",
+  "name": "Vibranium Vault",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "1",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "environment",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-vibranium-heist"
+  ],
+  "boostIcons": 0,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "This environment can take damage and be defeated. It cannot be healed.\nWhen Revealed: Put the set-aside Vibranium Stores environment into play.\nForced Response: After step 1 of the villain phase, the villain attacks Vibranium Vault. (This attack can be defended against.)\nWhen Defeated: Remove this card from the game and flip Vibranium Stores.",
+    "current": "This environment can take damage and be defeated. It cannot be healed.\nWhen Revealed: Put the set-aside Vibranium Stores environment into play.\nForced Response: After step 1 of the villain phase, the villain attacks Vibranium Vault. (This attack can be defended against.)\nWhen Defeated: Remove this card from the game and flip Vibranium Stores."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.49.when-revealed"
+    },
+    {
+      "id": "x.ff-doctor-doom-dh.49.forced-response"
+    },
+    {
+      "id": "x.ff-doctor-doom-dh.49.when-defeated"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "x.ff-doctor-doom-dh.30",
+  "name": "Eldritch Shield",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "10-11",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "treachery",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-doctor-doom"
+  ],
+  "boostIcons": 1,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: Give Doctor Doom a tough status card. If he is already tough, deal 1 damage to each friendly character instead.",
+    "current": "When Revealed: Give Doctor Doom a tough status card. If he is already tough, deal 1 damage to each friendly character instead."
+  },
+  "flavor": "\"Doom is the master of his passions, never mastered by them. And so, I am protected.\" —Doctor Doom",
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.30.when-revealed"
+    }
+  ]
+}

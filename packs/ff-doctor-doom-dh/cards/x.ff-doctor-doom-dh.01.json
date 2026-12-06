@@ -1,0 +1,113 @@
+{
+  "id": "x.ff-doctor-doom-dh.01",
+  "name": "Doctor Doom",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "1/2/3/3B",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "villain",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-doctor-doom"
+  ],
+  "sides": [
+    {
+      "side": "A",
+      "name": "Doctor Doom",
+      "stages": [
+        {
+          "stageNumber": 1,
+          "hp": {
+            "base": 0,
+            "perPlayer": 15
+          },
+          "atk": 1,
+          "sch": 2,
+          "text": {
+            "printed": "Forced Response: After Doctor Doom takes 6 or more damage from an attack, discard the top card of the encounter deck. If that card is a:\n• Attachment, give Doctor Doom a tough status card.\n• Minion, reveal that minion.\n• Side Scheme, place 1 threat on the main scheme.\n• Treachery, heal 2 damage from Doctor Doom.",
+            "current": "Forced Response: After Doctor Doom takes 6 or more damage from an attack, discard the top card of the encounter deck. If that card is a:\n• Attachment, give Doctor Doom a tough status card.\n• Minion, reveal that minion.\n• Side Scheme, place 1 threat on the main scheme.\n• Treachery, heal 2 damage from Doctor Doom."
+          },
+          "traits": [
+            "GENIUS",
+            "MYSTIC"
+          ],
+          "keywords": [],
+          "abilities": [
+            {
+              "id": "x.ff-doctor-doom-dh.01.forced-response-i"
+            }
+          ]
+        },
+        {
+          "stageNumber": 2,
+          "hp": {
+            "base": 0,
+            "perPlayer": 18
+          },
+          "atk": 2,
+          "sch": 2,
+          "text": {
+            "printed": "Forced Response: After Doctor Doom takes 5 or more damage from an attack, discard the top card of the encounter deck. If that card is a:\n• Attachment, give Doctor Doom a tough status card.\n• Minion, reveal that minion.\n• Side Scheme, place 1 threat on the main scheme.\n• Treachery, heal 2 damage from Doctor Doom.",
+            "current": "Forced Response: After Doctor Doom takes 5 or more damage from an attack, discard the top card of the encounter deck. If that card is a:\n• Attachment, give Doctor Doom a tough status card.\n• Minion, reveal that minion.\n• Side Scheme, place 1 threat on the main scheme.\n• Treachery, heal 2 damage from Doctor Doom."
+          },
+          "traits": [
+            "GENIUS",
+            "MYSTIC"
+          ],
+          "keywords": [],
+          "abilities": [
+            {
+              "id": "x.ff-doctor-doom-dh.01.forced-response-ii"
+            }
+          ]
+        },
+        {
+          "stageNumber": 3,
+          "hp": {
+            "base": 0,
+            "perPlayer": 22
+          },
+          "atk": 3,
+          "sch": 3,
+          "text": {
+            "printed": "Forced Response: After Doctor Doom takes 4 or more damage from an attack, discard the top card of the encounter deck. If that card is a:\n• Attachment, give Doctor Doom a tough status card.\n• Minion, reveal that minion.\n• Side Scheme, place 1 threat on the main scheme.\n• Treachery, heal 2 damage from Doctor Doom.",
+            "current": "Forced Response: After Doctor Doom takes 4 or more damage from an attack, discard the top card of the encounter deck. If that card is a:\n• Attachment, give Doctor Doom a tough status card.\n• Minion, reveal that minion.\n• Side Scheme, place 1 threat on the main scheme.\n• Treachery, heal 2 damage from Doctor Doom."
+          },
+          "traits": [
+            "GENIUS",
+            "MYSTIC"
+          ],
+          "keywords": [],
+          "abilities": [
+            {
+              "id": "x.ff-doctor-doom-dh.01.forced-response-iii"
+            }
+          ]
+        },
+        {
+          "stageNumber": 4,
+          "hp": {
+            "base": 0,
+            "perPlayer": 25
+          },
+          "atk": 3,
+          "sch": 3,
+          "text": {
+            "printed": "Forced Response: After Doctor Doom takes damage, discard the top card of the encounter deck. If that card is a:\n• Attachment, give Doctor Doom a tough status card and deal 1 damage to your hero.\n• Minion, reveal that minion.\n• Side Scheme, place 3 threat on the main scheme.\n• Treachery, deal 1 damage to your hero.",
+            "current": "Forced Response: After Doctor Doom takes damage, discard the top card of the encounter deck. If that card is a:\n• Attachment, give Doctor Doom a tough status card and deal 1 damage to your hero.\n• Minion, reveal that minion.\n• Side Scheme, place 3 threat on the main scheme.\n• Treachery, deal 1 damage to your hero."
+          },
+          "traits": [
+            "GENIUS",
+            "MYSTIC"
+          ],
+          "keywords": [],
+          "abilities": [
+            {
+              "id": "x.ff-doctor-doom-dh.01.forced-response-iv"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,435 @@
+{
+  "id": "x.ff-doctor-doom-dh.05a",
+  "name": "Mystic Portals",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "4A/4B/20A/20B/22A/22B/24A/24B/27A/27B/29A/29B/31A/31B/33A/33B/35A/35B/37A/37B",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "main_scheme",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-doctor-doom"
+  ],
+  "stages": [
+    {
+      "stageNumber": 1,
+      "name": "Mystic Portals",
+      "printedCardId": "x.ff-doctor-doom-dh.05a",
+      "startingThreat": {
+        "base": 0,
+        "perPlayer": 0
+      },
+      "targetThreat": {
+        "base": 0,
+        "perPlayer": 3
+      },
+      "acceleration": {
+        "base": 0,
+        "perPlayer": 2
+      },
+      "icons": [],
+      "text": {
+        "printed": "Forced Interrupt: When the villain phase ends, place a portal counter here. If there are two or more portal counters here, complete this scheme.",
+        "current": "Forced Interrupt: When the villain phase ends, place a portal counter here. If there are two or more portal counters here, complete this scheme."
+      },
+      "traits": [],
+      "keywords": [],
+      "abilities": [
+        {
+          "id": "x.ff-doctor-doom-dh.05b.forced-interrupt"
+        }
+      ],
+      "completionToCardText": true,
+      "aSide": {
+        "text": {
+          "printed": "Contents: Doctor Doom (I) and Doctor Doom (II). (Doctor Doom (II) and Doctor Doom (III) for expert mode.) Doctor Doom and Standard encounter sets. Doombot Factory, Vibranium Heist, Possession, Nuclear Threat, and 5 additional selected modular sets. (See Insert).\nSetup: Put the Leyline Network environment into play. Set the Demoralized environment and each of the 9 modular sets with their associated main schemes aside. Shuffle each remaining Portal environment together to create the Portal Deck and place it facedown next to the main scheme.",
+          "current": "Contents: Doctor Doom (I) and Doctor Doom (II). (Doctor Doom (II) and Doctor Doom (III) for expert mode.) Doctor Doom and Standard encounter sets. Doombot Factory, Vibranium Heist, Possession, Nuclear Threat, and 5 additional selected modular sets. (See Insert).\nSetup: Put the Leyline Network environment into play. Set the Demoralized environment and each of the 9 modular sets with their associated main schemes aside. Shuffle each remaining Portal environment together to create the Portal Deck and place it facedown next to the main scheme."
+        },
+        "abilities": [
+          {
+            "id": "x.ff-doctor-doom-dh.05a.setup"
+          }
+        ]
+      },
+      "flavor": "Having gained access to a centralized mystic nexus of Leylines, Doctor Doom is trying to open as many simultaneous portals across the world as he can."
+    },
+    {
+      "stageNumber": 1,
+      "name": "Latverian Industriousness",
+      "printedCardId": "x.ff-doctor-doom-dh.06a",
+      "startingThreat": {
+        "base": 0,
+        "perPlayer": 0
+      },
+      "targetThreat": {
+        "base": 0,
+        "perPlayer": 7
+      },
+      "acceleration": {
+        "base": 0,
+        "perPlayer": 1
+      },
+      "icons": [],
+      "text": {
+        "printed": "Forced Interrupt: When a Robot minion enters play, place 1[per_hero] threat here.",
+        "current": "Forced Interrupt: When a Robot minion enters play, place 1[per_hero] threat here."
+      },
+      "traits": [],
+      "keywords": [],
+      "abilities": [
+        {
+          "id": "x.ff-doctor-doom-dh.05d.forced-interrupt"
+        }
+      ],
+      "completionToCardText": true,
+      "aSide": {
+        "text": {
+          "printed": "When Revealed: Reveal the set-aside Doombot Multiplication side scheme. Then, shuffle the rest of the Doombot Factory modular set into the encounter deck and advance to side B.",
+          "current": "When Revealed: Reveal the set-aside Doombot Multiplication side scheme. Then, shuffle the rest of the Doombot Factory modular set into the encounter deck and advance to side B."
+        },
+        "abilities": [
+          {
+            "id": "x.ff-doctor-doom-dh.05c.when-revealed"
+          }
+        ]
+      },
+      "flavor": "Just as we feared, Doom has upgraded all his Doombots and given them updated tactics on his nefarious plan. Don't let him open another portal!"
+    },
+    {
+      "stageNumber": 1,
+      "name": "Wakanda Infiltration",
+      "printedCardId": "x.ff-doctor-doom-dh.07a",
+      "startingThreat": {
+        "base": 1,
+        "perPlayer": 0
+      },
+      "targetThreat": {
+        "base": 0,
+        "perPlayer": 7
+      },
+      "acceleration": {
+        "base": 0,
+        "perPlayer": 1
+      },
+      "icons": [],
+      "text": {
+        "printed": "When Completed: If the Vibranium Vault environment is still in play, remove it from the game and flip the Vibranium Stores environment.",
+        "current": "When Completed: If the Vibranium Vault environment is still in play, remove it from the game and flip the Vibranium Stores environment."
+      },
+      "traits": [],
+      "keywords": [],
+      "abilities": [
+        {
+          "id": "x.ff-doctor-doom-dh.05f.when-completed"
+        }
+      ],
+      "completionToCardText": true,
+      "aSide": {
+        "text": {
+          "printed": "When Revealed: Reveal the set-aside Vibranium Vault environment. Shuffle the Vibranium Heist modular set into the encounter deck and advance to side B.",
+          "current": "When Revealed: Reveal the set-aside Vibranium Vault environment. Shuffle the Vibranium Heist modular set into the encounter deck and advance to side B."
+        },
+        "abilities": [
+          {
+            "id": "x.ff-doctor-doom-dh.05e.when-revealed"
+          }
+        ]
+      },
+      "flavor": "Just received word that Doom is trying to break into Wakanda's primary vibranium vault. If he succeeds, God help us all."
+    },
+    {
+      "stageNumber": 1,
+      "name": "Go To Hell",
+      "printedCardId": "x.ff-doctor-doom-dh.08a",
+      "startingThreat": {
+        "base": 1,
+        "perPlayer": 0
+      },
+      "targetThreat": {
+        "base": 0,
+        "perPlayer": 6
+      },
+      "acceleration": {
+        "base": 0,
+        "perPlayer": 1
+      },
+      "icons": [],
+      "text": {
+        "printed": "When Completed: If the Rescue Franklin! side scheme is still in play, remove it and the Franklin Richards ally from the game. Then, put the set-aside Demoralized environment into play.",
+        "current": "When Completed: If the Rescue Franklin! side scheme is still in play, remove it and the Franklin Richards ally from the game. Then, put the set-aside Demoralized environment into play."
+      },
+      "traits": [],
+      "keywords": [],
+      "abilities": [
+        {
+          "id": "x.ff-doctor-doom-dh.05h.when-completed"
+        }
+      ],
+      "completionToCardText": true,
+      "aSide": {
+        "text": {
+          "printed": "When Revealed: Reveal the set-aside Rescue Franklin! side scheme. Shuffle the Possession modular set into the encounter deck. Advance to side B.",
+          "current": "When Revealed: Reveal the set-aside Rescue Franklin! side scheme. Shuffle the Possession modular set into the encounter deck. Advance to side B."
+        },
+        "abilities": [
+          {
+            "id": "x.ff-doctor-doom-dh.05g.when-revealed"
+          }
+        ]
+      },
+      "flavor": "We were wrong. Doom's orchestrated the kidnapping of Franklin Richards--Reed and Sue Richards' powerhouse of a son."
+    },
+    {
+      "stageNumber": 1,
+      "name": "Nuclear Launch",
+      "printedCardId": "x.ff-doctor-doom-dh.09a",
+      "startingThreat": {
+        "base": 1,
+        "perPlayer": 0
+      },
+      "targetThreat": {
+        "base": 0,
+        "perPlayer": 8
+      },
+      "acceleration": {
+        "base": 0,
+        "perPlayer": 1
+      },
+      "icons": [],
+      "text": {
+        "printed": "When Completed: If any City environments are in play, remove them from the game. Each player removes the top 2 cards of their deck and top 2 cards of their discard pile from the game for each City environment removed this way.",
+        "current": "When Completed: If any City environments are in play, remove them from the game. Each player removes the top 2 cards of their deck and top 2 cards of their discard pile from the game for each City environment removed this way."
+      },
+      "traits": [],
+      "keywords": [],
+      "abilities": [
+        {
+          "id": "x.ff-doctor-doom-dh.05j.when-completed"
+        }
+      ],
+      "completionToCardText": true,
+      "aSide": {
+        "text": {
+          "printed": "When Revealed: Shuffle the Nuclear Threat modular set into the encounter deck. Then, discard the top card of the encounter deck until a City environment or Disarm Code attachment is discarded, then reveal it. Advance to side B.",
+          "current": "When Revealed: Shuffle the Nuclear Threat modular set into the encounter deck. Then, discard the top card of the encounter deck until a City environment or Disarm Code attachment is discarded, then reveal it. Advance to side B."
+        },
+        "abilities": [
+          {
+            "id": "x.ff-doctor-doom-dh.05i.when-revealed"
+          }
+        ]
+      },
+      "flavor": "Doombots have painted several world capitals as targets. Disarm them asap!"
+    },
+    {
+      "stageNumber": 1,
+      "name": "New York Villainy",
+      "printedCardId": "x.ff-doctor-doom-dh.10a",
+      "startingThreat": {
+        "base": 2,
+        "perPlayer": 0
+      },
+      "targetThreat": {
+        "base": 0,
+        "perPlayer": 6
+      },
+      "acceleration": {
+        "base": 0,
+        "perPlayer": 1
+      },
+      "icons": [],
+      "text": {
+        "printed": "The minion with the most remaining hit points engaged with each player gains villainous.",
+        "current": "The minion with the most remaining hit points engaged with each player gains villainous."
+      },
+      "traits": [],
+      "keywords": [],
+      "abilities": [
+        {
+          "id": "x.ff-doctor-doom-dh.05l.constant"
+        }
+      ],
+      "completionToCardText": true,
+      "aSide": {
+        "text": {
+          "printed": "Setup: Choose 1 of the following modular sets and set it aside with this main scheme:\n• A Mess of things\n• Power Drain\n• Running Interference\nWhen Revealed: Shuffle the selected modular set into the encounter deck. Advance to side B.",
+          "current": "Setup: Choose 1 of the following modular sets and set it aside with this main scheme:\n• A Mess of things\n• Power Drain\n• Running Interference\nWhen Revealed: Shuffle the selected modular set into the encounter deck. Advance to side B."
+        },
+        "abilities": [
+          {
+            "id": "x.ff-doctor-doom-dh.05k.when-revealed"
+          }
+        ]
+      },
+      "flavor": "Word on the street is that Doom has been in talks with one of Spider-Man's rogues gallery and is taking a moment to recover while they distract you!"
+    },
+    {
+      "stageNumber": 1,
+      "name": "Unleash Hydra",
+      "printedCardId": "x.ff-doctor-doom-dh.11a",
+      "startingThreat": {
+        "base": 0,
+        "perPlayer": 0
+      },
+      "targetThreat": {
+        "base": 0,
+        "perPlayer": 7
+      },
+      "acceleration": {
+        "base": 0,
+        "perPlayer": 1
+      },
+      "icons": [],
+      "text": {
+        "printed": "Forced Interrupt: When a side scheme is revealed, place 2[per_hero] threat here.",
+        "current": "Forced Interrupt: When a side scheme is revealed, place 2[per_hero] threat here."
+      },
+      "traits": [],
+      "keywords": [],
+      "abilities": [
+        {
+          "id": "x.ff-doctor-doom-dh.05n.forced-interrupt"
+        }
+      ],
+      "completionToCardText": true,
+      "aSide": {
+        "text": {
+          "printed": "Setup: Choose 1 of the following modular sets and set it aside with this main scheme:\n• Hydra Assault\n• Hydra Patrol\n• Legions of Hydra\nWhen Revealed: Shuffle the selected modular set into the encounter deck. Advance to side B.",
+          "current": "Setup: Choose 1 of the following modular sets and set it aside with this main scheme:\n• Hydra Assault\n• Hydra Patrol\n• Legions of Hydra\nWhen Revealed: Shuffle the selected modular set into the encounter deck. Advance to side B."
+        },
+        "abilities": [
+          {
+            "id": "x.ff-doctor-doom-dh.05m.when-revealed"
+          }
+        ]
+      },
+      "flavor": "Doom is completely unpredictable! He has just opened a portal to a Hydra Base. At this point, it almost feels like he's just sowing chaos."
+    },
+    {
+      "stageNumber": 1,
+      "name": "Space Invaders",
+      "printedCardId": "x.ff-doctor-doom-dh.12a",
+      "startingThreat": {
+        "base": 0,
+        "perPlayer": 0
+      },
+      "targetThreat": {
+        "base": 0,
+        "perPlayer": 6
+      },
+      "acceleration": {
+        "base": 0,
+        "perPlayer": 1
+      },
+      "icons": [],
+      "text": {
+        "printed": "Forced Interrupt: When a defending ally is defeated, place 1[per_hero] threat here.",
+        "current": "Forced Interrupt: When a defending ally is defeated, place 1[per_hero] threat here."
+      },
+      "traits": [],
+      "keywords": [],
+      "abilities": [
+        {
+          "id": "x.ff-doctor-doom-dh.05p.forced-interrupt"
+        }
+      ],
+      "completionToCardText": true,
+      "aSide": {
+        "text": {
+          "printed": "Setup: Choose 1 of the following modular sets and set it aside with this main scheme:\n• Band of Badoon\n• Space Pirates\n• Armies of Titan\nWhen Revealed: Shuffle the selected modular set into the encounter deck. Advance to side B.",
+          "current": "Setup: Choose 1 of the following modular sets and set it aside with this main scheme:\n• Band of Badoon\n• Space Pirates\n• Armies of Titan\nWhen Revealed: Shuffle the selected modular set into the encounter deck. Advance to side B."
+        },
+        "abilities": [
+          {
+            "id": "x.ff-doctor-doom-dh.05o.when-revealed"
+          }
+        ]
+      },
+      "flavor": "Signature detected! He's opened a portal outside Earth's atmosphere--it looks like a big one! Battle stations!"
+    },
+    {
+      "stageNumber": 1,
+      "name": "Big House Breakout!",
+      "printedCardId": "x.ff-doctor-doom-dh.13a",
+      "startingThreat": {
+        "base": 0,
+        "perPlayer": 0
+      },
+      "targetThreat": {
+        "base": 0,
+        "perPlayer": 6
+      },
+      "acceleration": {
+        "base": 0,
+        "perPlayer": 1
+      },
+      "icons": [],
+      "text": {
+        "printed": "Forced Interrupt: When a Masters of Evil or Brute minion enters play, place 1[per_hero] threat here.",
+        "current": "Forced Interrupt: When a Masters of Evil or Brute minion enters play, place 1[per_hero] threat here."
+      },
+      "traits": [],
+      "keywords": [],
+      "abilities": [
+        {
+          "id": "x.ff-doctor-doom-dh.05r.forced-interrupt"
+        }
+      ],
+      "completionToCardText": true,
+      "aSide": {
+        "text": {
+          "printed": "Setup: Choose 1 of the following modular sets and set it aside with this main scheme:\n• Sinister Syndicate\n• Masters of Evil\n• Wrecking Crew\nWhen Revealed: Shuffle the selected modular set into the encounter deck. Advance to side B.",
+          "current": "Setup: Choose 1 of the following modular sets and set it aside with this main scheme:\n• Sinister Syndicate\n• Masters of Evil\n• Wrecking Crew\nWhen Revealed: Shuffle the selected modular set into the encounter deck. Advance to side B."
+        },
+        "abilities": [
+          {
+            "id": "x.ff-doctor-doom-dh.05q.when-revealed"
+          }
+        ]
+      },
+      "flavor": "Doom's latest portal has set free and allowed some heavy hitters to return to their normal size. Now these brutes are looking for some retaliation!"
+    },
+    {
+      "stageNumber": 1,
+      "name": "Limitless Arsenal",
+      "printedCardId": "x.ff-doctor-doom-dh.14a",
+      "startingThreat": {
+        "base": 0,
+        "perPlayer": 0
+      },
+      "targetThreat": {
+        "base": 0,
+        "perPlayer": 6
+      },
+      "acceleration": {
+        "base": 0,
+        "perPlayer": 1
+      },
+      "icons": [],
+      "text": {
+        "printed": "Forced Response: After you discard an attachment from Doctor Doom, place 2[per_hero] threat here.",
+        "current": "Forced Response: After you discard an attachment from Doctor Doom, place 2[per_hero] threat here."
+      },
+      "traits": [],
+      "keywords": [],
+      "abilities": [
+        {
+          "id": "x.ff-doctor-doom-dh.05t.forced-response"
+        }
+      ],
+      "completionToCardText": true,
+      "aSide": {
+        "text": {
+          "printed": "Setup: Choose 1 of the following modular set options and set it aside with this main scheme:\n• Goblin Gimmicks\n• Galactic Artifacts\n• Experimental Weapons & Weapon Master\nWhen Revealed: Shuffle the selected modular set(s) into the encounter deck. Advance to side B.",
+          "current": "Setup: Choose 1 of the following modular set options and set it aside with this main scheme:\n• Goblin Gimmicks\n• Galactic Artifacts\n• Experimental Weapons & Weapon Master\nWhen Revealed: Shuffle the selected modular set(s) into the encounter deck. Advance to side B."
+        },
+        "abilities": [
+          {
+            "id": "x.ff-doctor-doom-dh.05s.when-revealed"
+          }
+        ]
+      },
+      "flavor": "This portal has given Doom access to a limitless selection of dangerous items! We'll need to take care of them, but he'll be none too pleased..."
+    }
+  ]
+}

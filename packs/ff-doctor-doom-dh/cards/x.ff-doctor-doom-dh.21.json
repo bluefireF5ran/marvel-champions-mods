@@ -1,0 +1,32 @@
+{
+  "id": "x.ff-doctor-doom-dh.21",
+  "name": "Space Portal",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "34",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "environment",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-doctor-doom"
+  ],
+  "boostIcons": 0,
+  "traits": [
+    "LOCATION",
+    "PORTAL"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Minion attacks deal 1 additional damage to allies.\nWhen Revealed: Advance to the set-aside scheme Space Invaders A.",
+    "current": "Minion attacks deal 1 additional damage to allies.\nWhen Revealed: Advance to the set-aside scheme Space Invaders A."
+  },
+  "flavor": "\"Hey guys. The view from Alpha Flight Station isn't looking too promising.\" —Captain Marvel",
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.21.constant"
+    },
+    {
+      "id": "x.ff-doctor-doom-dh.21.when-revealed"
+    }
+  ]
+}

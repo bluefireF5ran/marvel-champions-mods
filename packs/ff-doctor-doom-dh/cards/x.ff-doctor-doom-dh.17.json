@@ -1,0 +1,32 @@
+{
+  "id": "x.ff-doctor-doom-dh.17",
+  "name": "Hell",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "25",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "environment",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-doctor-doom"
+  ],
+  "boostIcons": 0,
+  "traits": [
+    "LOCATION",
+    "PORTAL"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Minions with the Demon trait gain villainous.\nWhen Revealed: Advance to the set-aside scheme Go to Hell A.",
+    "current": "Minions with the Demon trait gain villainous.\nWhen Revealed: Advance to the set-aside scheme Go to Hell A."
+  },
+  "flavor": "\"Choose your words carefully, demon. Victor Von Doom bows before no other.\" —Doctor Doom",
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.17.constant"
+    },
+    {
+      "id": "x.ff-doctor-doom-dh.17.when-revealed"
+    }
+  ]
+}

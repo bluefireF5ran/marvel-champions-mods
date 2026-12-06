@@ -1,0 +1,38 @@
+{
+  "id": "x.ff-doctor-doom-dh.46",
+  "name": "Demon Guards",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "3-4",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "minion",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-possession"
+  ],
+  "atk": 0,
+  "sch": 0,
+  "hp": 6,
+  "boostIcons": 1,
+  "traits": [
+    "DEMON"
+  ],
+  "keywords": [
+    {
+      "name": "guard"
+    },
+    {
+      "name": "patrol"
+    },
+    {
+      "name": "retaliate",
+      "value": 2
+    }
+  ],
+  "text": {
+    "printed": "Guard. Patrol. Retaliate 2.",
+    "current": "Guard. Patrol. Retaliate 2."
+  },
+  "flavor": "\"Franklin, close your eyes and cover your ears! It's just a bad dream, pal!\" —Human Torch",
+  "abilities": []
+}

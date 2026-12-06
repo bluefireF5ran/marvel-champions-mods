@@ -1,0 +1,176 @@
+{
+  "id": "ff-doctor-doom-dh-doctor-doom",
+  "name": "Doctor Doom",
+  "packCode": "ff-doctor-doom-dh",
+  "villainCardId": "x.ff-doctor-doom-dh.01",
+  "mainSchemeCardId": "x.ff-doctor-doom-dh.05a",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-doctor-doom"
+  ],
+  "recommendedModularSetIds": [],
+  "standardEncounterSetIds": [
+    "standard"
+  ],
+  "expertEncounterSetIds": [
+    "expert"
+  ],
+  "villainStages": {
+    "standard": [
+      1,
+      2
+    ],
+    "expert": [
+      2,
+      3
+    ]
+  },
+  "modularSetCount": 0,
+  "setAsideCardIds": [
+    "x.ff-doctor-doom-dh.15",
+    "x.ff-doctor-doom-dh.16",
+    "x.ff-doctor-doom-dh.17",
+    "x.ff-doctor-doom-dh.18",
+    "x.ff-doctor-doom-dh.19",
+    "x.ff-doctor-doom-dh.20",
+    "x.ff-doctor-doom-dh.21",
+    "x.ff-doctor-doom-dh.22",
+    "x.ff-doctor-doom-dh.23",
+    "x.ff-doctor-doom-dh.24",
+    "x.ff-doctor-doom-dh.25"
+  ],
+  "separateDecks": [
+    {
+      "name": "Portal",
+      "contents": {
+        "cardIds": [
+          "x.ff-doctor-doom-dh.15",
+          "x.ff-doctor-doom-dh.16",
+          "x.ff-doctor-doom-dh.17",
+          "x.ff-doctor-doom-dh.18",
+          "x.ff-doctor-doom-dh.19",
+          "x.ff-doctor-doom-dh.20",
+          "x.ff-doctor-doom-dh.21",
+          "x.ff-doctor-doom-dh.22",
+          "x.ff-doctor-doom-dh.23"
+        ]
+      },
+      "discardPile": "none",
+      "whenEmpty": "remainsEmpty"
+    }
+  ],
+  "setupVariants": [
+    {
+      "id": "doom-mode",
+      "name": "Doom Mode",
+      "description": "Welcome Your Doom: reveal this card and use Doctor Doom (III) and Doctor Doom (IV) instead while playing expert mode.",
+      "mode": "expert",
+      "villainStages": [
+        3,
+        4
+      ],
+      "revealCardId": "x.ff-doctor-doom-dh.34"
+    }
+  ],
+  "mainSchemeModularSets": [
+    {
+      "mainSchemeCardId": "x.ff-doctor-doom-dh.06a",
+      "always": [
+        "ff-doctor-doom-dh-doombot-factory"
+      ]
+    },
+    {
+      "mainSchemeCardId": "x.ff-doctor-doom-dh.07a",
+      "always": [
+        "ff-doctor-doom-dh-vibranium-heist"
+      ]
+    },
+    {
+      "mainSchemeCardId": "x.ff-doctor-doom-dh.08a",
+      "always": [
+        "ff-doctor-doom-dh-possession"
+      ]
+    },
+    {
+      "mainSchemeCardId": "x.ff-doctor-doom-dh.09a",
+      "always": [
+        "ff-doctor-doom-dh-nuclear-threat"
+      ]
+    },
+    {
+      "mainSchemeCardId": "x.ff-doctor-doom-dh.10a",
+      "choices": [
+        [
+          "a_mess_of_things"
+        ],
+        [
+          "power_drain"
+        ],
+        [
+          "running_interference"
+        ]
+      ],
+      "recommendedChoice": 2
+    },
+    {
+      "mainSchemeCardId": "x.ff-doctor-doom-dh.11a",
+      "choices": [
+        [
+          "hydra_assault"
+        ],
+        [
+          "hydra_patrol"
+        ],
+        [
+          "legions_of_hydra"
+        ]
+      ],
+      "recommendedChoice": 0
+    },
+    {
+      "mainSchemeCardId": "x.ff-doctor-doom-dh.12a",
+      "choices": [
+        [
+          "band_of_badoon"
+        ],
+        [
+          "space_pirates"
+        ],
+        [
+          "armies_of_titan"
+        ]
+      ],
+      "recommendedChoice": 2
+    },
+    {
+      "mainSchemeCardId": "x.ff-doctor-doom-dh.13a",
+      "choices": [
+        [
+          "sinister_syndicate"
+        ],
+        [
+          "masters_of_evil"
+        ],
+        [
+          "wrecking_crew_modular"
+        ]
+      ],
+      "recommendedChoice": 0
+    },
+    {
+      "mainSchemeCardId": "x.ff-doctor-doom-dh.14a",
+      "choices": [
+        [
+          "goblin_gimmicks"
+        ],
+        [
+          "galactic_artifacts"
+        ],
+        [
+          "exper_weapon",
+          "weap_master"
+        ]
+      ],
+      "recommendedChoice": 2
+    }
+  ]
+}

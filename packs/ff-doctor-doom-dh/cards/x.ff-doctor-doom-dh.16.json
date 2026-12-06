@@ -1,0 +1,32 @@
+{
+  "id": "x.ff-doctor-doom-dh.16",
+  "name": "Wakanda",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "23",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "environment",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-doctor-doom"
+  ],
+  "boostIcons": 0,
+  "traits": [
+    "LOCATION",
+    "PORTAL"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Minions with the Robot trait gain Incite 1.\nWhen Revealed: Advance to the set-aside scheme Wakanda Infiltration A.",
+    "current": "Minions with the Robot trait gain Incite 1.\nWhen Revealed: Advance to the set-aside scheme Wakanda Infiltration A."
+  },
+  "flavor": "\"When Wakanda is an ocean of blood, an answer to open this vault will surface.\" —Doctor Doom",
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.16.constant"
+    },
+    {
+      "id": "x.ff-doctor-doom-dh.16.when-revealed"
+    }
+  ]
+}

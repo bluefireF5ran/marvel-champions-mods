@@ -1,0 +1,26 @@
+{
+  "id": "x.ff-doctor-doom-dh.31",
+  "name": "Energy Inversion Spell",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "12-13",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "treachery",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-doctor-doom"
+  ],
+  "boostIcons": 1,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: Discard all tough status cards from friendly characters in play. If 1 or more tough status cards were discarded this way, give Doctor Doom a tough status card. If no tough status cards were discarded this way, Doctor Doom attacks you.",
+    "current": "When Revealed: Discard all tough status cards from friendly characters in play. If 1 or more tough status cards were discarded this way, give Doctor Doom a tough status card. If no tough status cards were discarded this way, Doctor Doom attacks you."
+  },
+  "flavor": "\"Your family is doomed, Reed.\" —Doctor Doom",
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.31.when-revealed"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "x.ff-doctor-doom-dh.15",
+  "name": "Latveria",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "21",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "environment",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-doctor-doom"
+  ],
+  "boostIcons": 0,
+  "traits": [
+    "LOCATION",
+    "PORTAL"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Minions with the Robot trait get +1 SCH.\nWhen Revealed: Advance to the set-aside scheme Latverian Industriousness A.",
+    "current": "Minions with the Robot trait get +1 SCH.\nWhen Revealed: Advance to the set-aside scheme Latverian Industriousness A."
+  },
+  "flavor": "\"This land is DOOM'S--AS IS THE WORLD ENTIRE!\" —Doctor Doom",
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.15.constant"
+    },
+    {
+      "id": "x.ff-doctor-doom-dh.15.when-revealed"
+    }
+  ]
+}

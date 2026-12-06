@@ -1,0 +1,35 @@
+{
+  "id": "x.ff-doctor-doom-dh.52",
+  "name": "Vaultbreaker",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "6-7",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "minion",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-vibranium-heist"
+  ],
+  "atk": 1,
+  "sch": 2,
+  "hp": 5,
+  "statStars": [
+    "atk",
+    "sch"
+  ],
+  "boostIcons": 1,
+  "traits": [
+    "CRIMINAL"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "[star] Forced Response: After Vaultbreaker activates against you, deal 1 damage to the Vibranium Vault environment. If no damage was dealt this way, you and Vaultbreaker are confused.",
+    "current": "[star] Forced Response: After Vaultbreaker activates against you, deal 1 damage to the Vibranium Vault environment. If no damage was dealt this way, you and Vaultbreaker are confused."
+  },
+  "flavor": "\"My Lord, the tenth lock is proving very tricky.\"",
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.52.forced-response"
+    }
+  ]
+}

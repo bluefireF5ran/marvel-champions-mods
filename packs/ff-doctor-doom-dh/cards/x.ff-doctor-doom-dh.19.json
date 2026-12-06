@@ -1,0 +1,31 @@
+{
+  "id": "x.ff-doctor-doom-dh.19",
+  "name": "New York",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "30",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "environment",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-doctor-doom"
+  ],
+  "boostIcons": 0,
+  "traits": [
+    "LOCATION",
+    "PORTAL"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: Advance to the set-aside scheme New York Villainy A. Then, heal 2[per_hero] damage from Doctor Doom for each Portal environment in play.\nHero Action: Spend [mental] [wild] resources → discard this card.",
+    "current": "When Revealed: Advance to the set-aside scheme New York Villainy A. Then, heal 2[per_hero] damage from Doctor Doom for each Portal environment in play.\nHero Action: Spend [mental] [wild] resources → discard this card."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.19.when-revealed"
+    },
+    {
+      "id": "x.ff-doctor-doom-dh.19.hero-action"
+    }
+  ]
+}

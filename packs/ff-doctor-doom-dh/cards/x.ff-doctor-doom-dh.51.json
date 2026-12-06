@@ -1,0 +1,26 @@
+{
+  "id": "x.ff-doctor-doom-dh.51",
+  "name": "Break In",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "3-5",
+  "quantityInSet": 3,
+  "unique": false,
+  "type": "treachery",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-vibranium-heist"
+  ],
+  "boostIcons": 2,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: The villain attacks the Vibranium Vault. If no attack was made this way, they activate instead.",
+    "current": "When Revealed: The villain attacks the Vibranium Vault. If no attack was made this way, they activate instead."
+  },
+  "flavor": "\"This vault isn't computer encryption at all. These are alchemical symbols from a blood cult brilliant in the dark arts. An interesting puzzle.\" —Doctor Doom",
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.51.when-revealed"
+    }
+  ]
+}

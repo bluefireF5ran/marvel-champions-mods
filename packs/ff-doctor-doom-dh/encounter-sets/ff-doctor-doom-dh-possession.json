@@ -1,0 +1,11 @@
+{
+  "id": "ff-doctor-doom-dh-possession",
+  "name": "Possession",
+  "scenarioBound": true,
+  "packCodes": [
+    "ff-doctor-doom-dh"
+  ],
+  "setAsideCardIds": [
+    "x.ff-campaign-cards-dh.40"
+  ]
+}

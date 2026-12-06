@@ -1,0 +1,26 @@
+{
+  "id": "x.ff-doctor-doom-dh.32",
+  "name": "Eldritch Bolts",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "14-15",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "treachery",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-doctor-doom"
+  ],
+  "boostIcons": 2,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: Take 2 indirect damage. If your identity takes any amount of damage, you are stunned.",
+    "current": "When Revealed: Take 2 indirect damage. If your identity takes any amount of damage, you are stunned."
+  },
+  "flavor": "\"Doctor Doom is fighting ME. Which I have to admit is insanely cool... especially if I live to tell the tale.\" —Wiccan",
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.32.when-revealed"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "x.ff-doctor-doom-dh.34",
+  "name": "Welcome Your Doom",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "Doom Mode 1",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "environment",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-doctor-doom"
+  ],
+  "boostIcons": 0,
+  "traits": [
+    "SETTING"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Setup: You may reveal this card and use Doctor Doom (III) and Doctor Doom (IV) instead while playing expert mode.\nAllies take 1 additional consequential damage.\nForced Response: After your hero readies on your turn, take 1 damage.",
+    "current": "Setup: You may reveal this card and use Doctor Doom (III) and Doctor Doom (IV) instead while playing expert mode.\nAllies take 1 additional consequential damage.\nForced Response: After your hero readies on your turn, take 1 damage."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.34.constant"
+    },
+    {
+      "id": "x.ff-doctor-doom-dh.34.forced-response"
+    }
+  ]
+}

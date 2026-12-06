@@ -1,0 +1,31 @@
+{
+  "id": "x.ff-doctor-doom-dh.50b",
+  "name": "Vibranium-Infused Armor",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "2B",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "attachment",
+  "encounterSetIds": [],
+  "attachesTo": {
+    "kind": "villain"
+  },
+  "boostIcons": 0,
+  "traits": [
+    "ARMOR",
+    "TECH"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Setup: Set this card aside.\nAttach to the villain. This card cannot be removed from play.\nThe villain gains stalwart.",
+    "current": "Setup: Set this card aside.\nAttach to the villain. This card cannot be removed from play.\nThe villain gains stalwart."
+  },
+  "flavor": "\"I once possessed the Silver Surfer's power cosmic, and held the Cosmic Cube in my hand, but nothing compares to this.\" —Doctor Doom",
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.50b.constant"
+    }
+  ],
+  "otherFaceId": "x.ff-doctor-doom-dh.50a"
+}

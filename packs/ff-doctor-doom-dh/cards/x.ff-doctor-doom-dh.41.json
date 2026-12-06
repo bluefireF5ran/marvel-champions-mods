@@ -1,0 +1,42 @@
+{
+  "id": "x.ff-doctor-doom-dh.41",
+  "name": "Disarm: London",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "4",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "attachment",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-nuclear-threat"
+  ],
+  "attachesTo": {
+    "kind": "namedCard",
+    "name": "London"
+  },
+  "boostIcons": 0,
+  "traits": [
+    "DISARM CODE"
+  ],
+  "keywords": [
+    {
+      "name": "victory",
+      "value": 1
+    }
+  ],
+  "text": {
+    "printed": "Attach to London. Victory 1.\nWhen Revealed: Summon the London environment and put it into play.\nAction: Attach a card from your hand here.\nForced Interrupt: When 4 cards are attached here with printed costs of 1,2,2, and 3, remove London from the game.",
+    "current": "Attach to London. Victory 1.\nWhen Revealed: Summon the London environment and put it into play.\nAction: Attach a card from your hand here.\nForced Interrupt: When 4 cards are attached here with printed costs of 1,2,2, and 3, remove London from the game."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.41.when-revealed"
+    },
+    {
+      "id": "x.ff-doctor-doom-dh.41.action"
+    },
+    {
+      "id": "x.ff-doctor-doom-dh.41.forced-interrupt"
+    }
+  ]
+}

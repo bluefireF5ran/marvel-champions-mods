@@ -1,0 +1,31 @@
+{
+  "id": "x.ff-doctor-doom-dh.40",
+  "name": "London",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "3",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "environment",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-nuclear-threat"
+  ],
+  "boostIcons": 3,
+  "traits": [
+    "CITY"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: Summon the Disarm: London attachment and put it into play.\n[hazard]",
+    "current": "When Revealed: Summon the Disarm: London attachment and put it into play.\n[hazard]"
+  },
+  "flavor": "\"You have one hour to accept my rule...\" —Doom",
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.40.when-revealed"
+    }
+  ],
+  "schemeIcons": [
+    "hazard"
+  ]
+}

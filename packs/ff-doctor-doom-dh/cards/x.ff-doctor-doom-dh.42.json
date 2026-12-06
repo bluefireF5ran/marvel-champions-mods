@@ -1,0 +1,31 @@
+{
+  "id": "x.ff-doctor-doom-dh.42",
+  "name": "Washington",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "5",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "environment",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-nuclear-threat"
+  ],
+  "boostIcons": 3,
+  "traits": [
+    "CITY"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: Summon the Disarm: Washington attachment and put it into play.\n[acceleration]",
+    "current": "When Revealed: Summon the Disarm: Washington attachment and put it into play.\n[acceleration]"
+  },
+  "flavor": "\"...or be destroyed. Your move.\" —Doom",
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.42.when-revealed"
+    }
+  ],
+  "schemeIcons": [
+    "acceleration"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "x.ff-doctor-doom-dh.36",
+  "name": "Deadlines",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "2-3",
+  "quantityInSet": 2,
+  "unique": false,
+  "type": "treachery",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-doombot-factory"
+  ],
+  "boostIcons": 2,
+  "traits": [],
+  "keywords": [],
+  "text": {
+    "printed": "When Revealed: Discard the top card of the encounter deck until a Doombot minion is discarded and reveal it. Then, if the Doombot Multiplication side scheme is in play, place 2[per_hero] threat on it.",
+    "current": "When Revealed: Discard the top card of the encounter deck until a Doombot minion is discarded and reveal it. Then, if the Doombot Multiplication side scheme is in play, place 2[per_hero] threat on it."
+  },
+  "flavor": "\"I only need one of my cosmically-powered robot duplicates to defeat you.\" —Doctor Doom",
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.36.when-revealed"
+    }
+  ]
+}

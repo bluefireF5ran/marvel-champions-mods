@@ -1,0 +1,30 @@
+{
+  "id": "x.ff-doctor-doom-dh.24",
+  "name": "Leyline Network",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "5",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "environment",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-doctor-doom"
+  ],
+  "boostIcons": 0,
+  "traits": [
+    "PORTAL"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "When 4 or more Portal environments are in play, the players lose the game.\nForced Response: After a main scheme is completed, reveal the top card of the Portal deck.",
+    "current": "When 4 or more Portal environments are in play, the players lose the game.\nForced Response: After a main scheme is completed, reveal the top card of the Portal deck."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.24.constant"
+    },
+    {
+      "id": "x.ff-doctor-doom-dh.24.forced-response"
+    }
+  ]
+}

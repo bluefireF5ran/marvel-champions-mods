@@ -1,0 +1,35 @@
+{
+  "id": "x.ff-doctor-doom-dh.28",
+  "name": "Spiked Armor",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "8",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "attachment",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-doctor-doom"
+  ],
+  "attachesTo": {
+    "kind": "namedVillain",
+    "name": "Doctor Doom"
+  },
+  "boostIcons": 3,
+  "traits": [
+    "ARMOR"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Attach to Doctor Doom.\nDoctor Doom gains retaliate 1.\nHero Action: Spend [mental] [wild] resources → discard this card.",
+    "current": "Attach to Doctor Doom.\nDoctor Doom gains retaliate 1.\nHero Action: Spend [mental] [wild] resources → discard this card."
+  },
+  "flavor": "\"Your move.\" —Doctor Doom",
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.28.constant"
+    },
+    {
+      "id": "x.ff-doctor-doom-dh.28.hero-action"
+    }
+  ]
+}

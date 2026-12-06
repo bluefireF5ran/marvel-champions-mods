@@ -1,0 +1,44 @@
+{
+  "id": "x.ff-doctor-doom-dh.26",
+  "name": "Protection Spell",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "6",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "side_scheme",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-doctor-doom"
+  ],
+  "startingThreat": {
+    "base": 2,
+    "perPlayer": 0
+  },
+  "icons": [],
+  "boostIcons": 0,
+  "starIcon": true,
+  "traits": [],
+  "keywords": [
+    {
+      "name": "hinder",
+      "value": 0,
+      "perPlayer": 2
+    }
+  ],
+  "text": {
+    "printed": "Hinder 2[per_hero].\nForced Interrupt: When Doctor Doom would take any amount of damage, remove that much threat from here instead.\nForced Response: After the villain phase begins, complete the main scheme. Then, discard this card.\n[star] Boost: Reveal this card.",
+    "current": "Hinder 2[per_hero].\nForced Interrupt: When Doctor Doom would take any amount of damage, remove that much threat from here instead.\nForced Response: After the villain phase begins, complete the main scheme. Then, discard this card.\n[star] Boost: Reveal this card."
+  },
+  "flavor": "\"I win.\" —Doctor Doom",
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.26.forced-interrupt"
+    },
+    {
+      "id": "x.ff-doctor-doom-dh.26.forced-response"
+    },
+    {
+      "id": "x.ff-doctor-doom-dh.26.boost"
+    }
+  ]
+}

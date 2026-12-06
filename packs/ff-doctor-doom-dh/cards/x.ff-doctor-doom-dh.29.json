@@ -1,0 +1,33 @@
+{
+  "id": "x.ff-doctor-doom-dh.29",
+  "name": "Doom's Other Mask",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "9",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "attachment",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-doctor-doom"
+  ],
+  "attachesTo": {
+    "kind": "namedVillain",
+    "name": "Doctor Doom"
+  },
+  "boostIcons": 3,
+  "traits": [
+    "ITEM"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Attach to Doctor Doom.\n[amplify]\nHero Action: Spend [physical] [wild] resources → discard this card.",
+    "current": "Attach to Doctor Doom.\n[amplify]\nHero Action: Spend [physical] [wild] resources → discard this card."
+  },
+  "flavor": "\"Your skin rarely feels the sun's warmth, does it, Victor?\" —Soothsayer",
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.29.hero-action"
+    }
+  ],
+  "amplifyIcons": 1
+}

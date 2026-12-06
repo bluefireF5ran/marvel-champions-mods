@@ -1,0 +1,48 @@
+{
+  "id": "x.ff-doctor-doom-dh.45",
+  "name": "Rescue Franklin!",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "2",
+  "quantityInSet": 1,
+  "unique": false,
+  "type": "side_scheme",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-possession"
+  ],
+  "startingThreat": {
+    "base": 3,
+    "perPlayer": 0
+  },
+  "icons": [],
+  "boostIcons": 0,
+  "starIcon": true,
+  "traits": [],
+  "keywords": [
+    {
+      "name": "hinder",
+      "value": 0,
+      "perPlayer": 3
+    },
+    {
+      "name": "victory",
+      "value": 0
+    }
+  ],
+  "text": {
+    "printed": "Hinder 3[per_hero]. Victory 0.\nWhen Revealed: Tuck the set-aside Franklin Richards ally under this scheme.\nWhen Defeated: The defeating player adds the tucked Franklin Richards ally to their hand.\n[star] Boost: Reveal this card.",
+    "current": "Hinder 3[per_hero]. Victory 0.\nWhen Revealed: Tuck the set-aside Franklin Richards ally under this scheme.\nWhen Defeated: The defeating player adds the tucked Franklin Richards ally to their hand.\n[star] Boost: Reveal this card."
+  },
+  "flavor": "\"Dad! Help me!\" —Franklin Richards",
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.45.when-revealed"
+    },
+    {
+      "id": "x.ff-doctor-doom-dh.45.when-defeated"
+    },
+    {
+      "id": "x.ff-doctor-doom-dh.45.boost"
+    }
+  ]
+}

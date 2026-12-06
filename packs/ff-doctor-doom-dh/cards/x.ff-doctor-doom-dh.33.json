@@ -1,0 +1,47 @@
+{
+  "id": "x.ff-doctor-doom-dh.33",
+  "name": "Doombot",
+  "setCode": "ff-doctor-doom-dh",
+  "cycleId": "ff-doctor-doom-dh",
+  "collectorNumber": "16-19",
+  "quantityInSet": 4,
+  "unique": false,
+  "type": "minion",
+  "encounterSetIds": [
+    "ff-doctor-doom-dh-doctor-doom"
+  ],
+  "atk": "X",
+  "sch": 0,
+  "hp": 1,
+  "statStars": [
+    "atk"
+  ],
+  "boostIcons": 0,
+  "starIcon": true,
+  "traits": [
+    "ROBOT"
+  ],
+  "keywords": [
+    {
+      "name": "guard"
+    },
+    {
+      "name": "toughness"
+    }
+  ],
+  "text": {
+    "printed": "Guard. Toughness. Doombot ignores the piercing keyword.\n[star] Doombot's ATK is equal to the number of Doombot minions in play.\n[star] Boost: Reveal this card.",
+    "current": "Guard. Toughness. Doombot ignores the piercing keyword.\n[star] Doombot's ATK is equal to the number of Doombot minions in play.\n[star] Boost: Reveal this card."
+  },
+  "abilities": [
+    {
+      "id": "x.ff-doctor-doom-dh.33.constant"
+    },
+    {
+      "id": "x.ff-doctor-doom-dh.33.atk-constant"
+    },
+    {
+      "id": "x.ff-doctor-doom-dh.33.boost"
+    }
+  ]
+}
