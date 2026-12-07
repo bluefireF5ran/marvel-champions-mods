@@ -107,7 +107,7 @@ do after; the scripts take `--pack <id>` (find-precedent needs no pack; import-p
 | `transcribe-cards`               | Lists pictures with no record; writes draft stubs to `packs/<id>/.drafts/`     | Read each picture, fill its draft, ask about unclear fields |
 | `find-precedent`                 | Searches the game's card text and scripts (a sparse clone in `.cache/`)        | Read one script, copy its shape, cite it             |
 | `script-card`                    | Lists unscripted abilities with card text and a suggested builder              | Write each script from a precedent; report gaps      |
-| `validate-and-fix`               | Runs validate (with typecheck) and test; one compact issue list with hints     | Fix mechanical issues; report DSL gaps and questions |
+| `validate-and-fix`               | Runs validate (with typecheck) and test; one compact issue list with hints and `[untested]` cards | Fix mechanical issues; report DSL gaps, questions and unverified cards |
 | `describe-pack`                  | Drafts the metadata and the `path:` entry; prints facts and TODOs              | Ask for the TODO facts, rerun with flags, proofread  |
 
 | Subagent (`.agents/agents/`) | Use when                                                                                   |

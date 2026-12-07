@@ -29,7 +29,7 @@ The registry's check repeats the first six; tick them once you have checked them
 - [ ] The file is `packs/<id>.yaml`, and `id` is the `id` in the pack's `pack.json`.
 - [ ] `commit` is the full 40-character sha the tag points at (`git rev-parse <tag>^{commit}`).
 - [ ] The tag's GitHub release carries `<id>-<version>.zip`, attached by the template's CI (not uploaded by hand).
-- [ ] The pack repo's CI (validate, typecheck, test) is green at that tag.
+- [ ] The pack repo's CI (validate, which type-checks the scripts, and test) is green at that tag.
 - [ ] `version` in `pack.json` has never been published before (an update bumps it).
 - [ ] `pack.json`'s `permission` is `granted`, and its `languages` cover every language the pack ships
       (`npx mc-pack validate . --publish`, or the template's submit script, passes).

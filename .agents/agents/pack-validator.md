@@ -15,9 +15,10 @@ a mistake and you report what is a decision.
 
 ## How you work
 
-1. Run the validate-and-fix skill's script (`.agents/skills/validate-and-fix/SKILL.md`). It runs all three checks and
-   prints a compact list of issues, each with a hint pointing at the right section of `docs/validation-errors.md`. Do
-   not re-run the three commands by hand and paste their raw output; work from the compact list.
+1. Run the validate-and-fix skill's script (`.agents/skills/validate-and-fix/SKILL.md`). It runs both checks (validate,
+   which type-checks the scripts, and test) and prints a compact list of issues, each with a hint pointing at the right
+   section of `docs/validation-errors.md`. Do not re-run the commands by hand and paste their raw output; work from the
+   compact list. Every `[untested]` card it lists is unverified: report it as such, never as passing.
 2. Fix mechanical problems yourself: a wrong card code or id prefix, a missing required field, a keyword object with
    the wrong shape, an encounter set with no record, a stale `requires.dslFeatures`, a typo between a card's ability
    id and its script key, a TypeScript type error in a script (check the builder's signature in
