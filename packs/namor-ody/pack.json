@@ -1,6 +1,6 @@
 {
   "id": "namor-ody",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "kind": "hero",
   "name": "Namor",
   "authors": [
@@ -18,7 +18,9 @@
   "license": "Fan-made, non-commercial; see CREDITS.md",
   "requires": {
     "app": ">=0.54.0",
-    "packs": []
+    "packs": [
+      "ody-aspect-cards"
+    ]
   },
   "languages": {
     "base": "en",

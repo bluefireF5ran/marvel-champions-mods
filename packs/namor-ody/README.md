@@ -16,18 +16,11 @@ hand, with each ability commented with the base card it copies.
 - **Deep.** Deep abilities are active only while your deck has 15 or fewer cards. On the identity and on Atlantis
   they are constant abilities; on an event, the Deep line resolves together with the event when you play it.
 - **Deck** `decks/namor-ody-protection.json`: the author's Protection starter deck. Four of its cards are Odysseus's
-  own aspect cards (`ody-aspect-cards`), and a pack can't require another pack yet. So each one is replaced by a
-  base-game card of the same type, cost and aspect:
-
-  | Odysseus aspect card | Replaced by |
-  | --- | --- |
-  | Captain America (Protection ally, 4) | Luke Cage (01076) |
-  | Invisible Woman (Protection ally, 3) | Black Widow (01075) |
-  | Namora (Protection ally, 3) | Brother Voodoo (09012) |
-  | The Long Game (Basic upgrade, 1) | Resourceful (10032) |
-
-  Restore the originals once `requires.packs` is supported. The Deep (Permanent, Setup) is also in the deck: the game
-  needs every card of the identity's set there, and it starts the game in play.
+  own aspect cards: Captain America, Invisible Woman, Namora (Protection allies) and The Long Game (Basic upgrade).
+  They are in the pack `ody-aspect-cards`, which this pack requires (`requires.packs`), so installing Namor installs
+  them too. Version 0.1.0 used base-game stand-ins of the same type, cost and aspect: Luke Cage (01076), Black
+  Widow (01075), Brother Voodoo (09012) and Resourceful (10032). The Deep (Permanent, Setup) is also in the deck: the
+  game needs every card of the identity's set there, and it starts the game in play.
 
 ## Mod SDK version
 

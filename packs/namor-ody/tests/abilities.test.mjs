@@ -14,6 +14,11 @@ const importModule = (p) =>
     interopDefault: false,
   }).import(p);
 const pack = assemblePack(await loadPackSource(fileURLToPath(new URL("../", import.meta.url)), { importModule }));
+// The deck uses Odysseus's aspect cards from the required pack ody-aspect-cards, so every game loads it beside this one.
+const odyAspectCards = assemblePack(
+  await loadPackSource(fileURLToPath(new URL("../../ody-aspect-cards/", import.meta.url)), { importModule }),
+);
+const start = (opts = {}) => abilityTest(pack, { extraPacks: [odyAspectCards], ...opts });
 
 // One test (or more) per scripted ability, against the printed text: a positive case, and a negative or limit case where
 // the text has a condition (Deep, form, payment, "another friendly character"). Run with
@@ -93,13 +98,13 @@ function dealNext(t, code, boost = HYDRA_MERCENARY) {
 // ===========================================================================================================
 
 test("01a Deep: Namor gets +1 THW and +1 ATK with 15 cards in the deck", () => {
-  const t = abilityTest(pack);
+  const t = start();
   setDeck(t, 15);
   t.setThreat(t.mainScheme, 10);
   t.basicThwart(t.identity, t.mainScheme);
   drive(t);
   assert.equal(t.threat(t.mainScheme), 7, "THW 2 + 1");
-  const u = abilityTest(pack);
+  const u = start();
   setDeck(u, 15);
   const before = u.damage(u.villain);
   u.basicAttack(u.identity, u.villain);
@@ -108,7 +113,7 @@ test("01a Deep: Namor gets +1 THW and +1 ATK with 15 cards in the deck", () => {
 });
 
 test("01a Deep: inactive with 16 cards in the deck", () => {
-  const t = abilityTest(pack);
+  const t = start();
   setDeck(t, 16);
   t.setThreat(t.mainScheme, 10);
   t.basicThwart(t.identity, t.mainScheme);
@@ -117,7 +122,7 @@ test("01a Deep: inactive with 16 cards in the deck", () => {
 });
 
 test("01a Arrogance: another friendly character's Action targeting Namor (Mantis) discards 1 card from the hand", () => {
-  const t = abilityTest(pack);
+  const t = start();
   const mantis = t.inPlay(MANTIS);
   t.setDamage(t.identity, 5);
   const kept = [t.hand(ENERGY), t.hand(MENTAL)];
@@ -129,7 +134,7 @@ test("01a Arrogance: another friendly character's Action targeting Namor (Mantis
 });
 
 test("01a Arrogance: not Namor's own event (First Aid), not a support (Med Team), not in alter-ego form", () => {
-  const t = abilityTest(pack);
+  const t = start();
   t.setDamage(t.identity, 5);
   const aid = t.hand(FIRST_AID);
   const pay = t.giveResources(1);
@@ -139,7 +144,7 @@ test("01a Arrogance: not Namor's own event (First Aid), not a support (Med Team)
   assert.equal(t.damage(t.identity), 3, "First Aid healed Namor");
   assert.equal(handCount(t), 1, "nothing discarded: Namor performed his own event");
 
-  const u = abilityTest(pack);
+  const u = start();
   u.setDamage(u.identity, 5);
   const med = u.inPlay(MED_TEAM);
   u.setCounter(med, "medical", 3);
@@ -149,7 +154,7 @@ test("01a Arrogance: not Namor's own event (First Aid), not a support (Med Team)
   assert.equal(u.damage(u.identity), 3, "Med Team healed Namor");
   assert.equal(handCount(u), 1, "a support performs nothing");
 
-  const v = abilityTest(pack, { form: "alterEgo" });
+  const v = start({ form: "alterEgo" });
   const mantis = v.inPlay(MANTIS);
   v.setDamage(v.identity, 5);
   v.hand(MENTAL);
@@ -175,7 +180,7 @@ const discardsAndHeals = (t, handCards) =>
     .map((e) => (e.type === "cardMoved" ? "discard" : "heal"));
 
 test("01a Arrogance: two separate Actions (Mantis used twice, then Wong) discard one card each, each before its heal", () => {
-  const t = abilityTest(pack);
+  const t = start();
   const mantis = t.inPlay(MANTIS);
   const wong = t.inPlay(WONG);
   t.setDamage(t.identity, 9);
@@ -198,7 +203,7 @@ test("01a Arrogance: two separate Actions (Mantis used twice, then Wong) discard
 
 test("01a Arrogance: an upgrade's Hero Action on your hero is Namor's own (Tenacity; Adrenal Stims readies and heals him: no discard)", () => {
   for (const code of [TENACITY, ADRENAL_STIMS]) {
-    const t = abilityTest(pack);
+    const t = start();
     const upgrade = t.inPlay(code);
     t.setDamage(t.identity, 8);
     t.setExhausted(t.identity);
@@ -223,7 +228,7 @@ const LEAD_FROM_THE_FRONT = "01070";
 const pickNamor = (x) => (x.options().includes("Namor") ? "Namor" : x.options().includes("p1") ? "p1" : undefined);
 
 test("01a Arrogance (two seats): another player's event (First Aid) on Namor: one discard, before the heal", () => {
-  const t = abilityTest(pack, { players: [{}] });
+  const t = start({ players: [{}] });
   const p2 = t.as(2);
   t.setDamage(t.identity, 5);
   const hand = [t.hand(MENTAL), t.hand(MENTAL)];
@@ -237,7 +242,7 @@ test("01a Arrogance (two seats): another player's event (First Aid) on Namor: on
 });
 
 test("01a Arrogance (two seats): one ability naming Namor in three effects (Morale Boost) discards once; two of them, twice", () => {
-  const t = abilityTest(pack, { players: [{}] });
+  const t = start({ players: [{}] });
   const p2 = t.as(2);
   const hand = [t.hand(MENTAL), t.hand(MENTAL), t.hand(MENTAL)];
   p2.play(p2.hand(MORALE_BOOST), { pay: p2.giveResources(1) });
@@ -254,7 +259,7 @@ test("01a Arrogance (two seats): one ability naming Namor in three effects (Mora
 });
 
 test("01a Arrogance (two seats): another player's upgrade's Hero Action (Cargo Hold, performed by their hero) on Namor discards", () => {
-  const t = abilityTest(pack, { players: [{}] });
+  const t = start({ players: [{}] });
   const p2 = t.as(2);
   t.setDamage(t.identity, 5);
   const hand = [t.hand(MENTAL), t.hand(MENTAL)];
@@ -266,7 +271,7 @@ test("01a Arrogance (two seats): another player's upgrade's Hero Action (Cargo H
 });
 
 test("01a Arrogance (two seats): another player's support's Action on Namor is no character's (Med Team): no discard", () => {
-  const t = abilityTest(pack, { players: [{}] });
+  const t = start({ players: [{}] });
   const p2 = t.as(2);
   t.setDamage(t.identity, 5);
   const hand = [t.hand(MENTAL), t.hand(MENTAL)];
@@ -282,7 +287,7 @@ test("01a Arrogance (two seats): another player's support's Action on Namor is n
 // character that player controls", not something aimed at those characters (RRG 1.8 p. 26; FFG Jubilee ruling,
 // 2026-06-02; FFG ruling #26, 2023-06-15; confirmed by the game PR #1204 SDK thread), so Arrogance is not heard.
 test("01a Arrogance (two seats): Lead from the Front choosing Namor's player does not target Namor: no discard", () => {
-  const t = abilityTest(pack, { players: [{}] });
+  const t = start({ players: [{}] });
   const p2 = t.as(2);
   const hand = [t.hand(MENTAL), t.hand(MENTAL)];
   p2.play(p2.hand(LEAD_FROM_THE_FRONT), { pay: p2.giveResources(2) });
@@ -295,13 +300,13 @@ test("01a Arrogance (two seats): Lead from the Front choosing Namor's player doe
 // ===========================================================================================================
 
 test("01b Deep: Namor McKenzie gets +2 REC (recovers 6) with 15 cards; 4 with 16", () => {
-  const t = abilityTest(pack, { form: "alterEgo" });
+  const t = start({ form: "alterEgo" });
   setDeck(t, 15);
   t.setDamage(t.identity, 10);
   t.basicRecover();
   drive(t);
   assert.equal(t.damage(t.identity), 4);
-  const u = abilityTest(pack, { form: "alterEgo" });
+  const u = start({ form: "alterEgo" });
   setDeck(u, 16);
   u.setDamage(u.identity, 10);
   u.basicRecover();
@@ -310,7 +315,7 @@ test("01b Deep: Namor McKenzie gets +2 REC (recovers 6) with 15 cards; 4 with 16
 });
 
 test("01b Symbol of Royalty: Setup puts Neptune's Trident in the opening hand, then the deck is shuffled", () => {
-  const t = abilityTest(pack, { keepOpeningHand: true });
+  const t = start({ keepOpeningHand: true });
   const tridents = t.instancesOf("09");
   assert.equal(tridents.length, 1);
   assert.equal(t.zoneKind(tridents[0]), "hand");
@@ -322,7 +327,7 @@ test("01b Symbol of Royalty: Setup puts Neptune's Trident in the opening hand, t
 // ===========================================================================================================
 
 test("02 Atlantean Skin: a tough status card; Deep draws 1", () => {
-  const t = abilityTest(pack);
+  const t = start();
   setDeck(t, 15);
   const pay = t.giveResources(1);
   t.play(t.hand("02"), { pay });
@@ -332,7 +337,7 @@ test("02 Atlantean Skin: a tough status card; Deep draws 1", () => {
 });
 
 test("02 Atlantean Skin: no draw with 16 cards", () => {
-  const t = abilityTest(pack);
+  const t = start();
   setDeck(t, 16);
   const pay = t.giveResources(1);
   t.play(t.hand("02"), { pay });
@@ -346,7 +351,7 @@ test("02 Atlantean Skin: no draw with 16 cards", () => {
 // ===========================================================================================================
 
 test("03 Furious Strike: 7 damage; Deep readies Namor", () => {
-  const t = abilityTest(pack);
+  const t = start();
   setDeck(t, 15);
   t.setExhausted(t.identity);
   const before = t.damage(t.villain);
@@ -358,14 +363,14 @@ test("03 Furious Strike: 7 damage; Deep readies Namor", () => {
 });
 
 test("03 Furious Strike: Namor stays exhausted with 16 cards; not playable in alter-ego form", () => {
-  const t = abilityTest(pack);
+  const t = start();
   setDeck(t, 16);
   t.setExhausted(t.identity);
   const pay = t.giveResources(3);
   t.play(t.hand("03"), { pay });
   drive(t, (x) => (promptKind(x) === "chooseTarget" ? "Rhino" : undefined));
   assert.equal(t.exhausted(t.identity), true);
-  const u = abilityTest(pack, { form: "alterEgo" });
+  const u = start({ form: "alterEgo" });
   u.giveResources(3);
   assert.equal(u.whyNot(u.hand("03"))?.reason, "wrong_form");
 });
@@ -375,7 +380,7 @@ test("03 Furious Strike: Namor stays exhausted with 16 cards; not playable in al
 // ===========================================================================================================
 
 test("04 Imperius Rex!: on a basic thwart, deal 1 damage to an enemy, then keep 1 of the top 2 cards and discard the other", () => {
-  const t = abilityTest(pack);
+  const t = start();
   const rex = t.hand("04");
   const second = t.deckTop(FIRST_AID);
   const first = t.deckTop(MED_TEAM);
@@ -397,7 +402,7 @@ test("04 Imperius Rex!: on a basic thwart, deal 1 damage to an enemy, then keep 
 });
 
 test("04 Imperius Rex!: the other option removes 1 threat; not offered for a recovery in alter-ego form", () => {
-  const t = abilityTest(pack);
+  const t = start();
   t.hand("04");
   t.setThreat(t.mainScheme, 10);
   const before = t.damage(t.villain);
@@ -407,7 +412,7 @@ test("04 Imperius Rex!: the other option removes 1 threat; not offered for a rec
   assert.equal(t.threat(t.mainScheme), 9);
   assert.equal(t.damage(t.villain), before + 2, "only the attack's 2");
 
-  const u = abilityTest(pack, { form: "alterEgo" });
+  const u = start({ form: "alterEgo" });
   u.hand("04");
   u.setDamage(u.identity, 4);
   u.basicRecover();
@@ -422,7 +427,7 @@ const moveOrder = (t, ids) =>
     .map((e) => (e.type === "cardMoved" ? `${e.instanceId}:${e.to.kind}` : e.type === "deckShuffled" ? "shuffle" : "dealt"));
 
 test("04 Imperius Rex!: one card left: it is added to hand, the deck resets, and nothing of the new deck is discarded", () => {
-  const t = abilityTest(pack);
+  const t = start();
   const rex = t.hand("04");
   setDeck(t, 0);
   const last = t.deckTop(MED_TEAM);
@@ -439,7 +444,7 @@ test("04 Imperius Rex!: one card left: it is added to hand, the deck resets, and
 });
 
 test("04 Imperius Rex!: two cards left: the other is discarded, then the deck resets with it; nothing else is discarded", () => {
-  const t = abilityTest(pack);
+  const t = start();
   const rex = t.hand("04");
   setDeck(t, 0);
   const second = t.deckTop(FIRST_AID);
@@ -470,7 +475,7 @@ test("04 Imperius Rex!: two cards left: the other is discarded, then the deck re
 });
 
 test("04 Imperius Rex!: three or more cards: only the two looked at move; the third stays on top", () => {
-  const t = abilityTest(pack);
+  const t = start();
   setDeck(t, 0);
   const third = t.deckTop(MED_TEAM);
   const second = t.deckTop(FIRST_AID);
@@ -490,7 +495,7 @@ test("04 Imperius Rex!: three or more cards: only the two looked at move; the th
 });
 
 test("04 Imperius Rex!: with no threat on any scheme only the damage option is offered; damage a tough card prevents still lets the look resolve", () => {
-  const t = abilityTest(pack);
+  const t = start();
   t.hand("04");
   t.setThreat(t.mainScheme, 0);
   t.setStatus(t.villain, "tough", 1);
@@ -517,14 +522,14 @@ test("04 Imperius Rex!: with no threat on any scheme only the damage option is o
 // ===========================================================================================================
 
 test("05 Royal Authority: thwart 3; Deep removes 2 more from a scheme", () => {
-  const t = abilityTest(pack);
+  const t = start();
   setDeck(t, 15);
   t.setThreat(t.mainScheme, 10);
   const pay = t.giveResources(2);
   t.play(t.hand("05"), { pay });
   drive(t);
   assert.equal(t.threat(t.mainScheme), 5);
-  const u = abilityTest(pack);
+  const u = start();
   setDeck(u, 16);
   u.setThreat(u.mainScheme, 10);
   const pay2 = u.giveResources(2);
@@ -538,7 +543,7 @@ test("05 Royal Authority: thwart 3; Deep removes 2 more from a scheme", () => {
 // ===========================================================================================================
 
 test("06 Wrath of the Sea: 10 damage to one enemy without Deep", () => {
-  const t = abilityTest(pack);
+  const t = start();
   setDeck(t, 16);
   const m = engaged(t, HYDRA_MERCENARY);
   const before = t.damage(t.villain);
@@ -550,7 +555,7 @@ test("06 Wrath of the Sea: 10 damage to one enemy without Deep", () => {
 });
 
 test("06 Wrath of the Sea: Deep divides the 10 among enemies as you choose", () => {
-  const t = abilityTest(pack);
+  const t = start();
   setDeck(t, 15);
   const m = engaged(t, HYDRA_MERCENARY);
   const before = t.damage(t.villain);
@@ -568,16 +573,16 @@ test("06 Wrath of the Sea: Deep divides the 10 among enemies as you choose", () 
 // ===========================================================================================================
 
 test("07 Atlantis: +1 hand size; +2 with Deep", () => {
-  const base = abilityTest(pack);
+  const base = start();
   setDeck(base, 30);
   base.endTurn();
   assert.equal(handCount(base), 4, "Namor's printed hand size");
-  const t = abilityTest(pack);
+  const t = start();
   setDeck(t, 30);
   t.inPlay("07");
   t.endTurn();
   assert.equal(handCount(t), 5, "4 + 1");
-  const u = abilityTest(pack);
+  const u = start();
   setDeck(u, 15);
   u.inPlay("07");
   u.endTurn();
@@ -587,7 +592,7 @@ test("07 Atlantis: +1 hand size; +2 with Deep", () => {
 test("07 Atlantis: the end-of-turn draw that crosses into Deep keeps drawing to the new hand size", () => {
   // 20 cards: after the 5th draw the deck holds 15, Deep switches on and the hand size becomes 6 (the draw is
   // "until" the hand size, read as it goes).
-  const t = abilityTest(pack);
+  const t = start();
   setDeck(t, 20);
   t.inPlay("07");
   t.endTurn();
@@ -595,7 +600,7 @@ test("07 Atlantis: the end-of-turn draw that crosses into Deep keeps drawing to 
 });
 
 test("07 Atlantis Action: exhaust → discard the top 4 cards of the deck", () => {
-  const t = abilityTest(pack, { form: "alterEgo" });
+  const t = start({ form: "alterEgo" });
   const atlantis = t.inPlay("07");
   const top = [t.deckTop(FIRST_AID), t.deckTop(FIRST_AID), t.deckTop(FIRST_AID), t.deckTop(FIRST_AID)];
   const fifth = me(t).deck[4];
@@ -607,7 +612,7 @@ test("07 Atlantis Action: exhaust → discard the top 4 cards of the deck", () =
 });
 
 test("07 Atlantis Action: or shuffle the bottom-most 4 cards of the discard pile into the deck", () => {
-  const t = abilityTest(pack, { form: "alterEgo" });
+  const t = start({ form: "alterEgo" });
   const atlantis = t.inPlay("07");
   // `discard` adds to the bottom of the pile: the first two are on top, the last four are the bottom-most.
   const topTwo = [t.discard(MED_TEAM), t.discard(MED_TEAM)];
@@ -621,10 +626,10 @@ test("07 Atlantis Action: or shuffle the bottom-most 4 cards of the discard pile
 });
 
 test("07 Atlantis Action: an Alter-Ego Action, once (exhaust cost)", () => {
-  const t = abilityTest(pack);
+  const t = start();
   const atlantis = t.inPlay("07");
   assert.equal(t.canUse(atlantis, "07.atlantis-action"), false, "not in hero form");
-  const u = abilityTest(pack, { form: "alterEgo" });
+  const u = start({ form: "alterEgo" });
   const a2 = u.inPlay("07");
   u.setExhausted(a2);
   assert.equal(u.canUse(a2, "07.atlantis-action"), false, "exhausted");
@@ -635,7 +640,7 @@ test("07 Atlantis Action: an Alter-Ego Action, once (exhaust cost)", () => {
 // ===========================================================================================================
 
 test("08 Ankle Wings: with another copy in play your hero is Aerial (Ever Vigilant is playable)", () => {
-  const t = abilityTest(pack);
+  const t = start();
   t.inPlay("08", { attachTo: t.identity });
   t.inPlay("08", { attachTo: t.identity });
   t.giveResources(3);
@@ -644,7 +649,7 @@ test("08 Ankle Wings: with another copy in play your hero is Aerial (Ever Vigila
 });
 
 test("08 Ankle Wings: a single copy gives no Aerial", () => {
-  const t = abilityTest(pack);
+  const t = start();
   t.inPlay("08", { attachTo: t.identity });
   t.giveResources(3);
   const ev = t.hand(EVER_VIGILANT);
@@ -652,7 +657,7 @@ test("08 Ankle Wings: a single copy gives no Aerial", () => {
 });
 
 test("08 Ankle Wings Resource: exhaust it for an [energy] resource", () => {
-  const t = abilityTest(pack);
+  const t = start();
   setDeck(t, 16);
   const wings = t.inPlay("08", { attachTo: t.identity });
   t.giveResources(1);
@@ -671,7 +676,7 @@ test("08 Ankle Wings Resource: exhaust it for an [energy] resource", () => {
 // ===========================================================================================================
 
 test("09 Neptune's Trident: retaliate 1 in hero form", () => {
-  const t = abilityTest(pack);
+  const t = start();
   t.inPlay("09", { attachTo: t.identity });
   const before = t.damage(t.villain);
   t.endTurn();
@@ -680,7 +685,7 @@ test("09 Neptune's Trident: retaliate 1 in hero form", () => {
 });
 
 test("09 Neptune's Trident: after an event paid with [energy], a Namor card on top goes to the hand", () => {
-  const t = abilityTest(pack);
+  const t = start();
   setDeck(t, 20);
   t.inPlay("09", { attachTo: t.identity });
   const top = t.deckTop("05"); // Royal Authority: a Namor card
@@ -694,7 +699,7 @@ test("09 Neptune's Trident: after an event paid with [energy], a Namor card on t
 });
 
 test("09 Neptune's Trident: a non-Namor card stays discarded; no trigger for a [physical] payment", () => {
-  const t = abilityTest(pack);
+  const t = start();
   t.inPlay("09", { attachTo: t.identity });
   const top = t.deckTop(MED_TEAM);
   t.play(t.hand(FIRST_AID), { pay: [t.hand(ENERGY)] });
@@ -702,7 +707,7 @@ test("09 Neptune's Trident: a non-Namor card stays discarded; no trigger for a [
   drive(t);
   assert.equal(t.zoneKind(top), "discard");
 
-  const u = abilityTest(pack);
+  const u = start();
   u.inPlay("09", { attachTo: u.identity });
   const top2 = u.deckTop("05");
   u.play(u.hand(FIRST_AID), { pay: [u.hand(PHYSICAL)] });
@@ -712,7 +717,7 @@ test("09 Neptune's Trident: a non-Namor card stays discarded; no trigger for a [
 });
 
 test("09 Neptune's Trident: a [wild] resource counts; a Hero Response, so not in alter-ego form", () => {
-  const t = abilityTest(pack);
+  const t = start();
   t.inPlay("09", { attachTo: t.identity });
   const top = t.deckTop("05");
   t.play(t.hand(FIRST_AID), { pay: [t.hand(WILD)] });
@@ -724,7 +729,7 @@ test("09 Neptune's Trident: a [wild] resource counts; a Hero Response, so not in
   drive(t);
   assert.equal(t.zoneKind(top), "hand");
 
-  const u = abilityTest(pack, { form: "alterEgo" });
+  const u = start({ form: "alterEgo" });
   u.inPlay("09", { attachTo: u.identity });
   const top2 = u.deckTop("05");
   u.play(u.hand(FIRST_AID), { pay: [u.hand(ENERGY)] });
@@ -734,7 +739,7 @@ test("09 Neptune's Trident: a [wild] resource counts; a Hero Response, so not in
 });
 
 test("09 Neptune's Trident: the discard happens before the event resolves (16 → 15 switches Deep on for it)", () => {
-  const t = abilityTest(pack);
+  const t = start();
   setDeck(t, 16);
   t.inPlay("09", { attachTo: t.identity });
   t.deckTop(MED_TEAM); // the deck is now 17 cards: the Trident discards 1 → 16, no Deep
@@ -743,7 +748,7 @@ test("09 Neptune's Trident: the discard happens before the event resolves (16 �
   drive(t);
   assert.equal(handCount(t), 0, "16 cards: no Deep draw");
 
-  const u = abilityTest(pack);
+  const u = start();
   setDeck(u, 16);
   u.inPlay("09", { attachTo: u.identity });
   u.play(u.hand("02"), { pay: [u.hand(ENERGY)] });
@@ -760,7 +765,7 @@ test("09 Neptune's Trident: the discard happens before the event resolves (16 �
 test("10 Atlantis Attacks: 3 additional threat when the Namor player has 15 or fewer cards, not 16", () => {
   const threatAt = (n) => {
     // Hero form: the villain phase stops at Rhino's attack, before the encounter card is dealt.
-    const t = abilityTest(pack);
+    const t = start();
     const card = dealNext(t, "10");
     t.endTurn();
     assert.equal(promptKind(t), "declareDefender");
@@ -774,7 +779,7 @@ test("10 Atlantis Attacks: 3 additional threat when the Namor player has 15 or f
   assert.equal(deep - shallow, 3);
 });
 test("10 Atlantis Attacks: the Namor McKenzie player's deck is read in either form", () => {
-  const t = abilityTest(pack, { form: "alterEgo" });
+  const t = start({ form: "alterEgo" });
   const card = dealNext(t, "10");
   setDeck(t, 21); // the end-of-turn draw takes 6 (alter-ego hand size): 15 left when the card is revealed
   t.endTurn();
@@ -787,7 +792,7 @@ test("10 Atlantis Attacks: the Namor McKenzie player's deck is read in either fo
 // ===========================================================================================================
 
 test("11 Attuma When Revealed: discard the top 5 cards of your deck", () => {
-  const t = abilityTest(pack);
+  const t = start();
   const card = dealNext(t, "11");
   t.endTurn();
   const top = me(t).deck.slice(0, 6);
@@ -806,7 +811,7 @@ function attumaAttacks(t) {
 }
 
 test("11 Attuma Forced Response: after he attacks you, discard cards from the top of your deck equal to damage dealt", () => {
-  const t = abilityTest(pack);
+  const t = start();
   attumaAttacks(t);
   const deck = deckCount(t);
   const hp = t.damage(t.identity);
@@ -818,7 +823,7 @@ test("11 Attuma Forced Response: after he attacks you, discard cards from the to
 });
 
 test("11 Attuma Forced Response: a defended attack that deals 0 damage discards nothing", () => {
-  const t = abilityTest(pack);
+  const t = start();
   attumaAttacks(t);
   const mark = t.events.length;
   // Namor defends (DEF 2 against ATK 2): the attack deals no damage.
@@ -833,7 +838,7 @@ test("11 Attuma Forced Response: a defended attack that deals 0 damage discards 
 test("11 Attuma Forced Response: damage a tough status card prevents still counts as dealt (the engine's reading)", () => {
   // `attackDamageDealt` counts damage dealt, prevention included (its doc: RRG 1.8 "Damage", p. 14), as Bulldozer's
   // Helmet (07049) in the base game. Rules question for the owner (see the handoff): dealt (this) or taken.
-  const t = abilityTest(pack);
+  const t = start();
   const attuma = attumaAttacks(t);
   t.setStatus(t.identity, "tough");
   const hp = t.damage(t.identity);
@@ -847,7 +852,7 @@ test("11 Attuma Forced Response: damage a tough status card prevents still count
 });
 
 test("11 Attuma Forced Response: an ally defending takes the damage, which is still the damage this attack dealt", () => {
-  const t = abilityTest(pack);
+  const t = start();
   const luke = t.inPlay("01076"); // Luke Cage, 5 hit points
   attumaAttacks(t);
   const deck = deckCount(t);
@@ -859,7 +864,7 @@ test("11 Attuma Forced Response: an ally defending takes the damage, which is st
 });
 
 test("11 Attuma Boost: discard cards from the top of your deck equal to cards in your hand", () => {
-  const t = abilityTest(pack);
+  const t = start();
   const attuma = t.encounterTop("11"); // Rhino's boost card
   t.endTurn();
   t.emptyHand();
@@ -875,7 +880,7 @@ test("11 Attuma Boost: discard cards from the top of your deck equal to cards in
 // ===========================================================================================================
 
 test("12 Atlantean Traitor When Revealed: discard the top 3 cards of your deck", () => {
-  const t = abilityTest(pack);
+  const t = start();
   const card = dealNext(t, "12");
   t.endTurn();
   const top = me(t).deck.slice(0, 4);
@@ -886,7 +891,7 @@ test("12 Atlantean Traitor When Revealed: discard the top 3 cards of your deck",
 });
 
 test("12 Atlantean Traitor Boost: discard the top 3 cards of your deck", () => {
-  const t = abilityTest(pack);
+  const t = start();
   t.encounterTop("12");
   t.endTurn();
   const top = me(t).deck.slice(0, 4);
@@ -929,7 +934,7 @@ function revealIncited(t, resources, pick) {
 const surged = (t) => t.eventsOf("surgeTriggered").length > 0;
 
 test("13 Incited Conflict: pay the cost of the ally with the most remaining hit points: it stays, and the card surges", () => {
-  const t = abilityTest(pack);
+  const t = start();
   const luke = t.inPlay(LUKE_CAGE);
   const maria = t.inPlay(MARIA_HILL);
   const { seen } = revealIncited(t, 4, () => undefined);
@@ -942,7 +947,7 @@ test("13 Incited Conflict: pay the cost of the ally with the most remaining hit 
 });
 
 test("13 Incited Conflict: decline to pay, so discard it: no surge", () => {
-  const t = abilityTest(pack);
+  const t = start();
   const luke = t.inPlay(LUKE_CAGE);
   const maria = t.inPlay(MARIA_HILL);
   revealIncited(t, 4, (x) => (promptKind(x) === "spendResources" ? null : undefined));
@@ -954,7 +959,7 @@ test("13 Incited Conflict: decline to pay, so discard it: no surge", () => {
 
 test("13 Incited Conflict: an unaffordable cost is not a way to keep the ally: it is discarded, no surge", () => {
   for (const resources of [0, 1]) {
-    const t = abilityTest(pack);
+    const t = start();
     const luke = t.inPlay(LUKE_CAGE); // cost 4
     const { seen } = revealIncited(t, resources, () => undefined);
     // With 0 cards no spend is offered; with 1 the engine still opens the spend prompt, and the 1 card (not enough)
@@ -967,7 +972,7 @@ test("13 Incited Conflict: an unaffordable cost is not a way to keep the ally: i
 });
 
 test("13 Incited Conflict: remaining hit points, not printed: a damaged Luke Cage loses to Hellcat", () => {
-  const t = abilityTest(pack);
+  const t = start();
   const luke = t.inPlay(LUKE_CAGE);
   const hellcat = t.inPlay(HELLCAT);
   t.setDamage(luke, 4); // 1 remaining
@@ -978,7 +983,7 @@ test("13 Incited Conflict: remaining hit points, not printed: a damaged Luke Cag
 });
 
 test("13 Incited Conflict: tied allies: the first player picks which one", () => {
-  const t = abilityTest(pack);
+  const t = start();
   const hellcat = t.inPlay(HELLCAT);
   const maria = t.inPlay(MARIA_HILL);
   t.setDamage(hellcat, 1); // both at 2 remaining hit points
@@ -989,14 +994,14 @@ test("13 Incited Conflict: tied allies: the first player picks which one", () =>
 });
 
 test("13 Incited Conflict: a cost of 0 is paid with nothing: the ally stays and the card surges (or it may be discarded)", () => {
-  const t = abilityTest(pack);
+  const t = start();
   const ward = t.inPlay(GRANT_WARD); // cost 0
   const { seen } = revealIncited(t, 0, (x) => (x.options().includes(PAY_ZERO) ? PAY_ZERO : undefined));
   assert.ok(seen.includes(`chooseOption: ${PAY_ZERO} | ${DISCARD_IT}`), seen.join(" / "));
   assert.ok(surged(t), "not discarded this way: surge");
   assert.notEqual(t.zoneKind(ward), "discard");
 
-  const u = abilityTest(pack);
+  const u = start();
   const ward2 = u.inPlay(GRANT_WARD);
   revealIncited(u, 0, (x) => (x.options().includes(DISCARD_IT) ? DISCARD_IT : undefined));
   assert.equal(u.zoneKind(ward2), "discard");
@@ -1026,7 +1031,7 @@ const leavesDuringPayment = (ally, pay) => {
 };
 
 test("13 Incited Conflict: the cost paid while the ally left play another way: nothing was discarded this way, surge", () => {
-  const t = abilityTest(pack);
+  const t = start();
   const luke = t.inPlay(LUKE_CAGE);
   revealIncited(t, 4, leavesDuringPayment(luke, true));
   assert.equal(t.zoneKind(luke), "hand");
@@ -1034,7 +1039,7 @@ test("13 Incited Conflict: the cost paid while the ally left play another way: n
 });
 
 test("13 Incited Conflict: declined after the ally left play another way: it is not discarded (from hand), surge", () => {
-  const t = abilityTest(pack);
+  const t = start();
   const luke = t.inPlay(LUKE_CAGE);
   revealIncited(t, 4, leavesDuringPayment(luke, false));
   assert.equal(t.zoneKind(luke), "hand");
@@ -1049,7 +1054,7 @@ test("13 Incited Conflict: declined after the ally left play another way: it is 
 const FRONT_ORGANIZATION = "50028";
 
 test("13 Incited Conflict: Front Organization replaces the ally's discard: the ally stays, no ally was discarded this way, surge", () => {
-  const t = abilityTest(pack);
+  const t = start();
   const luke = t.inPlay(LUKE_CAGE); // cost 4: unaffordable with an empty hand, so it is discarded
   const front = t.inPlay(FRONT_ORGANIZATION);
   const { seen } = revealIncited(t, 0, (x) => x.options().find((o) => /Front Organization/.test(o)));
@@ -1060,7 +1065,7 @@ test("13 Incited Conflict: Front Organization replaces the ally's discard: the a
 });
 
 test("13 Incited Conflict: Front Organization declined: the ally is discarded this way, no surge", () => {
-  const t = abilityTest(pack);
+  const t = start();
   const luke = t.inPlay(LUKE_CAGE);
   const front = t.inPlay(FRONT_ORGANIZATION);
   const { seen } = revealIncited(t, 0, (x) => (x.options().some((o) => /Front Organization/.test(o)) ? null : undefined));
@@ -1078,7 +1083,7 @@ const MIND_CONTROL = "34009"; // Legion upgrade: "Take control of attached minio
  * this way" must count what the discard took (`gone.count`), not read the discarded card's type afterward.
  */
 test("13 Incited Conflict: a minion controlled as an ally (Mind Control) is discarded this way: no surge", () => {
-  const t = abilityTest(pack);
+  const t = start();
   const merc = t.encounterInPlay(HYDRA_MERCENARY);
   const mind = t.hand(MIND_CONTROL);
   t.play(mind, { attachTo: merc, pay: t.giveResources(2) });
@@ -1091,13 +1096,13 @@ test("13 Incited Conflict: a minion controlled as an ally (Mind Control) is disc
 });
 
 test("13 Incited Conflict: no ally: the card gains surge", () => {
-  const t = abilityTest(pack);
+  const t = start();
   revealIncited(t, 0, () => undefined);
   assert.ok(surged(t));
 });
 
 test("13 Incited Conflict Boost: discard the top 3 cards of your deck", () => {
-  const t = abilityTest(pack);
+  const t = start();
   t.encounterTop("13");
   t.endTurn();
   const top = me(t).deck.slice(0, 4);
@@ -1111,7 +1116,7 @@ test("13 Incited Conflict Boost: discard the top 3 cards of your deck", () => {
 // ===========================================================================================================
 
 test("14b Atlantis in Peril: exhaust Namor McKenzie → remove it from the game", () => {
-  const t = abilityTest(pack, { form: "alterEgo" });
+  const t = start({ form: "alterEgo" });
   const card = dealNext(t, "14b");
   t.endTurn();
   drive(t, (x) => (x.options().some((l) => /Exhaust/.test(l)) ? /Exhaust/ : undefined), (x) => x.zoneKind(card) === "removedFromGame");
@@ -1119,7 +1124,7 @@ test("14b Atlantis in Peril: exhaust Namor McKenzie → remove it from the game"
 });
 
 test("14b Atlantis in Peril: shuffle the discard pile into the deck, deal an encounter card, discard the obligation", () => {
-  const t = abilityTest(pack, { form: "alterEgo" });
+  const t = start({ form: "alterEgo" });
   const card = dealNext(t, "14b");
   const pile = [t.discard(FIRST_AID), t.discard(MED_TEAM)];
   t.endTurn();
@@ -1135,7 +1140,7 @@ test("14b Atlantis in Peril: shuffle the discard pile into the deck, deal an enc
 // ===========================================================================================================
 
 test("15 The Deep: Setup, in play from the start; its text only defines the keyword (no ability to use)", () => {
-  const t = abilityTest(pack);
+  const t = start();
   const [deep] = t.instancesOf("15");
   assert.equal(t.zoneKind(deep), "playArea");
   assert.ok(!t.legal().some((a) => a.action.instanceId === deep && a.action.kind === "useAbility"));
