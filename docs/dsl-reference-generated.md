@@ -1,6 +1,6 @@
 # DSL builder index (generated)
 
-Generated from the game's `packages/cards/src/dsl/*.ts` by `packages/mod-sdk/scripts/dsl-reference.mjs` (SDK 1.4.1). Do not edit by hand: regenerate it with `node packages/mod-sdk/scripts/dsl-reference.mjs --out dsl-reference-generated.md` in the game repo. Each entry is `name(signature)` and the first sentence of the builder's doc comment. A bare name is a constant (use it as is, without calling it). Types such as `TargetRef`, `Amount` and `Predicate` are defined in the game's engine and `values.ts`; the guide `dsl-reference.md` explains the common ones. Everything here is importable from `@champions-digital-game/mod-sdk`.
+Generated from the game's `packages/cards/src/dsl/*.ts` by `packages/mod-sdk/scripts/dsl-reference.mjs` (SDK 1.5.0). Do not edit by hand: regenerate it with `node packages/mod-sdk/scripts/dsl-reference.mjs --out dsl-reference-generated.md` in the game repo. Each entry is `name(signature)` and the first sentence of the builder's doc comment. A bare name is a constant (use it as is, without calling it). Types such as `TargetRef`, `Amount` and `Predicate` are defined in the game's engine and `values.ts`; the guide `dsl-reference.md` explains the common ones. Everything here is importable from `@champions-digital-game/mod-sdk`.
 
 ## Ability shapes, constant abilities, costs, limits and event patterns (`abilities.ts`)
 
@@ -327,6 +327,7 @@ Generated from the game's `packages/cards/src/dsl/*.ts` by `packages/mod-sdk/scr
 - `chooseOne(...options: readonly ChoiceOption[]): EffectSpec` — "Choose one: …" / "Choose to either … or …" (made by you).
 - `chooseOneBy(chooser: PlayerRef, ...options: readonly ChoiceOption[]): EffectSpec`
 - `choosePlayer(slot = "player", chooser: PlayerRef = you, opts: { readonly among?: PlayerRef; } = {},): EffectSpec` — "Choose a player." Refer to them with `chosenPlayer(slot)`.
+- `chooseDeck(slot = "deck", opts: { readonly top?: number; readonly chooser?: PlayerRef; readonly encounter?: "active" | "each" } = {},): EffectSpec` — "… the top card of any deck" (Jessica Drew, `trors` 04031b): `chooser` picks a deck among every deck a card may look into (the encounter deck, each player's deck, each identity's separate deck, each scenario deck; not t…
 - `forEachPlayer(players: PlayerRef, ...rest: readonly (EffectArg | ForEachPlayerOptions)[]): EffectSpec` — "Each player …": the effects run once per player with `thatPlayer`, in player order.
 - `forEachPlayerInChosenOrder(players: PlayerRef, ...rest: readonly (EffectArg | ForEachPlayerOptions)[]): EffectSpec` — "Each player …" where the order the players resolve it in can change the outcome (each player reveals or takes a card from one shared pile): the first player orders the players first (RRG 1.8 "Each Player", p. 17; docs/…
 - `chooseTarget(slot: string, q: TargetQuery, opts: { readonly chooser?: PlayerRef; readonly upTo?: boolean; readonly optional?: boolean; readonly count?: Amount; readonly prompt?: string; } = {},): EffectSpec` — "Choose a/an X" (`count` for "X enemies").
@@ -1076,4 +1077,4 @@ Generated from the game's `packages/cards/src/dsl/*.ts` by `packages/mod-sdk/scr
 - `youSpendThis(opts: { readonly toPlay?: TargetQuery } = {}): EventPattern`
 - `resourcesGenerated(opts: { readonly by?: "you" | "engaged" } = {}): EventPattern` — "After [a player] generates any number of resources" (docs/phase7-wave5.md §3.25), once per payment per player who generated at least 1; the number generated is `eventAmount`, the player `eventPlayer`.
 
-<!-- 977 exports -->
+<!-- 978 exports -->
