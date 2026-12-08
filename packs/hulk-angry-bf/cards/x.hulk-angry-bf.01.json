@@ -3,7 +3,7 @@
   "name": "\"Don't Make Me Angry!\"",
   "setCode": "hulk-angry-bf",
   "cycleId": "hulk-angry-bf",
-  "collectorNumber": "16",
+  "collectorNumber": "16*",
   "quantityInSet": 1,
   "unique": false,
   "type": "upgrade",
