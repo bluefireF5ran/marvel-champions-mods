@@ -1,0 +1,57 @@
+{
+  "id": "ff-campaign-dh",
+  "version": "0.1.0",
+  "kind": "campaign",
+  "name": "Fantastic Four Campaign",
+  "authors": [
+    "DesignHacker"
+  ],
+  "description": "The Fantastic Four campaign box.\nFive linked scenarios (Namor, Mole Man, Annihilus, Super-Skrull, Doctor Doom), the campaign log, the campaign pool (the Namor ally, the Moloids, the Cosmic Control Rod and four double-sided obligations) and the story told in comic pages. Installs with the five scenario packs, the campaign cards, the Namor hero (a player may switch to him after scenario 1) and the four Fantastic Four heroes. Story and campaign rules: waitingforgo and the MC4 team.",
+  "tags": [
+    "Fantastic Four",
+    "Campaign"
+  ],
+  "unlock": "open",
+  "cover": "cover.webp",
+  "license": "Fan-made, non-commercial; see CREDITS.md",
+  "requires": {
+    "app": ">=1.5.0",
+    "packs": [
+      "ff-namor-dh",
+      "ff-mole-man-dh",
+      "ff-annihilus-dh",
+      "ff-super-skrull-dh",
+      "ff-doctor-doom-dh",
+      "ff-campaign-cards-dh",
+      "namor-ody"
+    ]
+  },
+  "includes": {
+    "packs": [
+      "mister-fantastic-dh",
+      "invisible-woman-dh",
+      "human-torch-dh",
+      "the-thing-dh"
+    ]
+  },
+  "languages": {
+    "base": "en",
+    "available": [
+      "en"
+    ],
+    "text": "en"
+  },
+  "templateCredit": "Hitch",
+  "permission": {
+    "status": "granted",
+    "by": "DesignHacker",
+    "date": "2026-11-03",
+    "evidence": "Green light for all of DesignHacker's content, sealed sets included, recorded by the project owner on 2026-11-03; DesignHacker's Discord DM of 2026-11-04 (Night Thrasher, the first of his packs): \"No problem! Thank you for YOURS!\". His sealed sets change only through his own errata: our text changes are listed in _handoff/RULINGS_REVIEW.md.",
+    "scope": "inclusion and translation: the Spanish edition is ours (owner's green light, 2026-11-03)",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "note": "No message specific to the Fantastic Four cycle was exchanged; the grant covers all his content."
+  }
+}

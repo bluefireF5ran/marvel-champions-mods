@@ -172,6 +172,9 @@ export function updateIndex(current, { published, liveIds, adopted = new Set(), 
         zipBytes,
         zipSha256: sha,
         requires: manifest.requires,
+        // A box set's packs (pack.json `includes.packs`): installed with it but not needed to load it, copied as the
+        // game repo's scripts/lib/pack-index.mjs copies them, so the store can install them and list the box's contents.
+        ...(manifest.includes ? { includes: manifest.includes } : {}),
         // What the store shows before an install (mc-pack build's preview.json, §11.5), listed as the game repo's
         // scripts/lib/pack-index.mjs lists it.
         ...(hasPreview ? { preview: `${base}preview.json` } : {}),

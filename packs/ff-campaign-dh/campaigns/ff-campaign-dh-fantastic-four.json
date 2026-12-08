@@ -1,0 +1,2061 @@
+{
+  "id": "ff-campaign-dh-fantastic-four",
+  "version": "1",
+  "name": "Fantastic Four",
+  "tagline": "A story in five issues",
+  "description": "DesignHacker's Fantastic Four campaign: Namor, Mole Man, Annihilus, Super-Skrull and Doctor Doom, with a campaign pool of allies, an upgrade and four double-sided obligations.",
+  "definition": {
+    "campaignId": "ff-campaign-dh-fantastic-four",
+    "version": "1",
+    "logFields": [
+      {
+        "id": "remainingHp",
+        "label": "Remaining hit points",
+        "scope": "perSeat",
+        "type": {
+          "kind": "number",
+          "min": 0
+        },
+        "whenModes": {
+          "expertCampaign": true
+        },
+        "citation": "FF campaign booklet p. 2"
+      },
+      {
+        "id": "namorAlly",
+        "label": "Namor ally in the campaign pool",
+        "scope": "shared",
+        "type": {
+          "kind": "flag"
+        },
+        "citation": "FF campaign booklet p. 2"
+      },
+      {
+        "id": "moloids",
+        "label": "Turg, Tong, Mik and Korr in the campaign pool",
+        "scope": "shared",
+        "type": {
+          "kind": "flag"
+        },
+        "citation": "FF campaign booklet p. 4"
+      },
+      {
+        "id": "moleManDefeated",
+        "label": "Mole Man defeated",
+        "scope": "shared",
+        "type": {
+          "kind": "flag"
+        },
+        "citation": "FF campaign booklet p. 4",
+        "whenModes": {
+          "expertCampaign": true
+        }
+      },
+      {
+        "id": "cosmicControlRod",
+        "label": "Cosmic Control Rod in the campaign pool",
+        "scope": "shared",
+        "type": {
+          "kind": "flag"
+        },
+        "citation": "FF campaign booklet p. 6"
+      },
+      {
+        "id": "eradicaDefeated",
+        "label": "Eradica defeated",
+        "scope": "shared",
+        "type": {
+          "kind": "flag"
+        },
+        "citation": "FF campaign booklet p. 6",
+        "whenModes": {
+          "expertCampaign": true
+        }
+      },
+      {
+        "id": "ravenousDefeated",
+        "label": "Ravenous defeated",
+        "scope": "shared",
+        "type": {
+          "kind": "flag"
+        },
+        "citation": "FF campaign booklet p. 6",
+        "whenModes": {
+          "expertCampaign": true
+        }
+      },
+      {
+        "id": "blastaarDefeated",
+        "label": "Blastaar defeated",
+        "scope": "shared",
+        "type": {
+          "kind": "flag"
+        },
+        "citation": "FF campaign booklet p. 6",
+        "whenModes": {
+          "expertCampaign": true
+        }
+      },
+      {
+        "id": "extinguishFires",
+        "label": "Extinguish Fires in the campaign pool",
+        "scope": "shared",
+        "type": {
+          "kind": "flag"
+        },
+        "citation": "FF campaign booklet p. 8"
+      },
+      {
+        "id": "findInvisibleComponents",
+        "label": "Find Invisible Components in the campaign pool",
+        "scope": "shared",
+        "type": {
+          "kind": "flag"
+        },
+        "citation": "FF campaign booklet p. 8"
+      },
+      {
+        "id": "repairSecuritySystem",
+        "label": "Repair Security System in the campaign pool",
+        "scope": "shared",
+        "type": {
+          "kind": "flag"
+        },
+        "citation": "FF campaign booklet p. 8"
+      },
+      {
+        "id": "fixHerbie",
+        "label": "Fix H.E.R.B.I.E. in the campaign pool",
+        "scope": "shared",
+        "type": {
+          "kind": "flag"
+        },
+        "citation": "FF campaign booklet p. 8"
+      }
+    ],
+    "graph": {
+      "kind": "linear",
+      "nodes": [
+        {
+          "id": "namor",
+          "label": "Namor",
+          "scenario": {
+            "kind": "fixed",
+            "scenarioId": "ff-namor-dh-namor"
+          },
+          "setup": [],
+          "victory": [
+            {
+              "id": "ff.s1.victory.namor-ally",
+              "text": "Add the Namor ally to the campaign pool.",
+              "citation": "FF campaign booklet p. 2",
+              "step": {
+                "kind": "betweenGames",
+                "ops": [
+                  {
+                    "kind": "setField",
+                    "field": "namorAlly",
+                    "value": {
+                      "kind": "const",
+                      "value": true
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ff.s1.victory.namor-hero",
+              "text": "Add the Namor hero pack by Odysseus to the campaign pool. If desired, a player may switch their hero with Namor for the rest of the campaign. (Expert: a player who switches records 11 remaining hit points.)",
+              "citation": "FF campaign booklet p. 2",
+              "step": {
+                "kind": "betweenGames",
+                "ops": [
+                  {
+                    "kind": "offerHeroSwitch",
+                    "seat": "each",
+                    "identity": "x.namor-ody.01a",
+                    "record": [
+                      {
+                        "field": "remainingHp",
+                        "value": 11
+                      }
+                    ]
+                  }
+                ]
+              },
+              "when": {
+                "kind": "not",
+                "of": {
+                  "kind": "seatPlays",
+                  "identity": "x.namor-ody.01a"
+                }
+              }
+            },
+            {
+              "id": "ff.s1.victory.hp",
+              "text": "Expert Campaign Only: Record each identity's remaining hit points.",
+              "citation": "FF campaign booklet p. 2",
+              "step": {
+                "kind": "record",
+                "writes": [
+                  {
+                    "field": "remainingHp",
+                    "seat": "each",
+                    "mode": "set",
+                    "value": {
+                      "kind": "remainingHitPointsCappedAtBase"
+                    }
+                  }
+                ]
+              },
+              "whenModes": {
+                "expertCampaign": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "mole-man",
+          "label": "Mole Man",
+          "scenario": {
+            "kind": "fixed",
+            "scenarioId": "ff-mole-man-dh-mole-man"
+          },
+          "setup": [
+            {
+              "id": "ff.s2.setup.hp",
+              "text": "Expert Campaign Only: Set each player's hit points to their recorded remaining hit points.",
+              "citation": "FF campaign booklet p. 4",
+              "step": {
+                "kind": "inGame",
+                "window": "beforeScenarioSetup",
+                "effects": [
+                  {
+                    "kind": "forEachPlayer",
+                    "players": {
+                      "kind": "each"
+                    },
+                    "effects": [
+                      {
+                        "kind": "setRemainingHitPoints",
+                        "target": {
+                          "kind": "identityOf",
+                          "player": {
+                            "kind": "scoped"
+                          }
+                        },
+                        "amount": {
+                          "kind": "campaignLog",
+                          "field": "remainingHp",
+                          "seat": {
+                            "kind": "scoped"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              "whenModes": {
+                "expertCampaign": true
+              }
+            },
+            {
+              "id": "ff.s2.setup.namor-aside",
+              "text": "If there is no Namor player, the player with the fewest remaining hit points begins the game with the Namor ally in hand.",
+              "citation": "FF campaign booklet p. 4",
+              "step": {
+                "kind": "betweenGames",
+                "ops": [
+                  {
+                    "kind": "setAsideCards",
+                    "cards": [
+                      {
+                        "kind": "const",
+                        "value": "x.ff-campaign-cards-dh.34"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "when": {
+                "kind": "not",
+                "of": {
+                  "kind": "seatPlays",
+                  "identity": "x.namor-ody.01a"
+                }
+              }
+            },
+            {
+              "id": "ff.s2.setup.namor-hand",
+              "text": "If there is no Namor player, the player with the fewest remaining hit points begins the game with the Namor ally in hand.",
+              "citation": "FF campaign booklet p. 4",
+              "step": {
+                "kind": "inGame",
+                "window": "afterScenarioSetup",
+                "effects": [
+                  {
+                    "kind": "moveCards",
+                    "cards": {
+                      "kind": "encounterSetAside",
+                      "filter": {
+                        "categories": [
+                          "ally"
+                        ],
+                        "name": "Namor"
+                      }
+                    },
+                    "to": "hand",
+                    "assignOwnerTo": {
+                      "kind": "superlative",
+                      "order": "lowest",
+                      "measure": {
+                        "kind": "remainingHp",
+                        "of": {
+                          "kind": "identityOf",
+                          "player": {
+                            "kind": "scoped"
+                          }
+                        }
+                      },
+                      "ties": "first"
+                    }
+                  }
+                ]
+              },
+              "when": {
+                "kind": "not",
+                "of": {
+                  "kind": "seatPlays",
+                  "identity": "x.namor-ody.01a"
+                }
+              }
+            }
+          ],
+          "victory": [
+            {
+              "id": "ff.s2.victory.moloids",
+              "text": "If there are 2 or more copies of Giganto in the victory display, add Turg, Tong, Mik, and Korr to the campaign pool.",
+              "citation": "FF campaign booklet p. 4",
+              "step": {
+                "kind": "record",
+                "writes": [
+                  {
+                    "field": "moloids",
+                    "mode": "set",
+                    "value": {
+                      "kind": "atLeast",
+                      "of": {
+                        "kind": "cardsInVictoryDisplay",
+                        "query": {
+                          "categories": [
+                            "minion"
+                          ],
+                          "name": "Giganto"
+                        }
+                      },
+                      "amount": 2
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ff.s2.victory.mole-man",
+              "text": "Expert Campaign Only: If Mole Man was defeated, heal all remaining damage from each identity.",
+              "citation": "FF campaign booklet p. 4",
+              "step": {
+                "kind": "record",
+                "writes": [
+                  {
+                    "field": "moleManDefeated",
+                    "mode": "set",
+                    "value": {
+                      "kind": "atLeast",
+                      "of": {
+                        "kind": "cardsDefeated",
+                        "name": "Mole Man"
+                      },
+                      "amount": 1
+                    }
+                  }
+                ]
+              },
+              "whenModes": {
+                "expertCampaign": true
+              }
+            },
+            {
+              "id": "ff.s2.victory.hp",
+              "text": "Expert Campaign Only: Record each identity's remaining hit points.",
+              "citation": "FF campaign booklet p. 4",
+              "step": {
+                "kind": "record",
+                "writes": [
+                  {
+                    "field": "remainingHp",
+                    "seat": "each",
+                    "mode": "set",
+                    "value": {
+                      "kind": "remainingHitPointsCappedAtBase"
+                    }
+                  }
+                ]
+              },
+              "whenModes": {
+                "expertCampaign": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "annihilus",
+          "label": "Annihilus",
+          "scenario": {
+            "kind": "fixed",
+            "scenarioId": "ff-annihilus-dh-annihilus"
+          },
+          "setup": [
+            {
+              "id": "ff.s3.setup.hp",
+              "text": "Expert Campaign Only: Set each player's hit points to their recorded remaining hit points.",
+              "citation": "FF campaign booklet p. 6",
+              "step": {
+                "kind": "inGame",
+                "window": "beforeScenarioSetup",
+                "effects": [
+                  {
+                    "kind": "forEachPlayer",
+                    "players": {
+                      "kind": "each"
+                    },
+                    "effects": [
+                      {
+                        "kind": "setRemainingHitPoints",
+                        "target": {
+                          "kind": "identityOf",
+                          "player": {
+                            "kind": "scoped"
+                          }
+                        },
+                        "amount": {
+                          "kind": "campaignLog",
+                          "field": "remainingHp",
+                          "seat": {
+                            "kind": "scoped"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              "whenModes": {
+                "expertCampaign": true
+              }
+            },
+            {
+              "id": "ff.s3.setup.heal",
+              "text": "Expert Campaign Only (scenario 2 Victory): If Mole Man was defeated, heal all remaining damage from each identity.",
+              "citation": "FF campaign booklet p. 4",
+              "step": {
+                "kind": "inGame",
+                "window": "afterScenarioSetup",
+                "effects": [
+                  {
+                    "kind": "if",
+                    "condition": {
+                      "kind": "campaignLog",
+                      "field": "moleManDefeated",
+                      "isSet": true
+                    },
+                    "then": [
+                      {
+                        "kind": "forEachPlayer",
+                        "players": {
+                          "kind": "each"
+                        },
+                        "effects": [
+                          {
+                            "kind": "heal",
+                            "target": {
+                              "kind": "identityOf",
+                              "player": {
+                                "kind": "scoped"
+                              }
+                            },
+                            "amount": {
+                              "kind": "damage",
+                              "of": {
+                                "kind": "identityOf",
+                                "player": {
+                                  "kind": "scoped"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              "whenModes": {
+                "expertCampaign": true
+              }
+            },
+            {
+              "id": "ff.s3.setup.namor-aside",
+              "text": "If there is no Namor player, the player with the fewest remaining hit points begins the game with the Namor ally in hand.",
+              "citation": "FF campaign booklet p. 6",
+              "step": {
+                "kind": "betweenGames",
+                "ops": [
+                  {
+                    "kind": "setAsideCards",
+                    "cards": [
+                      {
+                        "kind": "const",
+                        "value": "x.ff-campaign-cards-dh.34"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "when": {
+                "kind": "not",
+                "of": {
+                  "kind": "seatPlays",
+                  "identity": "x.namor-ody.01a"
+                }
+              }
+            },
+            {
+              "id": "ff.s3.setup.namor-hand",
+              "text": "If there is no Namor player, the player with the fewest remaining hit points begins the game with the Namor ally in hand.",
+              "citation": "FF campaign booklet p. 6",
+              "step": {
+                "kind": "inGame",
+                "window": "afterScenarioSetup",
+                "effects": [
+                  {
+                    "kind": "moveCards",
+                    "cards": {
+                      "kind": "encounterSetAside",
+                      "filter": {
+                        "categories": [
+                          "ally"
+                        ],
+                        "name": "Namor"
+                      }
+                    },
+                    "to": "hand",
+                    "assignOwnerTo": {
+                      "kind": "superlative",
+                      "order": "lowest",
+                      "measure": {
+                        "kind": "remainingHp",
+                        "of": {
+                          "kind": "identityOf",
+                          "player": {
+                            "kind": "scoped"
+                          }
+                        }
+                      },
+                      "ties": "first"
+                    }
+                  }
+                ]
+              },
+              "when": {
+                "kind": "not",
+                "of": {
+                  "kind": "seatPlays",
+                  "identity": "x.namor-ody.01a"
+                }
+              }
+            },
+            {
+              "id": "ff.s3.setup.moloids-aside",
+              "text": "If Turg, Tong, Mik, and Korr are in the campaign pool, each player chooses one and puts it into play under their control.",
+              "citation": "FF campaign booklet p. 6",
+              "step": {
+                "kind": "betweenGames",
+                "ops": [
+                  {
+                    "kind": "setAsideCards",
+                    "cards": [
+                      {
+                        "kind": "const",
+                        "value": "x.ff-campaign-cards-dh.30"
+                      },
+                      {
+                        "kind": "const",
+                        "value": "x.ff-campaign-cards-dh.31"
+                      },
+                      {
+                        "kind": "const",
+                        "value": "x.ff-campaign-cards-dh.32"
+                      },
+                      {
+                        "kind": "const",
+                        "value": "x.ff-campaign-cards-dh.33"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "when": {
+                "kind": "fieldIsSet",
+                "field": "moloids"
+              }
+            },
+            {
+              "id": "ff.s3.setup.moloids-choose",
+              "text": "If Turg, Tong, Mik, and Korr are in the campaign pool, each player chooses one and puts it into play under their control.",
+              "citation": "FF campaign booklet p. 6",
+              "step": {
+                "kind": "inGame",
+                "window": "afterScenarioSetup",
+                "effects": [
+                  {
+                    "kind": "forEachPlayer",
+                    "players": {
+                      "kind": "each"
+                    },
+                    "effects": [
+                      {
+                        "kind": "chooseCards",
+                        "slot": "moloid",
+                        "from": {
+                          "kind": "encounterSetAside",
+                          "filter": {
+                            "categories": [
+                              "support"
+                            ],
+                            "anyTrait": [
+                              "MOLOID"
+                            ]
+                          }
+                        },
+                        "chooser": {
+                          "kind": "scoped"
+                        },
+                        "min": 1,
+                        "max": 1
+                      },
+                      {
+                        "kind": "putIntoPlay",
+                        "card": {
+                          "kind": "slot",
+                          "slot": "moloid"
+                        },
+                        "controller": {
+                          "kind": "scoped"
+                        },
+                        "controllerStated": true
+                      }
+                    ]
+                  }
+                ]
+              },
+              "when": {
+                "kind": "fieldIsSet",
+                "field": "moloids"
+              }
+            }
+          ],
+          "victory": [
+            {
+              "id": "ff.s3.victory.rod",
+              "text": "Add the Cosmic Control Rod upgrade (Fantastic Four Campaign card) to the campaign pool.",
+              "citation": "FF campaign booklet p. 6",
+              "step": {
+                "kind": "betweenGames",
+                "ops": [
+                  {
+                    "kind": "setField",
+                    "field": "cosmicControlRod",
+                    "value": {
+                      "kind": "const",
+                      "value": true
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ff.s3.victory.defeated",
+              "text": "Expert Campaign Only: If Eradica, Ravenous, and Blastaar were defeated, heal all remaining damage from each identity.",
+              "citation": "FF campaign booklet p. 6",
+              "step": {
+                "kind": "record",
+                "writes": [
+                  {
+                    "field": "eradicaDefeated",
+                    "mode": "set",
+                    "value": {
+                      "kind": "atLeast",
+                      "of": {
+                        "kind": "cardsDefeated",
+                        "name": "Eradica"
+                      },
+                      "amount": 1
+                    }
+                  },
+                  {
+                    "field": "ravenousDefeated",
+                    "mode": "set",
+                    "value": {
+                      "kind": "atLeast",
+                      "of": {
+                        "kind": "cardsDefeated",
+                        "name": "Ravenous"
+                      },
+                      "amount": 1
+                    }
+                  },
+                  {
+                    "field": "blastaarDefeated",
+                    "mode": "set",
+                    "value": {
+                      "kind": "atLeast",
+                      "of": {
+                        "kind": "cardsDefeated",
+                        "name": "Blastaar"
+                      },
+                      "amount": 1
+                    }
+                  }
+                ]
+              },
+              "whenModes": {
+                "expertCampaign": true
+              }
+            },
+            {
+              "id": "ff.s3.victory.hp",
+              "text": "Expert Campaign Only: Record each identity's remaining hit points.",
+              "citation": "FF campaign booklet p. 6",
+              "step": {
+                "kind": "record",
+                "writes": [
+                  {
+                    "field": "remainingHp",
+                    "seat": "each",
+                    "mode": "set",
+                    "value": {
+                      "kind": "remainingHitPointsCappedAtBase"
+                    }
+                  }
+                ]
+              },
+              "whenModes": {
+                "expertCampaign": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "super-skrull",
+          "label": "Super-Skrull",
+          "scenario": {
+            "kind": "fixed",
+            "scenarioId": "ff-super-skrull-dh-super-skrull"
+          },
+          "setup": [
+            {
+              "id": "ff.s4.setup.hp",
+              "text": "Expert Campaign Only: Set each player's hit points to their recorded remaining hit points.",
+              "citation": "FF campaign booklet p. 8",
+              "step": {
+                "kind": "inGame",
+                "window": "beforeScenarioSetup",
+                "effects": [
+                  {
+                    "kind": "forEachPlayer",
+                    "players": {
+                      "kind": "each"
+                    },
+                    "effects": [
+                      {
+                        "kind": "setRemainingHitPoints",
+                        "target": {
+                          "kind": "identityOf",
+                          "player": {
+                            "kind": "scoped"
+                          }
+                        },
+                        "amount": {
+                          "kind": "campaignLog",
+                          "field": "remainingHp",
+                          "seat": {
+                            "kind": "scoped"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              "whenModes": {
+                "expertCampaign": true
+              }
+            },
+            {
+              "id": "ff.s4.setup.heal",
+              "text": "Expert Campaign Only (scenario 3 Victory): If Eradica, Ravenous, and Blastaar were defeated, heal all remaining damage from each identity.",
+              "citation": "FF campaign booklet p. 6",
+              "step": {
+                "kind": "inGame",
+                "window": "afterScenarioSetup",
+                "effects": [
+                  {
+                    "kind": "if",
+                    "condition": {
+                      "kind": "and",
+                      "of": [
+                        {
+                          "kind": "campaignLog",
+                          "field": "eradicaDefeated",
+                          "isSet": true
+                        },
+                        {
+                          "kind": "campaignLog",
+                          "field": "ravenousDefeated",
+                          "isSet": true
+                        },
+                        {
+                          "kind": "campaignLog",
+                          "field": "blastaarDefeated",
+                          "isSet": true
+                        }
+                      ]
+                    },
+                    "then": [
+                      {
+                        "kind": "forEachPlayer",
+                        "players": {
+                          "kind": "each"
+                        },
+                        "effects": [
+                          {
+                            "kind": "heal",
+                            "target": {
+                              "kind": "identityOf",
+                              "player": {
+                                "kind": "scoped"
+                              }
+                            },
+                            "amount": {
+                              "kind": "damage",
+                              "of": {
+                                "kind": "identityOf",
+                                "player": {
+                                  "kind": "scoped"
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              "whenModes": {
+                "expertCampaign": true
+              }
+            },
+            {
+              "id": "ff.s4.setup.moloids-aside",
+              "text": "If Turg, Tong, Mik, and Korr are in the campaign pool, each player chooses one and puts it into play under their control.",
+              "citation": "FF campaign booklet p. 8",
+              "step": {
+                "kind": "betweenGames",
+                "ops": [
+                  {
+                    "kind": "setAsideCards",
+                    "cards": [
+                      {
+                        "kind": "const",
+                        "value": "x.ff-campaign-cards-dh.30"
+                      },
+                      {
+                        "kind": "const",
+                        "value": "x.ff-campaign-cards-dh.31"
+                      },
+                      {
+                        "kind": "const",
+                        "value": "x.ff-campaign-cards-dh.32"
+                      },
+                      {
+                        "kind": "const",
+                        "value": "x.ff-campaign-cards-dh.33"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "when": {
+                "kind": "fieldIsSet",
+                "field": "moloids"
+              }
+            },
+            {
+              "id": "ff.s4.setup.moloids-choose",
+              "text": "If Turg, Tong, Mik, and Korr are in the campaign pool, each player chooses one and puts it into play under their control.",
+              "citation": "FF campaign booklet p. 8",
+              "step": {
+                "kind": "inGame",
+                "window": "afterScenarioSetup",
+                "effects": [
+                  {
+                    "kind": "forEachPlayer",
+                    "players": {
+                      "kind": "each"
+                    },
+                    "effects": [
+                      {
+                        "kind": "chooseCards",
+                        "slot": "moloid",
+                        "from": {
+                          "kind": "encounterSetAside",
+                          "filter": {
+                            "categories": [
+                              "support"
+                            ],
+                            "anyTrait": [
+                              "MOLOID"
+                            ]
+                          }
+                        },
+                        "chooser": {
+                          "kind": "scoped"
+                        },
+                        "min": 1,
+                        "max": 1
+                      },
+                      {
+                        "kind": "putIntoPlay",
+                        "card": {
+                          "kind": "slot",
+                          "slot": "moloid"
+                        },
+                        "controller": {
+                          "kind": "scoped"
+                        },
+                        "controllerStated": true
+                      }
+                    ]
+                  }
+                ]
+              },
+              "when": {
+                "kind": "fieldIsSet",
+                "field": "moloids"
+              }
+            },
+            {
+              "id": "ff.s4.setup.rod-aside",
+              "text": "Put the Cosmic Control Rod upgrade into play.",
+              "citation": "FF campaign booklet p. 8",
+              "step": {
+                "kind": "betweenGames",
+                "ops": [
+                  {
+                    "kind": "setAsideCards",
+                    "cards": [
+                      {
+                        "kind": "const",
+                        "value": "x.ff-campaign-cards-dh.35"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "when": {
+                "kind": "fieldIsSet",
+                "field": "cosmicControlRod"
+              }
+            },
+            {
+              "id": "ff.s4.setup.rod-play",
+              "text": "Put the Cosmic Control Rod upgrade into play.",
+              "citation": "FF campaign booklet p. 8",
+              "step": {
+                "kind": "inGame",
+                "window": "afterScenarioSetup",
+                "effects": [
+                  {
+                    "kind": "selectCards",
+                    "slot": "rod",
+                    "cards": {
+                      "kind": "encounterSetAside",
+                      "filter": {
+                        "categories": [
+                          "upgrade"
+                        ],
+                        "name": "Cosmic Control Rod"
+                      }
+                    }
+                  },
+                  {
+                    "kind": "putIntoPlay",
+                    "card": {
+                      "kind": "slot",
+                      "slot": "rod"
+                    },
+                    "controller": {
+                      "kind": "firstPlayer"
+                    },
+                    "controllerStated": true
+                  }
+                ]
+              },
+              "when": {
+                "kind": "fieldIsSet",
+                "field": "cosmicControlRod"
+              }
+            }
+          ],
+          "victory": [
+            {
+              "id": "ff.s4.victory.extinguishFires",
+              "text": "If Super-Skrull had a FIRE attachment in play when he was defeated, add the \"Extinguish Fires\" obligation to the campaign pool.",
+              "citation": "FF campaign booklet p. 8",
+              "step": {
+                "kind": "record",
+                "writes": [
+                  {
+                    "field": "extinguishFires",
+                    "mode": "set",
+                    "value": {
+                      "kind": "atLeast",
+                      "of": {
+                        "kind": "cardsInPlay",
+                        "query": {
+                          "categories": [
+                            "attachment"
+                          ],
+                          "anyTrait": [
+                            "FIRE"
+                          ]
+                        }
+                      },
+                      "amount": 1
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ff.s4.victory.findInvisibleComponents",
+              "text": "If Super-Skrull had an INVISIBILITY attachment in play when he was defeated, add the \"Find Invisible Components\" obligation to the campaign pool.",
+              "citation": "FF campaign booklet p. 8",
+              "step": {
+                "kind": "record",
+                "writes": [
+                  {
+                    "field": "findInvisibleComponents",
+                    "mode": "set",
+                    "value": {
+                      "kind": "atLeast",
+                      "of": {
+                        "kind": "cardsInPlay",
+                        "query": {
+                          "categories": [
+                            "attachment"
+                          ],
+                          "anyTrait": [
+                            "INVISIBILITY"
+                          ]
+                        }
+                      },
+                      "amount": 1
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ff.s4.victory.repairSecuritySystem",
+              "text": "If Super-Skrull had a SHAPESHIFTING attachment in play when he was defeated, add the \"Repair Security System\" obligation to the campaign pool.",
+              "citation": "FF campaign booklet p. 8",
+              "step": {
+                "kind": "record",
+                "writes": [
+                  {
+                    "field": "repairSecuritySystem",
+                    "mode": "set",
+                    "value": {
+                      "kind": "atLeast",
+                      "of": {
+                        "kind": "cardsInPlay",
+                        "query": {
+                          "categories": [
+                            "attachment"
+                          ],
+                          "anyTrait": [
+                            "SHAPESHIFTING"
+                          ]
+                        }
+                      },
+                      "amount": 1
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ff.s4.victory.fixHerbie",
+              "text": "If Super-Skrull had a STONE attachment in play when he was defeated, add the \"Fix H.E.R.B.I.E.\" obligation to the campaign pool.",
+              "citation": "FF campaign booklet p. 8",
+              "step": {
+                "kind": "record",
+                "writes": [
+                  {
+                    "field": "fixHerbie",
+                    "mode": "set",
+                    "value": {
+                      "kind": "atLeast",
+                      "of": {
+                        "kind": "cardsInPlay",
+                        "query": {
+                          "categories": [
+                            "attachment"
+                          ],
+                          "anyTrait": [
+                            "STONE"
+                          ]
+                        }
+                      },
+                      "amount": 1
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ff.s4.victory.hp",
+              "text": "Expert Campaign Only: Record each identity's remaining hit points.",
+              "citation": "FF campaign booklet p. 8",
+              "step": {
+                "kind": "record",
+                "writes": [
+                  {
+                    "field": "remainingHp",
+                    "seat": "each",
+                    "mode": "set",
+                    "value": {
+                      "kind": "remainingHitPointsCappedAtBase"
+                    }
+                  }
+                ]
+              },
+              "whenModes": {
+                "expertCampaign": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "doctor-doom",
+          "label": "Doctor Doom",
+          "scenario": {
+            "kind": "fixed",
+            "scenarioId": "ff-doctor-doom-dh-doctor-doom"
+          },
+          "setup": [
+            {
+              "id": "ff.s5.setup.hp",
+              "text": "Expert Campaign Only: Set each player's hit points to their recorded remaining hit points.",
+              "citation": "FF campaign booklet p. 10",
+              "step": {
+                "kind": "inGame",
+                "window": "beforeScenarioSetup",
+                "effects": [
+                  {
+                    "kind": "forEachPlayer",
+                    "players": {
+                      "kind": "each"
+                    },
+                    "effects": [
+                      {
+                        "kind": "setRemainingHitPoints",
+                        "target": {
+                          "kind": "identityOf",
+                          "player": {
+                            "kind": "scoped"
+                          }
+                        },
+                        "amount": {
+                          "kind": "campaignLog",
+                          "field": "remainingHp",
+                          "seat": {
+                            "kind": "scoped"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              "whenModes": {
+                "expertCampaign": true
+              }
+            },
+            {
+              "id": "ff.s5.setup.namor-aside",
+              "text": "If there is no Namor player, the player with the fewest remaining hit points begins the game with the Namor ally in hand.",
+              "citation": "FF campaign booklet p. 10",
+              "step": {
+                "kind": "betweenGames",
+                "ops": [
+                  {
+                    "kind": "setAsideCards",
+                    "cards": [
+                      {
+                        "kind": "const",
+                        "value": "x.ff-campaign-cards-dh.34"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "when": {
+                "kind": "not",
+                "of": {
+                  "kind": "seatPlays",
+                  "identity": "x.namor-ody.01a"
+                }
+              }
+            },
+            {
+              "id": "ff.s5.setup.namor-hand",
+              "text": "If there is no Namor player, the player with the fewest remaining hit points begins the game with the Namor ally in hand.",
+              "citation": "FF campaign booklet p. 10",
+              "step": {
+                "kind": "inGame",
+                "window": "afterScenarioSetup",
+                "effects": [
+                  {
+                    "kind": "moveCards",
+                    "cards": {
+                      "kind": "encounterSetAside",
+                      "filter": {
+                        "categories": [
+                          "ally"
+                        ],
+                        "name": "Namor"
+                      }
+                    },
+                    "to": "hand",
+                    "assignOwnerTo": {
+                      "kind": "superlative",
+                      "order": "lowest",
+                      "measure": {
+                        "kind": "remainingHp",
+                        "of": {
+                          "kind": "identityOf",
+                          "player": {
+                            "kind": "scoped"
+                          }
+                        }
+                      },
+                      "ties": "first"
+                    }
+                  }
+                ]
+              },
+              "when": {
+                "kind": "not",
+                "of": {
+                  "kind": "seatPlays",
+                  "identity": "x.namor-ody.01a"
+                }
+              }
+            },
+            {
+              "id": "ff.s5.setup.moloids-aside",
+              "text": "If Turg, Tong, Mik, and Korr are in the campaign pool, each player chooses one and puts it into play under their control.",
+              "citation": "FF campaign booklet p. 10",
+              "step": {
+                "kind": "betweenGames",
+                "ops": [
+                  {
+                    "kind": "setAsideCards",
+                    "cards": [
+                      {
+                        "kind": "const",
+                        "value": "x.ff-campaign-cards-dh.30"
+                      },
+                      {
+                        "kind": "const",
+                        "value": "x.ff-campaign-cards-dh.31"
+                      },
+                      {
+                        "kind": "const",
+                        "value": "x.ff-campaign-cards-dh.32"
+                      },
+                      {
+                        "kind": "const",
+                        "value": "x.ff-campaign-cards-dh.33"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "when": {
+                "kind": "fieldIsSet",
+                "field": "moloids"
+              }
+            },
+            {
+              "id": "ff.s5.setup.moloids-choose",
+              "text": "If Turg, Tong, Mik, and Korr are in the campaign pool, each player chooses one and puts it into play under their control.",
+              "citation": "FF campaign booklet p. 10",
+              "step": {
+                "kind": "inGame",
+                "window": "afterScenarioSetup",
+                "effects": [
+                  {
+                    "kind": "forEachPlayer",
+                    "players": {
+                      "kind": "each"
+                    },
+                    "effects": [
+                      {
+                        "kind": "chooseCards",
+                        "slot": "moloid",
+                        "from": {
+                          "kind": "encounterSetAside",
+                          "filter": {
+                            "categories": [
+                              "support"
+                            ],
+                            "anyTrait": [
+                              "MOLOID"
+                            ]
+                          }
+                        },
+                        "chooser": {
+                          "kind": "scoped"
+                        },
+                        "min": 1,
+                        "max": 1
+                      },
+                      {
+                        "kind": "putIntoPlay",
+                        "card": {
+                          "kind": "slot",
+                          "slot": "moloid"
+                        },
+                        "controller": {
+                          "kind": "scoped"
+                        },
+                        "controllerStated": true
+                      }
+                    ]
+                  }
+                ]
+              },
+              "when": {
+                "kind": "fieldIsSet",
+                "field": "moloids"
+              }
+            },
+            {
+              "id": "ff.s5.setup.rod-aside",
+              "text": "Put the Cosmic Control Rod upgrade into play.",
+              "citation": "FF campaign booklet p. 10",
+              "step": {
+                "kind": "betweenGames",
+                "ops": [
+                  {
+                    "kind": "setAsideCards",
+                    "cards": [
+                      {
+                        "kind": "const",
+                        "value": "x.ff-campaign-cards-dh.35"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "when": {
+                "kind": "fieldIsSet",
+                "field": "cosmicControlRod"
+              }
+            },
+            {
+              "id": "ff.s5.setup.rod-play",
+              "text": "Put the Cosmic Control Rod upgrade into play.",
+              "citation": "FF campaign booklet p. 10",
+              "step": {
+                "kind": "inGame",
+                "window": "afterScenarioSetup",
+                "effects": [
+                  {
+                    "kind": "selectCards",
+                    "slot": "rod",
+                    "cards": {
+                      "kind": "encounterSetAside",
+                      "filter": {
+                        "categories": [
+                          "upgrade"
+                        ],
+                        "name": "Cosmic Control Rod"
+                      }
+                    }
+                  },
+                  {
+                    "kind": "putIntoPlay",
+                    "card": {
+                      "kind": "slot",
+                      "slot": "rod"
+                    },
+                    "controller": {
+                      "kind": "firstPlayer"
+                    },
+                    "controllerStated": true
+                  }
+                ]
+              },
+              "when": {
+                "kind": "fieldIsSet",
+                "field": "cosmicControlRod"
+              }
+            },
+            {
+              "id": "ff.s5.setup.extinguishFires-aside",
+              "text": "If the \"Extinguish Fires\" obligation is in the campaign pool, put it into play in the villain's game area. Any player may resolve its abilities.",
+              "citation": "FF campaign booklet p. 10",
+              "step": {
+                "kind": "betweenGames",
+                "ops": [
+                  {
+                    "kind": "setAsideCards",
+                    "cards": [
+                      {
+                        "kind": "const",
+                        "value": "x.ff-campaign-cards-dh.36a"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "when": {
+                "kind": "fieldIsSet",
+                "field": "extinguishFires"
+              }
+            },
+            {
+              "id": "ff.s5.setup.extinguishFires-play",
+              "text": "If the \"Extinguish Fires\" obligation is in the campaign pool, put it into play in the villain's game area. Any player may resolve its abilities.",
+              "citation": "FF campaign booklet p. 10",
+              "step": {
+                "kind": "inGame",
+                "window": "afterScenarioSetup",
+                "effects": [
+                  {
+                    "kind": "selectCards",
+                    "slot": "extinguishFires",
+                    "cards": {
+                      "kind": "encounterSetAside",
+                      "filter": {
+                        "categories": [
+                          "obligation"
+                        ],
+                        "name": "Extinguish Fires"
+                      }
+                    }
+                  },
+                  {
+                    "kind": "putIntoPlay",
+                    "card": {
+                      "kind": "slot",
+                      "slot": "extinguishFires"
+                    },
+                    "controller": {
+                      "kind": "firstPlayer"
+                    },
+                    "villainArea": true
+                  }
+                ]
+              },
+              "when": {
+                "kind": "fieldIsSet",
+                "field": "extinguishFires"
+              }
+            },
+            {
+              "id": "ff.s5.setup.findInvisibleComponents-aside",
+              "text": "If the \"Find Invisible Components\" obligation is in the campaign pool, put it into play in the villain's game area. Any player may resolve its abilities.",
+              "citation": "FF campaign booklet p. 10",
+              "step": {
+                "kind": "betweenGames",
+                "ops": [
+                  {
+                    "kind": "setAsideCards",
+                    "cards": [
+                      {
+                        "kind": "const",
+                        "value": "x.ff-campaign-cards-dh.37a"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "when": {
+                "kind": "fieldIsSet",
+                "field": "findInvisibleComponents"
+              }
+            },
+            {
+              "id": "ff.s5.setup.findInvisibleComponents-play",
+              "text": "If the \"Find Invisible Components\" obligation is in the campaign pool, put it into play in the villain's game area. Any player may resolve its abilities.",
+              "citation": "FF campaign booklet p. 10",
+              "step": {
+                "kind": "inGame",
+                "window": "afterScenarioSetup",
+                "effects": [
+                  {
+                    "kind": "selectCards",
+                    "slot": "findInvisibleComponents",
+                    "cards": {
+                      "kind": "encounterSetAside",
+                      "filter": {
+                        "categories": [
+                          "obligation"
+                        ],
+                        "name": "Find Invisible Components"
+                      }
+                    }
+                  },
+                  {
+                    "kind": "putIntoPlay",
+                    "card": {
+                      "kind": "slot",
+                      "slot": "findInvisibleComponents"
+                    },
+                    "controller": {
+                      "kind": "firstPlayer"
+                    },
+                    "villainArea": true
+                  }
+                ]
+              },
+              "when": {
+                "kind": "fieldIsSet",
+                "field": "findInvisibleComponents"
+              }
+            },
+            {
+              "id": "ff.s5.setup.repairSecuritySystem-aside",
+              "text": "If the \"Repair Security System\" obligation is in the campaign pool, put it into play in the villain's game area. Any player may resolve its abilities.",
+              "citation": "FF campaign booklet p. 10",
+              "step": {
+                "kind": "betweenGames",
+                "ops": [
+                  {
+                    "kind": "setAsideCards",
+                    "cards": [
+                      {
+                        "kind": "const",
+                        "value": "x.ff-campaign-cards-dh.38a"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "when": {
+                "kind": "fieldIsSet",
+                "field": "repairSecuritySystem"
+              }
+            },
+            {
+              "id": "ff.s5.setup.repairSecuritySystem-play",
+              "text": "If the \"Repair Security System\" obligation is in the campaign pool, put it into play in the villain's game area. Any player may resolve its abilities.",
+              "citation": "FF campaign booklet p. 10",
+              "step": {
+                "kind": "inGame",
+                "window": "afterScenarioSetup",
+                "effects": [
+                  {
+                    "kind": "selectCards",
+                    "slot": "repairSecuritySystem",
+                    "cards": {
+                      "kind": "encounterSetAside",
+                      "filter": {
+                        "categories": [
+                          "obligation"
+                        ],
+                        "name": "Repair Security System"
+                      }
+                    }
+                  },
+                  {
+                    "kind": "putIntoPlay",
+                    "card": {
+                      "kind": "slot",
+                      "slot": "repairSecuritySystem"
+                    },
+                    "controller": {
+                      "kind": "firstPlayer"
+                    },
+                    "villainArea": true
+                  }
+                ]
+              },
+              "when": {
+                "kind": "fieldIsSet",
+                "field": "repairSecuritySystem"
+              }
+            },
+            {
+              "id": "ff.s5.setup.fixHerbie-aside",
+              "text": "If the \"Fix H.E.R.B.I.E.\" obligation is in the campaign pool, put it into play in the villain's game area. Any player may resolve its abilities.",
+              "citation": "FF campaign booklet p. 10",
+              "step": {
+                "kind": "betweenGames",
+                "ops": [
+                  {
+                    "kind": "setAsideCards",
+                    "cards": [
+                      {
+                        "kind": "const",
+                        "value": "x.ff-campaign-cards-dh.39a"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "when": {
+                "kind": "fieldIsSet",
+                "field": "fixHerbie"
+              }
+            },
+            {
+              "id": "ff.s5.setup.fixHerbie-play",
+              "text": "If the \"Fix H.E.R.B.I.E.\" obligation is in the campaign pool, put it into play in the villain's game area. Any player may resolve its abilities.",
+              "citation": "FF campaign booklet p. 10",
+              "step": {
+                "kind": "inGame",
+                "window": "afterScenarioSetup",
+                "effects": [
+                  {
+                    "kind": "selectCards",
+                    "slot": "fixHerbie",
+                    "cards": {
+                      "kind": "encounterSetAside",
+                      "filter": {
+                        "categories": [
+                          "obligation"
+                        ],
+                        "name": "Fix H.E.R.B.I.E."
+                      }
+                    }
+                  },
+                  {
+                    "kind": "putIntoPlay",
+                    "card": {
+                      "kind": "slot",
+                      "slot": "fixHerbie"
+                    },
+                    "controller": {
+                      "kind": "firstPlayer"
+                    },
+                    "villainArea": true
+                  }
+                ]
+              },
+              "when": {
+                "kind": "fieldIsSet",
+                "field": "fixHerbie"
+              }
+            }
+          ],
+          "victory": [],
+          "defeat": [
+            {
+              "id": "ff.s5.defeat.lose",
+              "text": "Expert Campaign Only: If the players lose this game, Doctor Doom fuses science and magic and builds a new tomorrow. The players lose the campaign.",
+              "citation": "FF campaign booklet p. 10",
+              "step": {
+                "kind": "betweenGames",
+                "ops": [
+                  {
+                    "kind": "endCampaign",
+                    "result": "lost"
+                  }
+                ]
+              },
+              "whenModes": {
+                "expertCampaign": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "loss": {
+      "retry": "byInstruction",
+      "retryBaseline": "nodeStart",
+      "citation": "FF campaign booklet p. 10"
+    }
+  },
+  "record": {
+    "scenarioIds": [
+      "ff-namor-dh-namor",
+      "ff-mole-man-dh-mole-man",
+      "ff-annihilus-dh-annihilus",
+      "ff-super-skrull-dh-super-skrull",
+      "ff-doctor-doom-dh-doctor-doom"
+    ],
+    "campaignSetIds": []
+  },
+  "story": {
+    "blurb": "A Friday night at the Baxter Building turns into a chain of crises, from Giganto off the New York coast to Doctor Doom's Mystic Portals.",
+    "issues": [
+      {
+        "nodeId": "namor",
+        "title": "Scenario #1: Namor",
+        "villain": "Namor",
+        "blurb": "Giganto is tearing up the New York coast, and there is only one monarch of the sea who would send it.",
+        "briefing": {
+          "speaker": {
+            "kind": "npc",
+            "name": "H.E.R.B.I.E."
+          },
+          "text": "Alert. Reports of Giganto sightings off the New York coast. Damage is widespread."
+        },
+        "aftermath": {
+          "speaker": {
+            "kind": "villain"
+          },
+          "text": "I had no part in this assault. Could you perhaps have been misled by the name 'Giganto'?"
+        },
+        "rewindTaunt": "Imperius Rex! The surface world has no honor, and now no hope."
+      },
+      {
+        "nodeId": "mole-man",
+        "title": "Scenario #2: Mole Man",
+        "villain": "Mole Man",
+        "blurb": "The Giganto was Mole Man's all along. Now his Moloids are pouring up through every subterranean exit.",
+        "briefing": {
+          "speaker": {
+            "kind": "npc",
+            "name": "Reed Richards"
+          },
+          "text": "Mole Man's threats come from underground. But one of his monstrosities is also called Giganto!"
+        },
+        "aftermath": {
+          "speaker": {
+            "kind": "narrator"
+          },
+          "text": "Amid tremors of subterranean turmoil, Mole Man escapes down a hidden passageway, just as he did the first time."
+        },
+        "rewindTaunt": "Down here, the surface dwellers answer to me!"
+      },
+      {
+        "nodeId": "annihilus",
+        "title": "Scenario #3: Annihilus",
+        "villain": "Annihilus",
+        "blurb": "Reed's untested machine taps the Negative Zone to save the planet. Something on the other side was waiting.",
+        "briefing": {
+          "speaker": {
+            "kind": "npc",
+            "name": "Reed Richards"
+          },
+          "text": "An earthquake hitherto undreamt of is imminent! My device could realign the strata, but it needs incredible energy."
+        },
+        "aftermath": {
+          "speaker": {
+            "kind": "narrator"
+          },
+          "text": "The Negative Zone recedes and the quakes subside. Mik's device hums on as the Cosmic Control Rod."
+        },
+        "rewindTaunt": "Thanksss for your asssissstance. Your universe will feed the Negative Zone."
+      },
+      {
+        "nodeId": "super-skrull",
+        "title": "Scenario #4: Super-Skrull",
+        "villain": "Super-Skrull",
+        "blurb": "A fairly run-of-the-mill Friday night, until Franklin finds one Skrull in the lab with all four of his family's powers.",
+        "briefing": {
+          "speaker": {
+            "kind": "npc",
+            "name": "Franklin Richards"
+          },
+          "text": "Super-Skrull is in the lab and he's using the computer to contact bad guys and you need to stop him!"
+        },
+        "aftermath": {
+          "speaker": {
+            "kind": "npc",
+            "name": "Reed Richards"
+          },
+          "text": "With Mik's assistance, we've devised a tertiary failsafe. He won't be escaping anytime soon."
+        },
+        "rewindTaunt": "The powers of the Fantastic Four, and none of their weaknesses. Kneel!"
+      },
+      {
+        "nodeId": "doctor-doom",
+        "title": "Scenario #5: Doctor Doom",
+        "villain": "Doctor Doom",
+        "blurb": "Reed's device left a beacon at the heart of the world, and Doctor Doom has long sought that source of energy.",
+        "briefing": {
+          "speaker": {
+            "kind": "villain"
+          },
+          "text": "Only I, Victor Von Doom, have the intellect and will to fuse science and magic, and spell a new tomorrow!"
+        },
+        "aftermath": {
+          "speaker": {
+            "kind": "narrator"
+          },
+          "text": "Doom's portals close one by one. Before dawn, the last desperate defense against his planetary domination has held."
+        },
+        "rewindTaunt": "Doom fuses science and magic and builds a new tomorrow. You are not in it."
+      }
+    ],
+    "finale": {
+      "caption": "The last whine of battle fades from the Baxter Building.",
+      "headline": "A Moment of Quiet",
+      "villainLine": "A new tomorrow, built on the hope and promise of DOOM!",
+      "heroLines": [
+        "Do you hear that? It's... quiet!",
+        "I detect nothing."
+      ]
+    },
+    "comic": [
+      {
+        "at": {
+          "before": 1
+        },
+        "pages": [
+          {
+            "file": "art/pages/01-c1-1.webp"
+          },
+          {
+            "file": "art/pages/02-c1-2.webp"
+          },
+          {
+            "file": "art/pages/03-c2-1.webp"
+          },
+          {
+            "file": "art/pages/04-c2-2.webp"
+          },
+          {
+            "file": "art/pages/05-c2-3.webp"
+          },
+          {
+            "file": "art/pages/06-c2-4.webp"
+          }
+        ]
+      },
+      {
+        "at": {
+          "before": 2
+        },
+        "pages": [
+          {
+            "file": "art/pages/07-c3-1.webp"
+          },
+          {
+            "file": "art/pages/08-c3-2.webp"
+          },
+          {
+            "file": "art/pages/09-c3-3.webp"
+          },
+          {
+            "file": "art/pages/10-c3-4.webp"
+          },
+          {
+            "file": "art/pages/11-c3-5.webp"
+          },
+          {
+            "file": "art/pages/12-c3-6.webp"
+          },
+          {
+            "file": "art/pages/13-c3-7.webp"
+          },
+          {
+            "file": "art/pages/14-c3-8.webp"
+          }
+        ]
+      },
+      {
+        "at": {
+          "before": 3
+        },
+        "pages": [
+          {
+            "file": "art/pages/15-c4-1.webp"
+          },
+          {
+            "file": "art/pages/16-c4-2.webp"
+          },
+          {
+            "file": "art/pages/17-c4-3.webp"
+          },
+          {
+            "file": "art/pages/18-c4-4.webp"
+          },
+          {
+            "file": "art/pages/19-c4-5.webp"
+          },
+          {
+            "file": "art/pages/20-c5-1.webp"
+          },
+          {
+            "file": "art/pages/21-c5-2.webp"
+          },
+          {
+            "file": "art/pages/22-c5-3.webp"
+          },
+          {
+            "file": "art/pages/23-c5-4.webp"
+          }
+        ]
+      },
+      {
+        "at": {
+          "before": 4
+        },
+        "pages": [
+          {
+            "file": "art/pages/24-c6-1.webp"
+          },
+          {
+            "file": "art/pages/25-c6-2.webp"
+          },
+          {
+            "file": "art/pages/26-c6-3.webp"
+          },
+          {
+            "file": "art/pages/27-c6-4.webp"
+          }
+        ]
+      },
+      {
+        "at": {
+          "before": 5
+        },
+        "pages": [
+          {
+            "file": "art/pages/28-c7-1.webp"
+          }
+        ]
+      },
+      {
+        "at": {
+          "end": true
+        },
+        "pages": [
+          {
+            "file": "art/pages/29-c8-1.webp"
+          },
+          {
+            "file": "art/pages/30-c8-2.webp"
+          },
+          {
+            "file": "art/pages/31-c8-3.webp"
+          }
+        ]
+      }
+    ],
+    "translations": {
+      "es": {
+        "tagline": "Una historia en cinco números",
+        "blurb": "Un viernes por la noche en el Edificio Baxter se convierte en una cadena de crisis, desde Giganto frente a la costa de Nueva York hasta los Portales Místicos del Doctor Muerte.",
+        "issues": [
+          {
+            "nodeId": "namor",
+            "title": "Escenario 1: Namor",
+            "villain": "Namor",
+            "blurb": "Giganto está arrasando la costa de Nueva York, y solo hay un monarca de los mares capaz de enviarlo.",
+            "briefing": {
+              "speaker": { "kind": "npc", "name": "H.E.R.B.I.E." },
+              "text": "Alerta. Se informa de avistamientos de Giganto frente a la costa de Nueva York. Los daños son generalizados."
+            },
+            "aftermath": {
+              "speaker": { "kind": "villain" },
+              "text": "No he tenido nada que ver con este ataque. ¿No os habrá confundido el nombre «Giganto»?"
+            },
+            "rewindTaunt": "¡Imperius Rex! El mundo de la superficie no tiene honor, y ahora tampoco esperanza."
+          },
+          {
+            "nodeId": "mole-man",
+            "title": "Escenario 2: Hombre Topo",
+            "villain": "Hombre Topo",
+            "blurb": "El Giganto era del Hombre Topo desde el principio. Ahora sus moloides salen en tropel por todas las salidas subterráneas.",
+            "briefing": {
+              "speaker": { "kind": "npc", "name": "Reed Richards" },
+              "text": "Las amenazas del Hombre Topo vienen del subsuelo. ¡Pero uno de sus monstruos también se llama Giganto!"
+            },
+            "aftermath": {
+              "speaker": { "kind": "narrator" },
+              "text": "Entre los temblores del caos subterráneo, el Hombre Topo huye por un pasadizo oculto, igual que la primera vez."
+            },
+            "rewindTaunt": "¡Aquí abajo, los habitantes de la superficie me obedecen a mí!"
+          },
+          {
+            "nodeId": "annihilus",
+            "title": "Escenario 3: Annihilus",
+            "villain": "Annihilus",
+            "blurb": "La máquina sin probar de Reed recurre a la Zona Negativa para salvar el planeta. Algo esperaba al otro lado.",
+            "briefing": {
+              "speaker": { "kind": "npc", "name": "Reed Richards" },
+              "text": "¡Se avecina un terremoto nunca visto! Mi aparato podría realinear los estratos, pero necesita una energía increíble."
+            },
+            "aftermath": {
+              "speaker": { "kind": "narrator" },
+              "text": "La Zona Negativa retrocede y los temblores cesan. El aparato de Mik sigue zumbando como la Vara de Control Cósmico."
+            },
+            "rewindTaunt": "Graciasss por vuessstra ayuda. Vuessstro universo alimentará la Zona Negativa."
+          },
+          {
+            "nodeId": "super-skrull",
+            "title": "Escenario 4: Súper-Skrull",
+            "villain": "Súper-Skrull",
+            "blurb": "Un viernes por la noche de lo más normal, hasta que Franklin encuentra en el laboratorio a un Skrull con los poderes de toda su familia.",
+            "briefing": {
+              "speaker": { "kind": "npc", "name": "Franklin Richards" },
+              "text": "¡Súper-Skrull está en el laboratorio usando el ordenador para hablar con los malos y tenéis que pararlo!"
+            },
+            "aftermath": {
+              "speaker": { "kind": "npc", "name": "Reed Richards" },
+              "text": "Con la ayuda de Mik, hemos ideado un tercer sistema de seguridad. No escapará en mucho tiempo."
+            },
+            "rewindTaunt": "Los poderes de los Cuatro Fantásticos y ninguna de sus debilidades. ¡De rodillas!"
+          },
+          {
+            "nodeId": "doctor-doom",
+            "title": "Escenario 5: Doctor Muerte",
+            "villain": "Doctor Muerte",
+            "blurb": "El aparato de Reed dejó una baliza en el corazón del mundo, y el Doctor Muerte lleva mucho tiempo buscando esa fuente de energía.",
+            "briefing": {
+              "speaker": { "kind": "villain" },
+              "text": "¡Solo yo, Victor von Muerte, tengo el intelecto y la voluntad para fundir ciencia y magia, y forjar un nuevo mañana!"
+            },
+            "aftermath": {
+              "speaker": { "kind": "narrator" },
+              "text": "Los portales de Muerte se cierran uno a uno. Antes del amanecer, la última y desesperada defensa contra su dominio del planeta ha resistido."
+            },
+            "rewindTaunt": "Muerte funde ciencia y magia y construye un nuevo mañana. Vosotros no estáis en él."
+          }
+        ],
+        "finale": {
+          "caption": "El último eco de la batalla se apaga en el Edificio Baxter.",
+          "headline": "Un momento de calma",
+          "villainLine": "¡Un nuevo mañana, construido sobre la esperanza y la promesa de MUERTE!",
+          "heroLines": ["¿Lo oís? Es... ¡silencio!", "No detecto nada."]
+        }
+      }
+    }
+  },
+  "art": {
+    "cover": "art/box.webp"
+  }
+}

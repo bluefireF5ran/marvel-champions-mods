@@ -1,0 +1,45 @@
+# Credits: Fantastic Four Campaign
+
+- Creator: DesignHacker (MC4)
+- Story and balance: waitingforgo; producers: Inkwire, Talleva, JQTNguyen; rules: Apotropaic and Veral; testers and thanks: booklet page 12
+- Booklet: the author's (English)
+- Box render (`art/box.webp`, and the store cover built from it): DesignHacker's Fantastic Four box, sent by the project owner (2026-12-06)
+- Marvel Champions is a trademark of Fantasy Flight Games; Marvel characters belong to Marvel.
+
+## Pictures
+
+Marvel comic art (Marvel Comics; Marvel characters belong to Marvel), chosen by the project owner, credited by series and
+issue, except the crops marked as from DesignHacker's campaign booklet. Converted to WebP (900 px on the long side at
+most, quality 85). The pack author's permission does not cover the Marvel art.
+
+- `art/pages/01-c1-1.webp` (campaign story page): Fantastic Four Wedding Special Vol 1 1 Textless. Source: https://marvel.fandom.com/wiki/File:Fantastic_Four_Wedding_Special_Vol_1_1_Textless.jpg
+- `art/pages/02-c1-2.webp` (campaign story page): Benjamin Grimm (Earth-616) and Alicia Masters (Earth-616) from Fantastic Four Vol 6 5 001. Source: https://marvel.fandom.com/wiki/File:Benjamin_Grimm_(Earth-616)_and_Alicia_Masters_(Earth-616)_from_Fantastic_Four_Vol_6_5_001.jpg
+- `art/pages/03-c2-1.webp` (campaign story page): Manhattan from Fantastic Four Vol 6 25 001 (Fantastic Four #25 (2020): Manhattan at night); Dan Slott. Source: https://marvel.fandom.com/wiki/File:Manhattan_from_Fantastic_Four_Vol_6_25_001.jpg
+- `art/pages/04-c2-2.webp` (campaign story page): Fantastic Four #33 (2025), page: H.E.R.B.I.E. at the monitor; Ryan North, Cory Smith. Source: https://comicbookclublive.com/2025/06/22/marvel-preview-fantastic-four-33
+- `art/pages/05-c2-3.webp` (campaign story page): Fantastic Four #33 (2025), page: the family with H.E.R.B.I.E.; Ryan North, Cory Smith. Source: https://comicbookclublive.com/2025/06/22/marvel-preview-fantastic-four-33
+- `art/pages/06-c2-4.webp` (campaign story page): Baxter Building from Fantastic Four Vol 6 35 001 (Fantastic Four #35 (2021), splash: the Fantasticar launches from the Baxter Building); Dan Slott, full-page splash. Source: https://marvel.fandom.com/wiki/File:Baxter_Building_from_Fantastic_Four_Vol_6_35_001.jpg
+- `art/pages/07-c3-1.webp` (campaign story page): Atlantis (Modern) from Namor Conquered Shores Vol 1 1 001 (Namor: Conquered Shores #1 (2022): Atlantis); Christopher Cantwell, Pasqual Ferry; wide panel. Source: https://marvel.fandom.com/wiki/File:Atlantis_(Modern)_from_Namor_Conquered_Shores_Vol_1_1_001.jpg
+- `art/pages/08-c3-2.webp` (campaign story page): Namor #8 (2025), page: Namor breaks the surface; Jason Aaron, Paul Davidson. Source: https://comicbookclublive.com/2025/03/08/marvel-preview-namor-8
+- `art/pages/09-c3-3.webp` (campaign story page): Namor #8 (2025), splash: Namor rises from the sea, crowned; Jason Aaron, Paul Davidson. Source: https://comicbookclublive.com/2025/03/08/marvel-preview-namor-8
+- `art/pages/10-c3-4.webp` (campaign story page): Namor #7 (2025), splash: Namor with the trident; Jason Aaron, Alex Lins. Source: https://comicbookclublive.com/2025/02/01/marvel-preview-namor-7
+- `art/pages/11-c3-5.webp` (campaign story page): Namor McKenzie (Earth-616) from Avengers Vol 8 32 001 (Avengers #32 (2020), page: Namor with the trident before Atlantis); Jason Aaron's Avengers. Source: https://marvel.fandom.com/wiki/File:Namor_McKenzie_(Earth-616)_from_Avengers_Vol_8_32_001.jpg
+- `art/pages/12-c3-6.webp` (campaign story page): Namor #8 (2025), page: Namor and his army come ashore; Jason Aaron, Paul Davidson. Source: https://comicbookclublive.com/2025/03/08/marvel-preview-namor-8
+- `art/pages/13-c3-7.webp` (campaign story page): Defenders of the Deep (Earth-616) from Avengers Vol 8 9 001 (Avengers #9 (2018), full-page splash: Namor and his Defenders of the Deep); Jason Aaron, David Marquez. Source: https://marvel.fandom.com/wiki/File:Defenders_of_the_Deep_(Earth-616)_from_Avengers_Vol_8_9_001.jpg
+- `art/pages/14-c3-8.webp` (campaign story page): Avengers Vol 8 9 Textless (Avengers #9 (2018), cover, textless: Namor under the sea); Jason Aaron's Avengers; cover. Source: https://marvel.fandom.com/wiki/File:Avengers_Vol_8_9_Textless.jpg
+- `art/pages/15-c4-1.webp` (campaign story page): Future Foundation (Earth-616) from FF Vol 1 16 002 (FF #16 (2012): the family and the Future Foundation kids in the lab); Jonathan Hickman, Nick Dragotta. Source: https://marvel.fandom.com/wiki/File:Future_Foundation_(Earth-616)_from_FF_Vol_1_16_002.png
+- `art/pages/16-c4-2.webp` (campaign story page): Subterranea from Fantastic Four Vol 3 575 001 (Fantastic Four #575 (2010): Subterranea); Jonathan Hickman, Dale Eaglesham; wide panel. Source: https://marvel.fandom.com/wiki/File:Subterranea_from_Fantastic_Four_Vol_3_575_001.jpg
+- `art/pages/17-c4-3.webp` (campaign story page): Lechuguilla from Fantastic Four Vol 3 575 001 (Fantastic Four #575 (2010), page: descent into the caverns); Jonathan Hickman, Dale Eaglesham. Source: https://marvel.fandom.com/wiki/File:Lechuguilla_from_Fantastic_Four_Vol_3_575_001.jpg
+- `art/pages/18-c4-4.webp` (campaign story page): Meramec from Fantastic Four Vol 3 575 001 (Fantastic Four #575 (2010), page: the underground sea); Jonathan Hickman, Dale Eaglesham. Source: https://marvel.fandom.com/wiki/File:Meramec_from_Fantastic_Four_Vol_3_575_001.jpg
+- `art/pages/19-c4-5.webp` (campaign story page): City of the High Evolutionary from Fantastic Four Vol 3 575 002 (Fantastic Four #575 (2010), page: the hidden city under the earth); Jonathan Hickman, Dale Eaglesham. Source: https://marvel.fandom.com/wiki/File:City_of_the_High_Evolutionary_from_Fantastic_Four_Vol_3_575_002.jpg
+- `art/pages/20-c5-1.webp` (campaign story page): Peak (Antarctica), Negative Zone, Blue Area of the Moon, and Forever City from Fantastic Four Vol 3 603 001 (Fantastic Four #603 (2012): the Negative Zone); Jonathan Hickman, Ron Garney; wide panel. Source: https://marvel.fandom.com/wiki/File:Peak_(Antarctica),_Negative_Zone,_Blue_Area_of_the_Moon,_and_Forever_City_from_Fantastic_Four_Vol_3_603_001.jpg
+- `art/pages/21-c5-2.webp` (campaign story page): Jonathan Storm and Annihilation Wave (Earth-616) from Fantastic Four Vol 3 587 0001 (Fantastic Four #587 (2011): the Annihilation Wave pours through); Jonathan Hickman, Steve Epting. Source: https://marvel.fandom.com/wiki/File:Jonathan_Storm_and_Annihilation_Wave_(Earth-616)_from_Fantastic_Four_Vol_3_587_0001.jpg
+- `art/pages/22-c5-3.webp` (campaign story page): Jonathan Storm and Annihilation Wave (Earth-616) from Fantastic Four Vol 3 587 0002 (Fantastic Four #587 (2011): the Torch's last stand at the Negative Zone portal); Jonathan Hickman, Steve Epting. Source: https://marvel.fandom.com/wiki/File:Jonathan_Storm_and_Annihilation_Wave_(Earth-616)_from_Fantastic_Four_Vol_3_587_0002.jpg
+- `art/pages/23-c5-4.webp` (campaign story page): Jonathan Storm (Earth-616) from Fantastic Four Vol 3 600 0001 (Fantastic Four #600 (2011), page: the Torch, the Negative Zone and Annihilus); Jonathan Hickman, Steve Epting. Source: https://marvel.fandom.com/wiki/File:Jonathan_Storm_(Earth-616)_from_Fantastic_Four_Vol_3_600_0001.jpg
+- `art/pages/24-c6-1.webp` (campaign story page): Valeria Richards (Earth-616) and Nathaniel Richards (Earth-616) from FF Vol 1 14 001 (FF #14 (2012): the Baxter Building lab at night); Jonathan Hickman, Nick Dragotta. Source: https://marvel.fandom.com/wiki/File:Valeria_Richards_(Earth-616)_and_Nathaniel_Richards_(Earth-616)_from_FF_Vol_1_14_001.jpg
+- `art/pages/25-c6-2.webp` (campaign story page): Kree Skrull Alliance (Earth-616) from Empyre Vol 1 1 001 (Empyre #1 (2020): the Skrull fleet); Al Ewing, Dan Slott, Valerio Schiti. Source: https://marvel.fandom.com/wiki/File:Kree_Skrull_Alliance_(Earth-616)_from_Empyre_Vol_1_1_001.jpg
+- `art/pages/26-c6-3.webp` (campaign story page): Imperial War: Imperial Guardians #1 (2025), page: Super-Skrull in battle; Dan Abnett, Jonathan Hickman, Cory Smith. Source: https://bleedingcool.com/comics/imperial-war-imperial-guardians-1-preview-super-skrullduggery/
+- `art/pages/27-c6-4.webp` (campaign story page): Imperial War: Imperial Guardians #1 (2025), page; Dan Abnett, Jonathan Hickman, Cory Smith. Source: https://bleedingcool.com/comics/imperial-war-imperial-guardians-1-preview-super-skrullduggery/
+- `art/pages/28-c7-1.webp` (campaign story page): Doomquest Vol 1 1 Klein Variant Textless. Source: https://marvel.fandom.com/wiki/File:Doomquest_Vol_1_1_Klein_Variant_Textless.jpg
+- `art/pages/29-c8-1.webp` (campaign story page): Fantastic Four Vol 6 1 Alex Ross Art Exclusive Variant Textless. Source: https://marvel.fandom.com/wiki/File:Fantastic_Four_Vol_6_1_Alex_Ross_Art_Exclusive_Variant_Textless.jpg
+- `art/pages/30-c8-2.webp` (campaign story page): Fantastic Four Vol 6 1 Remastered Variant Textless. Source: https://marvel.fandom.com/wiki/File:Fantastic_Four_Vol_6_1_Remastered_Variant_Textless.jpg
+- `art/pages/31-c8-3.webp` (campaign story page): DesignHacker's Fantastic Four campaign booklet, p. 12 (cropped; covered by his permission)

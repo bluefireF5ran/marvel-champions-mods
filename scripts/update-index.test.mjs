@@ -201,6 +201,15 @@ describe("preview", () => {
     assert.equal(without.versions["1.0.0"].preview, undefined);
     assert.equal(without.thumbnail, undefined);
   });
+
+  it("lists a box set's included packs on the version, and nothing for a pack without them", () => {
+    const box = pack("fan-box", "1.0.0");
+    box.manifest = { ...box.manifest, kind: "campaign", includes: { packs: ["fan-a", "fan-b"] } };
+    const listed = updateIndex(undefined, opts([box], ["fan-box"])).packs[0];
+    assert.deepEqual(listed.versions["1.0.0"].includes, { packs: ["fan-a", "fan-b"] });
+    const plain = updateIndex(undefined, opts([pack("fan-gwenpool", "1.0.0")])).packs[0];
+    assert.equal("includes" in plain.versions["1.0.0"], false);
+  });
 });
 
 describe("catalogTags", () => {
