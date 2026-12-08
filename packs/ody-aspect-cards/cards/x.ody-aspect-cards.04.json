@@ -1,0 +1,32 @@
+{
+  "id": "x.ody-aspect-cards.04",
+  "name": "The Long Game",
+  "setCode": "ody-aspect-cards",
+  "cycleId": "ody-aspect-cards",
+  "collectorNumber": "4",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "upgrade",
+  "aspect": "basic",
+  "deckLimit": 1,
+  "cost": 1,
+  "resourceIcons": {
+    "wild": 1
+  },
+  "traits": [
+    "PREPARATION"
+  ],
+  "keywords": [],
+  "text": {
+    "printed": "Response: After you play The Long Game, if you control an Atlantis or King character, draw a card.\nResponse: After your player deck empties and you reshuffle it, discard The Long Game → draw 3 cards.",
+    "current": "Response: After you play The Long Game, if you control an Atlantis or King character, draw a card.\nResponse: After your player deck empties and you reshuffle it, discard The Long Game → draw 3 cards."
+  },
+  "abilities": [
+    {
+      "id": "x.ody-aspect-cards.04.the-long-game-response"
+    },
+    {
+      "id": "x.ody-aspect-cards.04.the-long-game-response-2"
+    }
+  ]
+}

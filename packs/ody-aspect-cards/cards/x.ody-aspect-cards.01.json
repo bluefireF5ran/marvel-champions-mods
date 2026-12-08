@@ -1,0 +1,44 @@
+{
+  "id": "x.ody-aspect-cards.01",
+  "name": "Captain America",
+  "subtitle": "Steve Rogers",
+  "setCode": "ody-aspect-cards",
+  "cycleId": "ody-aspect-cards",
+  "collectorNumber": "1",
+  "quantityInSet": 1,
+  "unique": true,
+  "type": "ally",
+  "aspect": "protection",
+  "deckLimit": 1,
+  "cost": 4,
+  "resourceIcons": {
+    "energy": 1
+  },
+  "atk": 2,
+  "thw": 2,
+  "hp": 4,
+  "consequentialDamage": {
+    "attack": 1,
+    "thwart": 2
+  },
+  "traits": [
+    "AVENGER",
+    "INVADER"
+  ],
+  "keywords": [
+    {
+      "name": "retaliate",
+      "value": 1
+    }
+  ],
+  "text": {
+    "printed": "Retaliate 1.\nInterrupt: When Captain America would take damage from a villain attack, halve the damage taken (rounded up).",
+    "current": "Retaliate 1.\nInterrupt: When Captain America would take damage from a villain attack, halve the damage taken (rounded up)."
+  },
+  "flavor": "\"This is starting to feel like the old days.\"",
+  "abilities": [
+    {
+      "id": "x.ody-aspect-cards.01.captain-america-interrupt"
+    }
+  ]
+}
