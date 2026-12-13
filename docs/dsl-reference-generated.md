@@ -1,6 +1,6 @@
 # DSL builder index (generated)
 
-Generated from the game's `packages/cards/src/dsl/*.ts` by `packages/mod-sdk/scripts/dsl-reference.mjs` (SDK 1.6.0). Do not edit by hand: regenerate it with `node packages/mod-sdk/scripts/dsl-reference.mjs --out dsl-reference-generated.md` in the game repo. Each entry is `name(signature)` and the first sentence of the builder's doc comment. A bare name is a constant (use it as is, without calling it). Types such as `TargetRef`, `Amount` and `Predicate` are defined in the game's engine and `values.ts`; the guide `dsl-reference.md` explains the common ones. Everything here is importable from `@champions-digital-game/mod-sdk`.
+Generated from the game's `packages/cards/src/dsl/*.ts` by `packages/mod-sdk/scripts/dsl-reference.mjs` (SDK 1.7.0). Do not edit by hand: regenerate it with `node packages/mod-sdk/scripts/dsl-reference.mjs --out dsl-reference-generated.md` in the game repo. Each entry is `name(signature)` and the first sentence of the builder's doc comment. A bare name is a constant (use it as is, without calling it). Types such as `TargetRef`, `Amount` and `Predicate` are defined in the game's engine and `values.ts`; the guide `dsl-reference.md` explains the common ones. Everything here is importable from `@champions-digital-game/mod-sdk`.
 
 ## Ability shapes, constant abilities, costs, limits and event patterns (`abilities.ts`)
 
@@ -33,8 +33,8 @@ Generated from the game's `packages/cards/src/dsl/*.ts` by `packages/mod-sdk/scr
 ### Encounter / scenario abilities
 
 - `whenRevealed(...effects: readonly EffectArg[]): AbilityDefinition`
-- `whenRevealedHero(...effects: readonly EffectArg[]): AbilityDefinition` — "When Revealed (Hero):" — resolves only if the revealing player is in hero form.
-- `whenRevealedAlterEgo(...effects: readonly EffectArg[]): AbilityDefinition` — "When Revealed (Alter-Ego):"
+- `whenRevealedHero(...effects: readonly EffectArg[]): AbilityDefinition` — "When Revealed (Hero):" — triggers only if the revealing player is in hero form when the card is revealed.
+- `whenRevealedAlterEgo(...effects: readonly EffectArg[]): AbilityDefinition` — "When Revealed (Alter-Ego):" — see `whenRevealedHero`.
 - `whenDefeated(...effects: readonly EffectArg[]): AbilityDefinition`
 - `preparation(...effects: readonly EffectArg[]): AbilityDefinition` — "Preparation:" (MC50 rulebook p. 9; docs/phase7-wave9.md §3.2): printed in place of a Boost ability on the encounter cards of Black Widow's set.
 - `boost(...effects: readonly EffectArg[]): AbilityDefinition` — "[star] Boost:" — "you" is the player the activation is against.
@@ -323,7 +323,7 @@ Generated from the game's `packages/cards/src/dsl/*.ts` by `packages/mod-sdk/scr
 - `ifThen(condition: Predicate, then: EffectArg, otherwise?: EffectArg): EffectSpec`
 - `andThen(...effects: readonly EffectArg[]): EffectSpec` — The printed "Then": "….
 - `sentence(...effects: readonly EffectArg[]): EffectSpec` — One printed sentence whose responses wait for all of it: "Change to Gamma energy form and deal 7 damage to an enemy" (engine `EffectSpec sentence`; FFG rulings 126, Dec 8, 2023 and 137, Jan 11, 2024).
-- `option(label: string, ...rest: readonly (EffectArg | OptionSettings)[]): ChoiceOption` — One option of `chooseOne`; `when` limits it to states where it can happen, `tag` names it (`OptionSettings`).
+- `option(label: string, ...rest: readonly (EffectArg | OptionSettings)[]): ChoiceOption` — One option of `chooseOne`; `when` limits it to states where it can happen, `tag` names it, `costEffects` says how many of its first effects are its cost (`OptionSettings`).
 - `chooseOne(...options: readonly ChoiceOption[]): EffectSpec` — "Choose one: …" / "Choose to either … or …" (made by you).
 - `chooseOneBy(chooser: PlayerRef, ...options: readonly ChoiceOption[]): EffectSpec`
 - `choosePlayer(slot = "player", chooser: PlayerRef = you, opts: { readonly among?: PlayerRef; } = {},): EffectSpec` — "Choose a player." Refer to them with `chosenPlayer(slot)`.
@@ -362,6 +362,7 @@ Generated from the game's `packages/cards/src/dsl/*.ts` by `packages/mod-sdk/scr
 - `atEndOfThwart(...effects: readonly EffectArg[]): EffectSpec` — "When a character thwarts attached scheme, … If that thwart defeats attached scheme, place 2 evidence counters." (Stakeout `jj` 61014; docs/phase7-wave11-hero-packs.md H3.12): effects held on the innermost thwart and re…
 - `atEndOfRound(...effects: readonly EffectArg[]): EffectSpec`
 - `atEndOfActivation(...effects: readonly EffectArg[]): EffectSpec` — "After that thwart ends, …" (Making an Entrance, `vnm` 20013) — the generic sibling of `atEndOfAttack` for either an attack or a scheme/thwart activation (`EffectSpec atEndOfActivation`, already landed for a Boost abili…
+- `revealAfterActivation(): EffectSpec` — "[star] Boost: After this activation, reveal this card." (Biogram Image 16074, Staggering Strength 45149, 60073): the defending player reveals it, the boost ability's "you" (RRG 1.8 "Defend, Defense", p. 16).
 - `eachTimeUntil(until: "endOfPhase" | "endOfRound" | "endOfTurn", on: EventPattern, ...effects: readonly EffectArg[]): EffectSpec` — "Until the end of the turn, heal 2 damage from Rocket Raccoon **each time** you deal any amount of damage to an enemy." (Schadenfreude, `gmw` 16032; docs/phase7-wave3.md §3.17, §3.30): a lasting "each time …" effect.
 - `reduceDamageTo(n: Amount, opts: { readonly bind?: string } = {}): EffectSpec` — "Reduce that amount to N" (Cosmic Flight, `cw` 56100: "When Captain Marvel would take more than 3 damage from an attack, reduce that amount to 3"): in an interrupt to damage, the damage still pending, read as this resol…
 - `preventDamage(n?: Amount, opts: { readonly bind?: string } = {}): EffectSpec` — "Prevent [N of] that damage".
@@ -1077,4 +1078,4 @@ Generated from the game's `packages/cards/src/dsl/*.ts` by `packages/mod-sdk/scr
 - `youSpendThis(opts: { readonly toPlay?: TargetQuery } = {}): EventPattern`
 - `resourcesGenerated(opts: { readonly by?: "you" | "engaged" } = {}): EventPattern` — "After [a player] generates any number of resources" (docs/phase7-wave5.md §3.25), once per payment per player who generated at least 1; the number generated is `eventAmount`, the player `eventPlayer`.
 
-<!-- 978 exports -->
+<!-- 979 exports -->
