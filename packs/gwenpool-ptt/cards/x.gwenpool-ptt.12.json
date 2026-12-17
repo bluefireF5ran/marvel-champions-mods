@@ -20,7 +20,7 @@
     "printed": "This card cannot leave play while Evil Gwenpool is in play.\nTreat Gwenpool's printed text box as if it were blank (except for TRAITS).",
     "current": "This card cannot leave play while Evil Gwenpool is in play.\nTreat Gwenpool's printed text box as if it were blank (except for TRAITS)."
   },
-  "flavor": "The are things Gwen must not do. She has exceeded her grasp on reality and must face the consequences of it.",
+  "flavor": "There are things Gwen must not do. She has exceeded her grasp on reality and must face the consequences of it.",
   "abilities": [
     {
       "id": "x.gwenpool-ptt.12.game-rules-constant"
