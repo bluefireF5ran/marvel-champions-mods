@@ -1,6 +1,6 @@
 # DSL builder index (generated)
 
-Generated from the game's `packages/cards/src/dsl/*.ts` by `packages/mod-sdk/scripts/dsl-reference.mjs` (SDK 1.11.1). Do not edit by hand: regenerate it with `node packages/mod-sdk/scripts/dsl-reference.mjs --out dsl-reference-generated.md` in the game repo. Each entry is `name(signature)` and the first sentence of the builder's doc comment. A bare name is a constant (use it as is, without calling it). Types such as `TargetRef`, `Amount` and `Predicate` are defined in the game's engine and `values.ts`; the guide `dsl-reference.md` explains the common ones. Everything here is importable from `@champions-digital-game/mod-sdk`.
+Generated from the game's `packages/cards/src/dsl/*.ts` by `packages/mod-sdk/scripts/dsl-reference.mjs` (SDK 1.12.0). Do not edit by hand: regenerate it with `node packages/mod-sdk/scripts/dsl-reference.mjs --out dsl-reference-generated.md` in the game repo. Each entry is `name(signature)` and the first sentence of the builder's doc comment. A bare name is a constant (use it as is, without calling it). Types such as `TargetRef`, `Amount` and `Predicate` are defined in the game's engine and `values.ts`; the guide `dsl-reference.md` explains the common ones. Everything here is importable from `@champions-digital-game/mod-sdk`.
 
 ## Ability shapes, constant abilities, costs, limits and event patterns (`abilities.ts`)
 
@@ -174,6 +174,7 @@ Generated from the game's `packages/cards/src/dsl/*.ts` by `packages/mod-sdk/scr
 - `leavingPlayLoses(target: TargetQuery, opts: { readonly while?: Predicate } = {}): ConstantPart` — "If X leaves play, the players lose the game." (docs/phase7-wave4.md §3.8, docs/phase7-wave7.md §3.25 item 4): the loss comes with the move itself, by any route out of play, after any "when X leaves play" interrupt (whi…
 - `excludedFromPlayerSideSchemeLimit(target: TargetQuery, opts: { readonly while?: Predicate } = {},): ConstantPart` — "X does not count toward the player side scheme limit." (docs/phase7-wave7.md §3.2; RRG 1.8 "Player Side Scheme Limit", p. 34): the sibling of `excludedFromAllyLimit`.
 - `entersPlayExhausted(target: TargetQuery, opts: { readonly while?: Predicate } = {}): ConstantPart` — "Your allies, upgrades, and supports enter play exhausted." (Mind Trap, `next_evol` 40171; docs/phase7-wave7.md §3.36): `constant(entersPlayExhausted(query(["ally", "upgrade", "support"], { controlledBy: you })))`.
+- `engagesFirstPlayer(): ConstantPart` — "Garm engages the first player." (`mts` 21143): `constant(engagesFirstPlayer())`.
 - `keepsExhausted(target: TargetQuery, opts: { readonly while?: Predicate } = {}): ConstantPart` — "Exhaust each ally you control." printed as a constant, with no "When Revealed" heading (The Merc with the Mouth, `deadpool` 44032; docs/phase7-wave7.md §4.1): `constant(keepsExhausted(query("ally", { controller: "you" …
 - `restrictedLimit(amount: number, opts: { readonly cards?: TargetQuery; readonly player?: PlayerRef; readonly while?: Predicate } = {},): ConstantPart` — "You can control 1 additional [X] upgrade that has the restricted keyword." (Venom / Flash Thompson, `vnm` 20001a/b; Side Holster, 20021; docs/phase7-wave3.md §3.22).
 - `blanksTextBox(target: TargetQuery, opts: { readonly while?: Predicate; readonly exceptKeywords?: boolean } = {},): ConstantPart` — "Treat the printed text box of each [trait] player card as if it were blank" (Tech Theft 12026, `ant`; docs/phase7-wave2.md §8): the matching cards' abilities and printed keywords stop working while this card is in play.
@@ -1082,4 +1083,4 @@ Generated from the game's `packages/cards/src/dsl/*.ts` by `packages/mod-sdk/scr
 - `youSpendThis(opts: { readonly toPlay?: TargetQuery } = {}): EventPattern`
 - `resourcesGenerated(opts: { readonly by?: "you" | "engaged" } = {}): EventPattern` — "After [a player] generates any number of resources" (docs/phase7-wave5.md §3.25), once per payment per player who generated at least 1; the number generated is `eventAmount`, the player `eventPlayer`.
 
-<!-- 983 exports -->
+<!-- 984 exports -->
