@@ -41,6 +41,10 @@
       "01193": "alt-art/es/01193.webp"
     }
   },
+  "links": [
+    { "label": "Discord thread", "url": "https://discord.com/channels/641317998442971146/1473513360715677737" },
+    { "label": "Download (print & play)", "url": "https://1drv.ms/f/c/e629324714806a1e/IgAvkXVVZT20T4oawDRvY6LcAWypokeTbOWhw-a1JfTChso" }
+  ],
   "permission": {
     "status": "granted",
     "by": "Neptune (Typhon00)",
