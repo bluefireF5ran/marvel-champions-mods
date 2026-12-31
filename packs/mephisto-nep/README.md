@@ -113,9 +113,11 @@ From the insert ("Mephisto Scenario", front) and the stage 1A card, "Contents":
   "Corruptive Bargains" in the insert is a slip for Corruptive Offers), and the Standard set (the base `standard`, plus
   `expert` in expert mode; the Mephisto Standard/Expert art is the pack's `altArt`). Blackheart and Damned are written
   as ordinary modular sets (they also work in other scenarios) that this scenario always includes
-  (`encounterSetIds`); `recommendedModularSetIds` is Mother of Demons then Corruptive Offers; `modularSetCount` is left
-  at 1. "Mother of Demons and Corruptive Bargains modular sets can be removed from this scenario and/or added to other
-  scenarios using the scenario customization rules."
+  (`encounterSetIds`); the scenario takes one modular set (`modularSetCount: 1`), and
+  `recommendedModularSetIds` is Mother of Demons, the first one the insert names; Corruptive Offers is the other choice
+  in the picker (before 1.2.7 both were listed, so both were shuffled in and a random pick could not be dealt). "Mother
+  of Demons and Corruptive Bargains modular sets can be removed from this scenario and/or added to other scenarios using
+  the scenario customization rules."
 - **Setup (stage 1A):** "Put the Hell Lord attachment aside, out of play. Put the Gateway to Corruption environment
   into play. Create the "Damnation" game area (see insert for details)." The Gateway environment has Setup and
   Permanent. The scenario record carries `setAsideCardIds` (Hell Lord) and the Gateway enters play through its Setup

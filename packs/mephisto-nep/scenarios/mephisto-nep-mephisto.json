@@ -5,7 +5,8 @@
   "villainCardId": "x.mephisto-nep.01",
   "mainSchemeCardId": "x.mephisto-nep.02a",
   "encounterSetIds": ["mephisto-nep-mephisto", "mephisto-nep-blackheart", "mephisto-nep-damned"],
-  "recommendedModularSetIds": ["mephisto-nep-mother-of-demons", "mephisto-nep-corruptive-offers"],
+  "recommendedModularSetIds": ["mephisto-nep-mother-of-demons"],
+  "modularSetCount": 1,
   "standardEncounterSetIds": ["standard"],
   "expertEncounterSetIds": ["expert"],
   "villainStages": {
