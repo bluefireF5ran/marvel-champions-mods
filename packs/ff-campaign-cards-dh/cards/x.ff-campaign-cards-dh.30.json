@@ -26,6 +26,9 @@
     "current": "Setup.\nResource: Discard Korr → generate a [wild] resource (generate [physical] [wild] resources instead if paying for an Aggression (red) or Determination (purple) card.)"
   },
   "flavor": "\"We do something drastic now!\"",
+  "limitedTo": {
+    "campaign": "ff-campaign-dh-fantastic-four"
+  },
   "abilities": [
     {
       "id": "x.ff-campaign-cards-dh.30.korr-resource"

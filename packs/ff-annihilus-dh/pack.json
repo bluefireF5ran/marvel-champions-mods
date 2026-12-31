@@ -1,6 +1,6 @@
 {
   "id": "ff-annihilus-dh",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "kind": "scenario",
   "name": "FF Campaign 3: Annihilus (+ Baxter Building modular)",
   "authors": [
@@ -29,6 +29,27 @@
     ],
     "text": "en"
   },
+  "settings": [
+    {
+      "id": "hide-modular-sets",
+      "kind": "toggle",
+      "default": false,
+      "label": {
+        "en": "Hide its modular sets",
+        "es": "Ocultar sus sets modulares"
+      },
+      "detail": {
+        "en": "Leaves Baxter Building out of the modular sets you can pick, or get at random, in other scenarios.",
+        "es": "Quita Baxter Building de los sets modulares que puedes elegir, o que salen al azar, en otros escenarios."
+      },
+      "effect": {
+        "kind": "hideModularSets",
+        "sets": [
+          "ff-annihilus-dh-baxter-building"
+        ]
+      }
+    }
+  ],
   "links": [
     { "label": "Download (print & play)", "url": "https://drive.google.com/drive/folders/1LHlxAID9y99IFDmn86iCl7uZlpirjuH9" }
   ],

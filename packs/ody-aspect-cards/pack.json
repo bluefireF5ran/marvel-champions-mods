@@ -1,6 +1,6 @@
 {
   "id": "ody-aspect-cards",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "kind": "player-cards",
   "name": "Odysseus: aspect cards for the Namor precon",
   "authors": [
@@ -26,6 +26,27 @@
     ],
     "text": "en"
   },
+  "settings": [
+    {
+      "id": "for-every-hero",
+      "kind": "toggle",
+      "default": false,
+      "label": {
+        "en": "Use them in every deck",
+        "es": "Usarlas en todos los mazos"
+      },
+      "detail": {
+        "en": "Offers these cards to every hero, not only to Odysseus' Namor.",
+        "es": "Ofrece estas cartas a todos los héroes, no solo al Namor de Odysseus."
+      },
+      "effect": {
+        "kind": "deckBuilderAvailability",
+        "lift": [
+          "limitedTo"
+        ]
+      }
+    }
+  ],
   "links": [
     { "label": "Download (print & play)", "url": "https://drive.google.com/drive/folders/1SLwbBCgXeL1OOJ5qgLlXyhhpbP2odiIA" }
   ],

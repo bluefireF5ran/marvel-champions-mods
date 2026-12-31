@@ -26,6 +26,9 @@
     "current": "Setup.\nResource: Discard Tong → generate a [wild] resource (generate [energy] [wild] resources instead if paying for a Protection (green) or Determination (purple) card.)"
   },
   "flavor": "\"Who I am... is new. Brothers, you have a sister.\"",
+  "limitedTo": {
+    "campaign": "ff-campaign-dh-fantastic-four"
+  },
   "abilities": [
     {
       "id": "x.ff-campaign-cards-dh.32.tong-resource"

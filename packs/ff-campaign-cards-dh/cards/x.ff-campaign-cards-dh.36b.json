@@ -25,6 +25,9 @@
     "printed": "Permanent.\nInterrupt: When the villain activates against you while you have a facedown encounter card in front of you, exhaust Omega Room → give a facedown encounter card to the villain as a facedown boost card for this activation. Ready your identity.",
     "current": "Permanent.\nInterrupt: When the villain activates against you while you have a facedown encounter card in front of you, exhaust Omega Room → give a facedown encounter card to the villain as a facedown boost card for this activation. Ready your identity."
   },
+  "limitedTo": {
+    "campaign": "ff-campaign-dh-fantastic-four"
+  },
   "abilities": [
     {
       "id": "x.ff-campaign-cards-dh.36b.omega-room-interrupt"

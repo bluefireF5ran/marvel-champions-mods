@@ -25,6 +25,9 @@
     "printed": "Permanent. Setup.\nFirst Player Action: Exhaust Cosmic Control Rod → choose one:\n• Remove 1 card in your discard pile from the game.\n• Your hero gets +1 THW and +1 ATK until the end of the round.\n• Draw 1 card.",
     "current": "Permanent. Setup.\nFirst Player Action: Exhaust Cosmic Control Rod → choose one:\n• Remove 1 card in your discard pile from the game.\n• Your hero gets +1 THW and +1 ATK until the end of the round.\n• Draw 1 card."
   },
+  "limitedTo": {
+    "campaign": "ff-campaign-dh-fantastic-four"
+  },
   "abilities": [
     {
       "id": "x.ff-campaign-cards-dh.35.cosmic-control-rod-action"

@@ -26,6 +26,9 @@
     "current": "Permanent.\nFirst Player Action: Exhaust Enhanced Equipment → choose a player. Reduce the damage dealt by each minion engaged with that player by 1 until the end of the round."
   },
   "flavor": "\"All better! Thanks for finding everything.\" —Sue",
+  "limitedTo": {
+    "campaign": "ff-campaign-dh-fantastic-four"
+  },
   "abilities": [
     {
       "id": "x.ff-campaign-cards-dh.37b.enhanced-equipment-action"

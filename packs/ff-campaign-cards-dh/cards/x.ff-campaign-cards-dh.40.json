@@ -27,6 +27,9 @@
     "current": "Franklin Richards cannot defend.\nResource: Discard Franklin Richards → generate [mental] [wild] resources."
   },
   "flavor": "\"I told 'ya they'd be back! My mom and dad always find a way!\"",
+  "limitedTo": {
+    "campaign": "ff-campaign-dh-fantastic-four"
+  },
   "abilities": [
     {
       "id": "x.ff-campaign-cards-dh.40.franklin-richards-constant"

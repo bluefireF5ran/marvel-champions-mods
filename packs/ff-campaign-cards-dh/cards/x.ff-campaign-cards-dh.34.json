@@ -33,6 +33,9 @@
     "printed": "[star] Namor's ATK cannot exceed 4.\nHero Response: After Namor defeats an enemy, draw 1 card for each point of excess damage dealt.\nWhen Defeated: Shuffle Namor into the next player's deck.",
     "current": "[star] Namor's ATK cannot exceed 4.\nHero Response: After Namor defeats an enemy, draw 1 card for each point of excess damage dealt.\nWhen Defeated: Shuffle Namor into the next player's deck."
   },
+  "limitedTo": {
+    "campaign": "ff-campaign-dh-fantastic-four"
+  },
   "abilities": [
     {
       "id": "x.ff-campaign-cards-dh.34.namor-constant"

@@ -30,6 +30,11 @@
     "current": "Response: After Invisible Woman enters play, give a tough status card to a friendly character."
   },
   "flavor": "\"Whatever you're going through, I'll help.\"",
+  "limitedTo": {
+    "identities": [
+      "x.namor-ody.01a"
+    ]
+  },
   "abilities": [
     {
       "id": "x.ody-aspect-cards.02.invisible-woman-response"

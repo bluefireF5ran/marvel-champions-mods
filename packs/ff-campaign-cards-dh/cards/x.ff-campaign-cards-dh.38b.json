@@ -26,6 +26,9 @@
     "current": "Permanent.\nFirst Player Action: Exhaust Enhanced Security → Choose a player to engage a minion. Each minion engaged with that player gets -1 SCH until the end of the round."
   },
   "flavor": "\"Now we've got their number!\" —Reed",
+  "limitedTo": {
+    "campaign": "ff-campaign-dh-fantastic-four"
+  },
   "abilities": [
     {
       "id": "x.ff-campaign-cards-dh.38b.enhanced-security-action"

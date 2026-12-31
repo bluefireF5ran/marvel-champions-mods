@@ -1,6 +1,6 @@
 {
   "id": "gmw-fixes-gg",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "kind": "house-rule",
   "name": "GMW Fixes",
   "authors": ["Gideon's Gaming", "Bluefire"],
@@ -21,6 +21,90 @@
   "houseRule": {
     "enablesMode": "balanced"
   },
+  "settings": [
+    {
+      "id": "optional-changes",
+      "kind": "checklist",
+      "label": {
+        "en": "Optional changes of the Rebalance",
+        "es": "Cambios opcionales del reequilibrio"
+      },
+      "detail": {
+        "en": "What starts switched on when you begin a rebalanced campaign. You can still change it there.",
+        "es": "Lo que sale activado al empezar una campaña reequilibrada. Allí todavía puedes cambiarlo."
+      },
+      "options": [
+        {
+          "value": "space-pirates",
+          "label": {
+            "en": "Space Pirates in the Museum",
+            "es": "Piratas espaciales en el Museo"
+          },
+          "default": false,
+          "scope": {
+            "changes": [
+              "spacePirates"
+            ]
+          }
+        },
+        {
+          "value": "expert-gallery",
+          "label": {
+            "en": "Expert Gallery of Splendor in the Museum",
+            "es": "Galería del Esplendor Experto en el Museo"
+          },
+          "default": false,
+          "scope": {
+            "changes": [
+              "expertGallery"
+            ]
+          }
+        },
+        {
+          "value": "trim-standard",
+          "label": {
+            "en": "Trim the Museum's Standard set",
+            "es": "Recortar el set Estándar del Museo"
+          },
+          "default": false,
+          "scope": {
+            "changes": [
+              "trimStandard"
+            ]
+          }
+        },
+        {
+          "value": "milano-exhausted",
+          "label": {
+            "en": "Milano Mods need a ready Milano",
+            "es": "Mejoras del Milano solo con el Milano preparado"
+          },
+          "default": false,
+          "scope": {
+            "changes": [
+              "milanoExhausted"
+            ]
+          }
+        },
+        {
+          "value": "kree-supremacy",
+          "label": {
+            "en": "Kree Supremacy in Ronan's deck",
+            "es": "Supremacía kree en el mazo de Ronan"
+          },
+          "default": false,
+          "scope": {
+            "changes": [
+              "kreeSupremacy"
+            ]
+          }
+        }
+      ],
+      "effect": {
+        "kind": "houseRuleScope"
+      }
+    }
+  ],
   "links": [
     { "label": "Gideon's Gaming article", "url": "https://gideonsgaming.com/marvel-champions-fixing-galaxys-most-wanted/" }
   ],

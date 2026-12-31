@@ -1,6 +1,6 @@
 {
   "id": "ff-player-cards-dh",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "kind": "player-cards",
   "name": "Fantastic Four: player cards",
   "authors": [
@@ -26,6 +26,38 @@
     ],
     "text": "en"
   },
+  "settings": [
+    {
+      "id": "ff-for-every-hero",
+      "kind": "toggle",
+      "default": false,
+      "label": {
+        "en": "FF cards for every hero",
+        "es": "Cartas de los 4F para todos"
+      },
+      "detail": {
+        "en": "Any deck may hold the Team-Up events, Brainstorm and Powerhouse. Playing a Team-Up still needs both characters in play.",
+        "es": "Cualquier mazo puede llevar los eventos de Equipo, Brainstorm y Powerhouse. Para jugar un Equipo siguen haciendo falta los dos personajes."
+      },
+      "effect": {
+        "kind": "deckBuilderAvailability",
+        "cards": [
+          "x.ff-player-cards-dh.01",
+          "x.ff-player-cards-dh.05",
+          "x.ff-player-cards-dh.07",
+          "x.ff-player-cards-dh.08",
+          "x.ff-player-cards-dh.09",
+          "x.ff-player-cards-dh.10",
+          "x.ff-player-cards-dh.11",
+          "x.ff-player-cards-dh.12"
+        ],
+        "lift": [
+          "teamUp",
+          "identityTrait"
+        ]
+      }
+    }
+  ],
   "links": [
     { "label": "Download (print & play)", "url": "https://drive.google.com/drive/folders/1LHlxAID9y99IFDmn86iCl7uZlpirjuH9" }
   ],

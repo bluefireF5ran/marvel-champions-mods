@@ -26,6 +26,9 @@
     "current": "Permanent.\nFirst Player Action: Exhaust H.E.R.B.I.E. Mk. II → choose a player. That player may discard X cards from their hand, then draw X cards."
   },
   "flavor": "\"Thank you for your assistance!\" —H.E.R.B.I.E.",
+  "limitedTo": {
+    "campaign": "ff-campaign-dh-fantastic-four"
+  },
   "abilities": [
     {
       "id": "x.ff-campaign-cards-dh.39b.herbie-mk-ii-action"

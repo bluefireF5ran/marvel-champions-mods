@@ -30,6 +30,11 @@
     "current": "Response: After Namora enters play, heal 2 damage from a friendly character (3 damage instead if you paid for this card using a [energy] resource.)"
   },
   "flavor": "\"Do not fret. A monarch of Atlantis stands at your side.\"",
+  "limitedTo": {
+    "identities": [
+      "x.namor-ody.01a"
+    ]
+  },
   "abilities": [
     {
       "id": "x.ody-aspect-cards.03.namora-response"

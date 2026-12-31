@@ -1,6 +1,6 @@
 {
   "id": "lost-traits-bf",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "kind": "house-rule",
   "name": "Lost Traits",
   "authors": ["Bluefire"],
@@ -34,6 +34,162 @@
       { "code": "41001a", "traits": ["Martial Artist"] }
     ]
   },
+  "settings": [
+    {
+      "id": "heroes",
+      "kind": "checklist",
+      "label": {
+        "en": "Heroes that regain a trait",
+        "es": "Héroes que recuperan un rasgo"
+      },
+      "options": [
+        {
+          "value": "spider-man",
+          "label": "Spider-Man (Peter Parker)",
+          "scope": {
+            "identities": [
+              "01001a"
+            ]
+          }
+        },
+        {
+          "value": "spider-woman",
+          "label": "Spider-Woman",
+          "scope": {
+            "identities": [
+              "04031a"
+            ]
+          }
+        },
+        {
+          "value": "winter-soldier",
+          "label": {
+            "en": "Winter Soldier",
+            "es": "Soldado de Invierno"
+          },
+          "scope": {
+            "identities": [
+              "54001a"
+            ]
+          }
+        },
+        {
+          "value": "adam-warlock",
+          "label": "Adam Warlock",
+          "scope": {
+            "identities": [
+              "21031a"
+            ]
+          }
+        },
+        {
+          "value": "hulk",
+          "label": "Hulk",
+          "scope": {
+            "identities": [
+              "10001a"
+            ]
+          }
+        },
+        {
+          "value": "she-hulk",
+          "label": {
+            "en": "She-Hulk",
+            "es": "Hulka"
+          },
+          "scope": {
+            "identities": [
+              "01019a"
+            ]
+          }
+        },
+        {
+          "value": "valkyrie",
+          "label": {
+            "en": "Valkyrie",
+            "es": "Valkiria"
+          },
+          "scope": {
+            "identities": [
+              "25001a"
+            ]
+          }
+        },
+        {
+          "value": "quicksilver",
+          "label": {
+            "en": "Quicksilver",
+            "es": "Mercurio"
+          },
+          "scope": {
+            "identities": [
+              "14001a"
+            ]
+          }
+        },
+        {
+          "value": "scarlet-witch",
+          "label": {
+            "en": "Scarlet Witch",
+            "es": "Bruja Escarlata"
+          },
+          "scope": {
+            "identities": [
+              "15001a"
+            ]
+          }
+        },
+        {
+          "value": "black-widow",
+          "label": {
+            "en": "Black Widow",
+            "es": "Viuda Negra"
+          },
+          "scope": {
+            "identities": [
+              "08001a"
+            ]
+          }
+        },
+        {
+          "value": "black-panther",
+          "label": {
+            "en": "Black Panther",
+            "es": "Pantera Negra"
+          },
+          "scope": {
+            "identities": [
+              "01040a"
+            ]
+          }
+        },
+        {
+          "value": "gamora",
+          "label": "Gamora",
+          "scope": {
+            "identities": [
+              "18001a"
+            ]
+          }
+        },
+        {
+          "value": "psylocke",
+          "label": {
+            "en": "Psylocke",
+            "es": "Mariposa Mental"
+          },
+          "scope": {
+            "identities": [
+              "41001a"
+            ]
+          }
+        }
+      ],
+      "effect": {
+        "kind": "houseRuleScope"
+      }
+    }
+  ],
   "permission": {
     "status": "granted",
     "by": "Bluefire",

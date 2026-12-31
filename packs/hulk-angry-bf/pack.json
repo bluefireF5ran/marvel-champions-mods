@@ -1,6 +1,6 @@
 {
   "id": "hulk-angry-bf",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "kind": "house-rule",
   "name": "Don't Make Me Angry!",
   "authors": [
@@ -29,6 +29,51 @@
     "text": "en"
   },
   "houseRule": {},
+  "settings": [
+    {
+      "id": "heroes",
+      "kind": "checklist",
+      "label": {
+        "en": "Heroes that may use the card",
+        "es": "Héroes que pueden usar la carta"
+      },
+      "options": [
+        {
+          "value": "hulk",
+          "label": "Hulk",
+          "scope": {
+            "cards": [
+              "x.hulk-angry-bf.01"
+            ]
+          }
+        },
+        {
+          "value": "she-hulk",
+          "label": {
+            "en": "She-Hulk",
+            "es": "Hulka"
+          },
+          "scope": {
+            "cards": [
+              "x.hulk-angry-bf.02"
+            ]
+          }
+        },
+        {
+          "value": "hulkling",
+          "label": "Hulkling",
+          "scope": {
+            "cards": [
+              "x.hulk-angry-bf.03"
+            ]
+          }
+        }
+      ],
+      "effect": {
+        "kind": "houseRuleScope"
+      }
+    }
+  ],
   "permission": {
     "status": "granted",
     "by": "Bluefire",

@@ -21,6 +21,11 @@
     "printed": "Response: After you play The Long Game, if you control an Atlantis or King character, draw a card.\nResponse: After your player deck empties and you reshuffle it, discard The Long Game → draw 3 cards.",
     "current": "Response: After you play The Long Game, if you control an Atlantis or King character, draw a card.\nResponse: After your player deck empties and you reshuffle it, discard The Long Game → draw 3 cards."
   },
+  "limitedTo": {
+    "identities": [
+      "x.namor-ody.01a"
+    ]
+  },
   "abilities": [
     {
       "id": "x.ody-aspect-cards.04.the-long-game-response"

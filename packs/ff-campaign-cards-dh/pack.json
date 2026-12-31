@@ -1,6 +1,6 @@
 {
   "id": "ff-campaign-cards-dh",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "kind": "player-cards",
   "name": "FF Campaign: campaign cards",
   "authors": [
@@ -27,6 +27,36 @@
     ],
     "text": "en"
   },
+  "settings": [
+    {
+      "id": "outside-the-campaign",
+      "kind": "toggle",
+      "default": false,
+      "label": {
+        "en": "Use them outside the campaign",
+        "es": "Usarlas fuera de la campaña"
+      },
+      "detail": {
+        "en": "Offers the campaign cards in every deck, not only in a Fantastic Four campaign deck.",
+        "es": "Ofrece las cartas de campaña en todos los mazos, no solo en los de la campaña de los 4F."
+      },
+      "effect": {
+        "kind": "deckBuilderAvailability",
+        "cards": [
+          "x.ff-campaign-cards-dh.30",
+          "x.ff-campaign-cards-dh.31",
+          "x.ff-campaign-cards-dh.32",
+          "x.ff-campaign-cards-dh.33",
+          "x.ff-campaign-cards-dh.34",
+          "x.ff-campaign-cards-dh.35",
+          "x.ff-campaign-cards-dh.40"
+        ],
+        "lift": [
+          "limitedTo"
+        ]
+      }
+    }
+  ],
   "links": [
     { "label": "Download (print & play)", "url": "https://drive.google.com/drive/folders/1LHlxAID9y99IFDmn86iCl7uZlpirjuH9" }
   ],

@@ -1,6 +1,6 @@
 {
   "id": "carnage-nep",
-  "version": "3.0.8",
+  "version": "3.0.9",
   "kind": "hero",
   "name": "Carnage",
   "authors": ["Neptune"],
@@ -47,6 +47,27 @@
       "06034": "alt-art/es/06034.webp"
     }
   },
+  "settings": [
+    {
+      "id": "hide-modular-sets",
+      "kind": "toggle",
+      "default": false,
+      "label": {
+        "en": "Hide its modular sets",
+        "es": "Ocultar sus sets modulares"
+      },
+      "detail": {
+        "en": "Leaves Twisted Killers out of the modular sets you can pick, or get at random, in other scenarios.",
+        "es": "Quita Twisted Killers de los sets modulares que puedes elegir, o que salen al azar, en otros escenarios."
+      },
+      "effect": {
+        "kind": "hideModularSets",
+        "sets": [
+          "carnage-nep-twisted-killers"
+        ]
+      }
+    }
+  ],
   "links": [
     { "label": "Discord thread", "url": "https://discord.com/channels/641317998442971146/1410004072194379818" },
     { "label": "Download (print & play)", "url": "https://1drv.ms/f/c/e629324714806a1e/IgCwKqTNoPGES6R0nq75tgueAXRcXBnWNNDS_dUeGufvUmE?e=SCKkEQ" }

@@ -26,6 +26,9 @@
     "current": "Setup.\nResource: Discard Mik → generate a [wild] resource (generate [mental] [wild] resources instead if paying for a Justice (yellow) or Determination (purple) card.)"
   },
   "flavor": "\"Our compass is curiosity. Destination: infinite.\"",
+  "limitedTo": {
+    "campaign": "ff-campaign-dh-fantastic-four"
+  },
   "abilities": [
     {
       "id": "x.ff-campaign-cards-dh.31.mik-resource"

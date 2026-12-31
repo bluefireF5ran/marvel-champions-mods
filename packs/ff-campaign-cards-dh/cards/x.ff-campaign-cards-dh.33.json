@@ -26,6 +26,9 @@
     "current": "Setup.\nResource: Discard Turg → generate a [wild] resource (generate [mental] [wild] resources instead if paying for a Leadership (blue) or Determination (purple) card.)"
   },
   "flavor": "\"Together, we will be succeeding!\"",
+  "limitedTo": {
+    "campaign": "ff-campaign-dh-fantastic-four"
+  },
   "abilities": [
     {
       "id": "x.ff-campaign-cards-dh.33.turg-resource"

@@ -36,6 +36,11 @@
     "current": "Retaliate 1.\nInterrupt: When Captain America would take damage from a villain attack, halve the damage taken (rounded up)."
   },
   "flavor": "\"This is starting to feel like the old days.\"",
+  "limitedTo": {
+    "identities": [
+      "x.namor-ody.01a"
+    ]
+  },
   "abilities": [
     {
       "id": "x.ody-aspect-cards.01.captain-america-interrupt"
