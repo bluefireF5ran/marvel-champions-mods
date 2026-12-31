@@ -1,6 +1,6 @@
 {
   "id": "ody-aspect-cards",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "kind": "player-cards",
   "name": "Odysseus: aspect cards for the Namor precon",
   "authors": [
@@ -26,6 +26,9 @@
     ],
     "text": "en"
   },
+  "links": [
+    { "label": "Download (print & play)", "url": "https://drive.google.com/drive/folders/1SLwbBCgXeL1OOJ5qgLlXyhhpbP2odiIA" }
+  ],
   "permission": {
     "status": "granted",
     "by": "Odysseus",

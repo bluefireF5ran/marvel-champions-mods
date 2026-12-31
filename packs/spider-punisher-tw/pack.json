@@ -1,6 +1,6 @@
 {
   "id": "spider-punisher-tw",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "kind": "hero",
   "name": "Spider-Punisher",
   "authors": [
@@ -29,6 +29,10 @@
     ],
     "text": "en"
   },
+  "links": [
+    { "label": "Discord thread", "url": "https://discord.com/channels/641317998442971146/1545143145405354024" },
+    { "label": "Download (print & play)", "url": "https://drive.google.com/drive/folders/1cxBNQ5mYo4yQZP8CQMa41U3jkLVP2tkW" }
+  ],
   "permission": {
     "status": "granted",
     "by": "T-Wrecks",

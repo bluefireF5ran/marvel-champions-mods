@@ -1,6 +1,6 @@
 {
   "id": "alicia-masters-est",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "kind": "hero",
   "name": "Alicia Masters",
   "authors": [
@@ -27,6 +27,9 @@
     ],
     "text": "en"
   },
+  "links": [
+    { "label": "Triskelion Discord (invite)", "url": "https://discord.gg/FcX5NkhAVW", "lang": "es" }
+  ],
   "permission": {
     "status": "granted",
     "by": "Estwald",

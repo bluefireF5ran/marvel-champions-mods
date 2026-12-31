@@ -1,6 +1,6 @@
 {
   "id": "gmw-fixes-gg",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "kind": "house-rule",
   "name": "GMW Fixes",
   "authors": ["Gideon's Gaming", "Bluefire"],
@@ -21,6 +21,9 @@
   "houseRule": {
     "enablesMode": "balanced"
   },
+  "links": [
+    { "label": "Gideon's Gaming article", "url": "https://gideonsgaming.com/marvel-champions-fixing-galaxys-most-wanted/" }
+  ],
   "permission": {
     "status": "granted",
     "by": "Gideon's Gaming (the errata); Bluefire (the rebuilt cards and the Spanish)",

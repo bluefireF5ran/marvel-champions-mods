@@ -1,6 +1,6 @@
 {
   "id": "human-torch-dh",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "kind": "hero",
   "name": "Human Torch",
   "authors": [
@@ -28,6 +28,10 @@
     ],
     "text": "en"
   },
+  "links": [
+    { "label": "Discord thread", "url": "https://discord.com/channels/641317998442971146/1330278143063359508" },
+    { "label": "Download (print & play)", "url": "https://drive.google.com/drive/folders/1LHlxAID9y99IFDmn86iCl7uZlpirjuH9" }
+  ],
   "permission": {
     "status": "granted",
     "by": "DesignHacker",

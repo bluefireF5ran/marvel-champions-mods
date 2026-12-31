@@ -1,6 +1,6 @@
 {
   "id": "ff-super-skrull-dh",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "kind": "scenario",
   "name": "FF Campaign 4: Super-Skrull",
   "authors": [
@@ -29,6 +29,9 @@
     ],
     "text": "en"
   },
+  "links": [
+    { "label": "Download (print & play)", "url": "https://drive.google.com/drive/folders/1LHlxAID9y99IFDmn86iCl7uZlpirjuH9" }
+  ],
   "permission": {
     "status": "granted",
     "by": "DesignHacker",

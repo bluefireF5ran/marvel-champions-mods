@@ -1,6 +1,6 @@
 {
   "id": "gwenpool-ptt",
-  "version": "0.2.8",
+  "version": "0.2.9",
   "kind": "hero",
   "name": "Gwenpool",
   "authors": ["Patatasaurio"],
@@ -20,6 +20,9 @@
     "available": ["en", "es"],
     "text": "en"
   },
+  "links": [
+    { "label": "Triskelion Discord (invite)", "url": "https://discord.gg/FcX5NkhAVW", "lang": "es" }
+  ],
   "permission": {
     "status": "granted",
     "by": "Patatasaurio",

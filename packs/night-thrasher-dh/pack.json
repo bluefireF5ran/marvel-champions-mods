@@ -1,6 +1,6 @@
 {
   "id": "night-thrasher-dh",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "kind": "hero",
   "name": "Night Thrasher",
   "authors": ["DesignHacker"],
@@ -27,6 +27,10 @@
       "x.night-thrasher-dh.01b": "alt-art/es/x.night-thrasher-dh.01b.webp"
     }
   },
+  "links": [
+    { "label": "Discord thread", "url": "https://discord.com/channels/641317998442971146/1340141049552830516" },
+    { "label": "Download (print & play)", "url": "https://drive.google.com/drive/folders/1LHlxAID9y99IFDmn86iCl7uZlpirjuH9" }
+  ],
   "permission": {
     "status": "granted",
     "by": "DesignHacker",

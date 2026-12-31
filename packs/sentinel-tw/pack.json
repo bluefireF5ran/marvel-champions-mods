@@ -1,6 +1,6 @@
 {
   "id": "sentinel-tw",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "kind": "hero",
   "name": "Sentinel",
   "authors": [
@@ -29,6 +29,10 @@
     ],
     "text": "en"
   },
+  "links": [
+    { "label": "Discord thread", "url": "https://discord.com/channels/641317998442971146/1538957581278781480" },
+    { "label": "Download (print & play)", "url": "https://drive.google.com/drive/folders/1yU7odReS7_xsb8XC1Y9k-HMC_JdDKS9s" }
+  ],
   "permission": {
     "status": "granted",
     "by": "T-Wrecks",

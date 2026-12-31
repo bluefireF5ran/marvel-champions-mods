@@ -1,6 +1,6 @@
 {
   "id": "punisher-msp",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "kind": "hero",
   "name": "The Punisher",
   "authors": [
@@ -29,6 +29,10 @@
     ],
     "text": "en"
   },
+  "links": [
+    { "label": "Discord thread", "url": "https://discord.com/channels/641317998442971146/1444861671506972694" },
+    { "label": "Download (print & play)", "url": "https://drive.google.com/drive/folders/1jVNthDXaBMzuArkATH7HXE_Q2TKxmurG" }
+  ],
   "permission": {
     "status": "granted",
     "by": "MissSugarPink",

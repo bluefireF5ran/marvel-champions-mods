@@ -1,6 +1,6 @@
 {
   "id": "the-rose-bf",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "kind": "scenario",
   "name": "The Rose",
   "authors": [
@@ -29,6 +29,9 @@
     ],
     "text": "en"
   },
+  "links": [
+    { "label": "Download (print & play)", "url": "https://drive.google.com/drive/folders/1t6oVYbzbSre8ZfQJSL3iA_-mC0up4Fqr" }
+  ],
   "permission": {
     "status": "granted",
     "by": "BigDarsh & Bluefire",

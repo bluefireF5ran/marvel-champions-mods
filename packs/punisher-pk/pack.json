@@ -1,6 +1,6 @@
 {
   "id": "punisher-pk",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "kind": "scenario",
   "name": "The Punisher",
   "authors": ["PermaKarma"],
@@ -19,6 +19,9 @@
     "base": "en",
     "available": ["en", "es"]
   },
+  "links": [
+    { "label": "Download (print & play)", "url": "https://drive.google.com/drive/folders/1fom83pAUMjRgkHntiIBnfB236MKLuzoF" }
+  ],
   "permission": {
     "status": "granted",
     "by": "PermaKarma",

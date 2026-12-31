@@ -1,6 +1,6 @@
 {
   "id": "carnage-nep",
-  "version": "3.0.7",
+  "version": "3.0.8",
   "kind": "hero",
   "name": "Carnage",
   "authors": ["Neptune"],
@@ -47,6 +47,10 @@
       "06034": "alt-art/es/06034.webp"
     }
   },
+  "links": [
+    { "label": "Discord thread", "url": "https://discord.com/channels/641317998442971146/1410004072194379818" },
+    { "label": "Download (print & play)", "url": "https://1drv.ms/f/c/e629324714806a1e/IgCwKqTNoPGES6R0nq75tgueAXRcXBnWNNDS_dUeGufvUmE?e=SCKkEQ" }
+  ],
   "permission": {
     "status": "granted",
     "by": "Neptune",

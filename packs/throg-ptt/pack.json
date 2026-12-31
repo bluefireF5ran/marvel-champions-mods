@@ -1,6 +1,6 @@
 {
   "id": "throg-ptt",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "kind": "hero",
   "name": "Throg",
   "authors": ["Patatasaurio & Caurel"],
@@ -20,6 +20,9 @@
     "available": ["en", "es"],
     "text": "en"
   },
+  "links": [
+    { "label": "Triskelion Discord (invite)", "url": "https://discord.gg/FcX5NkhAVW", "lang": "es" }
+  ],
   "permission": {
     "status": "granted",
     "by": "Patatasaurio",

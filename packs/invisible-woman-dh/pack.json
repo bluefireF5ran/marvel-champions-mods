@@ -1,6 +1,6 @@
 {
   "id": "invisible-woman-dh",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "kind": "hero",
   "name": "Invisible Woman",
   "authors": [
@@ -27,6 +27,10 @@
     ],
     "text": "en"
   },
+  "links": [
+    { "label": "Discord thread", "url": "https://discord.com/channels/641317998442971146/1330276382164389908" },
+    { "label": "Download (print & play)", "url": "https://drive.google.com/drive/folders/1LHlxAID9y99IFDmn86iCl7uZlpirjuH9" }
+  ],
   "permission": {
     "status": "granted",
     "by": "DesignHacker",
