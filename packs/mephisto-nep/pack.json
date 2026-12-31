@@ -41,6 +41,30 @@
       "01193": "alt-art/es/01193.webp"
     }
   },
+  "settings": [
+    {
+      "id": "hide-modular-sets",
+      "kind": "toggle",
+      "default": false,
+      "label": {
+        "en": "Hide its modular sets",
+        "es": "Ocultar sus sets modulares"
+      },
+      "detail": {
+        "en": "Leaves Blackheart, Corruptive Offers, Damned and Mother of Demons out of the modular sets you can pick, or get at random, in other scenarios.",
+        "es": "Quita Blackheart, Corruptive Offers, Damned y Mother of Demons de los sets modulares que puedes elegir, o que salen al azar, en otros escenarios."
+      },
+      "effect": {
+        "kind": "hideModularSets",
+        "sets": [
+          "mephisto-nep-blackheart",
+          "mephisto-nep-corruptive-offers",
+          "mephisto-nep-damned",
+          "mephisto-nep-mother-of-demons"
+        ]
+      }
+    }
+  ],
   "links": [
     { "label": "Discord thread", "url": "https://discord.com/channels/641317998442971146/1473513360715677737" },
     { "label": "Download (print & play)", "url": "https://1drv.ms/f/c/e629324714806a1e/IgAvkXVVZT20T4oawDRvY6LcAWypokeTbOWhw-a1JfTChso" }
